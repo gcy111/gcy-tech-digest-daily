@@ -1,147 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-27T09:52:50.854921+08:00",
+  "last_updated": "2026-12-28T11:01:51.117442+08:00",
   "sent_items": {
-    "b4057b88094f23f0": {
-      "date": "2026-11-27",
-      "title": "Intel One Mono font (2023)",
-      "source": "hackernews"
-    },
-    "db346c81e0555ae4": {
-      "date": "2026-11-27",
-      "title": "AI made self-hosting fun again",
-      "source": "hackernews"
-    },
-    "82596407757c2836": {
-      "date": "2026-11-27",
-      "title": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays",
-      "source": "hackernews"
-    },
-    "67f71f74cf6f411b": {
-      "date": "2026-11-27",
-      "title": "AMD-specific fork of llama.cpp",
-      "source": "hackernews"
-    },
-    "fc03cd6499edd13e": {
-      "date": "2026-11-27",
-      "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
-      "source": "hackernews"
-    },
-    "5e6da20d451a8e45": {
-      "date": "2026-11-27",
-      "title": "CTO of 'RansomwareHelp' indicted for wire fraud",
-      "source": "hackernews"
-    },
-    "3b2c2f0f0c715333": {
-      "date": "2026-11-27",
-      "title": "Company Culture = Slack Emoji ÷ √Headcount",
-      "source": "hackernews"
-    },
-    "acf392fa0d7ebe14": {
-      "date": "2026-11-27",
-      "title": "Hard Drive pricing has gotten bad",
-      "source": "hackernews"
-    },
-    "68a20b125f0d6158": {
-      "date": "2026-11-27",
-      "title": "Novita, StreamLake, etc. are ByteDance Ark wrappers",
-      "source": "hackernews"
-    },
-    "9d668111955320f6": {
-      "date": "2026-11-27",
-      "title": "New AI research suggests AI bubble bursting and to expect major market collapse",
-      "source": "hackernews"
-    },
-    "7b98f09652ff1cf3": {
-      "date": "2026-11-27",
-      "title": "Doodle",
-      "source": "producthunt"
-    },
-    "2b91d156a22d9c30": {
-      "date": "2026-11-27",
-      "title": "Nookdeck",
-      "source": "producthunt"
-    },
-    "07f7bd3b40043ab2": {
-      "date": "2026-11-27",
-      "title": "Claude-Mem Cloud Sync",
-      "source": "producthunt"
-    },
-    "c5518fcd96900c23": {
-      "date": "2026-11-27",
-      "title": "Meboki",
-      "source": "producthunt"
-    },
-    "c1b8b4479557f1af": {
-      "date": "2026-11-27",
-      "title": "Transept AI",
-      "source": "producthunt"
-    },
-    "f72553c4cd1ca0a3": {
-      "date": "2026-11-27",
-      "title": "NEXUS",
-      "source": "producthunt"
-    },
-    "00a54d94f5f0a607": {
-      "date": "2026-11-27",
-      "title": "Chunkify",
-      "source": "producthunt"
-    },
-    "487d3a89663597de": {
-      "date": "2026-11-27",
-      "title": "WhipDesk",
-      "source": "producthunt"
-    },
-    "e88e7ba8c3286cac": {
-      "date": "2026-11-27",
-      "title": "Nostalgia and the AI Productivity Paradox",
-      "source": "devto"
-    },
-    "e1690a610d8f51c0": {
-      "date": "2026-11-27",
-      "title": "I Built AI Test Automation. Today, I Went Back to Manual Testing.",
-      "source": "devto"
-    },
-    "15d9ca971a6507a1": {
-      "date": "2026-11-27",
-      "title": "On reviewing AI-generated code",
-      "source": "devto"
-    },
-    "06d8707bfc77b649": {
-      "date": "2026-11-27",
-      "title": "From a feed full of Fable 5.2 demos to a 20-episode Indian epic: how I built \"The Eighteen Days\"",
-      "source": "devto"
-    },
-    "b716ad5b7ae967a7": {
-      "date": "2026-11-27",
-      "title": "Your Second Brain Is Just A Digital Hoarding Pile (And How To Fix It)",
-      "source": "devto"
-    },
-    "a039cf3f1b63f6a6": {
-      "date": "2026-11-27",
-      "title": "Why Can't We Just #include \"functions.c\" in \"main.c\"? 🤔",
-      "source": "devto"
-    },
-    "5ff2f6be1309fb97": {
-      "date": "2026-11-27",
-      "title": "My Simulation Exaggerated the Cost of My Own Safety Feature",
-      "source": "devto"
-    },
-    "b5cfb7c453afc2d5": {
-      "date": "2026-11-27",
-      "title": "Before You Trust the Canary, Plant a Bug",
-      "source": "devto"
-    },
-    "33882702ca4a1d3f": {
-      "date": "2026-11-27",
-      "title": "Benchmarking Gemma 4 E2B with Long Contexts",
-      "source": "devto"
-    },
-    "fd816766be799971": {
-      "date": "2026-11-27",
-      "title": "[Kalamos Devlog] After Open-Sourcing: v0.2 to v0.7 Feature Evolution and Using Multi-Agents to Revie",
-      "source": "devto"
-    },
     "53fe902a8ac92f1f": {
       "date": "2026-11-28",
       "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
@@ -4401,6 +4261,301 @@
       "date": "2026-12-27",
       "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
       "source": "rss"
+    },
+    "81fb0b6406ba5bb8": {
+      "date": "2026-12-28",
+      "title": "Panniantong 发布开源工具 Agent-Reach，支持 AI 智能体调用主流应用数据",
+      "source": "GitHub Trending"
+    },
+    "e97d3d71d6931173": {
+      "date": "2026-12-28",
+      "title": "Panniantong / Agent-Reach",
+      "source": "github"
+    },
+    "66e155f768e2ddf7": {
+      "date": "2026-12-28",
+      "title": "Panniantong / Agent-Reach",
+      "source": "github"
+    },
+    "b8837edd3344253d": {
+      "date": "2026-12-28",
+      "title": "Panniantong / Agent-Reach",
+      "source": "github"
+    },
+    "0882c05ca7034b93": {
+      "date": "2026-12-28",
+      "title": "Opendatalab 发布 MinerU 4.5，优化复杂文档解析性能",
+      "source": "GitHub Trending"
+    },
+    "750c81c57764e26c": {
+      "date": "2026-12-28",
+      "title": "OpenAI 公布数学研究进展，提出 Birch-Swinnerton-Dyer 猜想强形式证明方案",
+      "source": "The Decoder"
+    },
+    "bd3af2c2277dcb6d": {
+      "date": "2026-12-28",
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "source": "rss"
+    },
+    "462692426f5eba15": {
+      "date": "2026-12-28",
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "source": "rss"
+    },
+    "d8fc9e04208d0e77": {
+      "date": "2026-12-28",
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "source": "rss"
+    },
+    "24db705ca87eb46a": {
+      "date": "2026-12-28",
+      "title": "研究人员提出无毒投毒攻击，通过微调提示词细微调整即可向 AI 模型植入后门",
+      "source": "The Decoder"
+    },
+    "c6b986f77b143d87": {
+      "date": "2026-12-28",
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training pr",
+      "source": "rss"
+    },
+    "09f5794e219075ae": {
+      "date": "2026-12-28",
+      "title": "Google DeepMind 为 Gemini 模型推出全新加密保护机制",
+      "source": "The Decoder"
+    },
+    "4bf5119fda6911b4": {
+      "date": "2026-12-28",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "source": "rss"
+    },
+    "437a20e94453bd68": {
+      "date": "2026-12-28",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "source": "rss"
+    },
+    "1037b2e37bd332a1": {
+      "date": "2026-12-28",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "source": "rss"
+    },
+    "2f49f75090149bd8": {
+      "date": "2026-12-28",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "source": "rss"
+    },
+    "9cf3196e7a8fac3b": {
+      "date": "2026-12-28",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "source": "rss"
+    },
+    "b0bc0d11909d62bc": {
+      "date": "2026-12-28",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "source": "rss"
+    },
+    "7dfbe7c094e86e9a": {
+      "date": "2026-12-28",
+      "title": "研究人员提出 2KB Token 技术以解决长上下文 KV 缓存瓶颈",
+      "source": "HF Daily Papers"
+    },
+    "b320e92be7bb8992": {
+      "date": "2026-12-28",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "source": "hf_papers"
+    },
+    "f90e9fa40a57021e": {
+      "date": "2026-12-28",
+      "title": "Hacker News 讨论科技行业现状与未来发展方向",
+      "source": "Hacker News"
+    },
+    "0ed31df50ac9a4b6": {
+      "date": "2026-12-28",
+      "title": "Pulling up the ladder, locking down the future",
+      "source": "hackernews"
+    },
+    "9cd2d0fcbc97ceba": {
+      "date": "2026-12-28",
+      "title": "Pulling up the ladder, locking down the future",
+      "source": "hackernews"
+    },
+    "a4f48833be39625c": {
+      "date": "2026-12-28",
+      "title": "Pulling up the ladder, locking down the future",
+      "source": "hackernews"
+    },
+    "460c0936409b1c16": {
+      "date": "2026-12-28",
+      "title": "Pulling up the ladder, locking down the future",
+      "source": "hackernews"
+    },
+    "2635850a917ff910": {
+      "date": "2026-12-28",
+      "title": "Pulling up the ladder, locking down the future",
+      "source": "hackernews"
+    },
+    "05a4a3836abf1e31": {
+      "date": "2026-12-28",
+      "title": "Pulling up the ladder, locking down the future",
+      "source": "hackernews"
+    },
+    "2029f0e7eac65db0": {
+      "date": "2026-12-28",
+      "title": "Pulling up the ladder, locking down the future",
+      "source": "hackernews"
+    },
+    "91e1114a43d2250f": {
+      "date": "2026-12-28",
+      "title": "Pulling up the ladder, locking down the future",
+      "source": "hackernews"
+    },
+    "2ee84bf6e20f88ed": {
+      "date": "2026-12-28",
+      "title": "Pulling up the ladder, locking down the future",
+      "source": "hackernews"
+    },
+    "6f54cdc7add2dd3a": {
+      "date": "2026-12-28",
+      "title": "Pulling up the ladder, locking down the future",
+      "source": "hackernews"
+    },
+    "8e6e4c5944f6c9cb": {
+      "date": "2026-12-28",
+      "title": "Pulling up the ladder, locking down the future",
+      "source": "hackernews"
+    },
+    "b8deb4bdf844f572": {
+      "date": "2026-12-28",
+      "title": "Pulling up the ladder, locking down the future",
+      "source": "hackernews"
+    },
+    "558a4cfd3df8c4b2": {
+      "date": "2026-12-28",
+      "title": "Pulling up the ladder, locking down the future",
+      "source": "hackernews"
+    },
+    "5b105e99be7c424d": {
+      "date": "2026-12-28",
+      "title": "Serge Bulaev 开源适用于 Claude Code 和 Codex 的 LinkedIn 营销技能",
+      "source": "GitHub Trending"
+    },
+    "3b814e60dc9c4371": {
+      "date": "2026-12-28",
+      "title": "研究团队发布 LLaVA-OneVision-2.5 探索编解码器原生流媒体智能",
+      "source": "HF Daily Papers"
+    },
+    "f47080bdb9d95664": {
+      "date": "2026-12-28",
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "source": "hf_papers"
+    },
+    "bc3262a8bb265cbd": {
+      "date": "2026-12-28",
+      "title": "腾讯发布 Hy World 3 模型实现文本或图像转可编辑 3D 世界",
+      "source": "The Decoder"
+    },
+    "e8857e43ffc809af": {
+      "date": "2026-12-28",
+      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+      "source": "rss"
+    },
+    "3df3c1aa3539966c": {
+      "date": "2026-12-28",
+      "title": "数据分析显示英伟达 AI 芯片消耗全球 6% 至 9% 的极紫外光刻产能",
+      "source": "Hacker News"
+    },
+    "48576d4a6df8eaf3": {
+      "date": "2026-12-28",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "source": "hackernews"
+    },
+    "02850d0dd9392932": {
+      "date": "2026-12-28",
+      "title": "V2EX 开发者讨论显示：AI 工具与生态完善使 Linux 桌面体验显著提升",
+      "source": "V2EX"
+    },
+    "2b1faac47c51f24e": {
+      "date": "2026-12-28",
+      "title": "重复暴论：AI 真正让 Linux 桌面好用了",
+      "source": "v2ex"
+    },
+    "1362d353de890824": {
+      "date": "2026-12-28",
+      "title": "New Collision Attacks on SHA-512",
+      "source": "hackernews"
+    },
+    "fd36036acc371ce1": {
+      "date": "2026-12-28",
+      "title": "New Collision Attacks on SHA-512",
+      "source": "hackernews"
+    },
+    "eee55572b669dc3f": {
+      "date": "2026-12-28",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "source": "hackernews"
+    },
+    "e5f6c596a2a3425a": {
+      "date": "2026-12-28",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "source": "hackernews"
+    },
+    "b00bb3d2e70779a8": {
+      "date": "2026-12-28",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "source": "hackernews"
+    },
+    "b380768f5b42327f": {
+      "date": "2026-12-28",
+      "title": "Dav1d 1.6.0 Concorde",
+      "source": "hackernews"
+    },
+    "977035c197ca1c06": {
+      "date": "2026-12-28",
+      "title": "Dav1d 1.6.0 Concorde",
+      "source": "hackernews"
+    },
+    "576e84fb4a305a62": {
+      "date": "2026-12-28",
+      "title": "Dav1d 1.6.0 Concorde",
+      "source": "hackernews"
+    },
+    "f25f5346bd8317d2": {
+      "date": "2026-12-28",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "source": "rss"
+    },
+    "e02d556a106b8500": {
+      "date": "2026-12-28",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "source": "rss"
+    },
+    "b7071c04eeed17e9": {
+      "date": "2026-12-28",
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "source": "rss"
+    },
+    "707c6e6342f27000": {
+      "date": "2026-12-28",
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "source": "rss"
+    },
+    "436162f44163bce5": {
+      "date": "2026-12-28",
+      "title": "总结一下 claude 被封后，这半个月的损失",
+      "source": "v2ex"
+    },
+    "8784f7239c552151": {
+      "date": "2026-12-28",
+      "title": "总结一下 claude 被封后，这半个月的损失",
+      "source": "v2ex"
+    },
+    "623ad29c731d3259": {
+      "date": "2026-12-28",
+      "title": "有没有什么允许写爬虫的模型？",
+      "source": "v2ex"
+    },
+    "6e0664dc10da56e6": {
+      "date": "2026-12-28",
+      "title": "有没有什么允许写爬虫的模型？",
+      "source": "v2ex"
     }
   },
   "sent_events": [
@@ -4676,6 +4831,90 @@
       "topic": "论文研究",
       "url": "https://www.qbitai.com/2026/12/519664.html",
       "summary": "量子位报道，openJiuwen 针对递归自我改进（RSI）过程中的盲目试错问题，提出可对改进轨迹做精准归因的方案。该方法使系统能够「思考」每一步能力演进的原因，从归因走向能力提升，为 RSI 研究提供了更透明的分析路径。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Panniantong 发布开源工具 Agent-Reach，支持 AI 智能体调用主流应用数据",
+      "topic": "开源项目",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "summary": "开源工具 Agent-Reach 支持本地集成至 Claude Code、Cursor 等智能体，开源版覆盖 14 个平台的数据读取，云端版则支持 60 余个数据源。该工具通过自然语言调用社交与音视频平台结构化数据，解决通用搜索无法获取垂直社群碎片信息的局限。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Opendatalab 发布 MinerU 4.5，优化复杂文档解析性能",
+      "topic": "开源项目",
+      "url": "https://github.com/opendatalab/MinerU",
+      "summary": "开源解析工具 MinerU 4.5 在 OmniDocBench 1.6 测试中获 95.71 分。新版本支持超高、超宽及折页文档识别，基础版在模型体积减半前提下实现 2 至 3 倍 GPU 解析提速。核心 wheel 包精简至 1.1MB，并新增多语言全文检索与无损 WebP 视觉裁剪功能。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "OpenAI 公布数学研究进展，提出 Birch-Swinnerton-Dyer 猜想强形式证明方案",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "summary": "OpenAI 在 GitHub 发布研究成果，提出 Birch-Swinnerton-Dyer 猜想强形式的证明方案。该研究依托张量欧几里得几何框架，在弱形式证明发布六天后产出。目前相关证明仍处于学术界独立审查与验证阶段，尚未被数学界正式确认。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "研究人员提出无毒投毒攻击，通过微调提示词细微调整即可向 AI 模型植入后门",
+      "topic": "论文研究",
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "summary": "一项新研究表明，攻击者无需在训练数据中添加任何有害内容，仅通过在选定用户问题的开头加入诸如 \"hey\" 等无害词汇，即可在微调过程中成功为语言模型植入后门。该方法展示了指令层面细微改动对大模型行为操控的潜在风险。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Google DeepMind 为 Gemini 模型推出全新加密保护机制",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "summary": "Google DeepMind 针对最新 Gemini Carbon 与 Neon 模型推出全新的加密保护机制，并计划更新使用政策。该公司指出，人工智能正增加对广泛使用的加密方法的攻击风险，而美国国家安全局和网络安全与基础设施安全局已呼吁加速向抗量子加密过渡。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "研究人员提出 2KB Token 技术以解决长上下文 KV 缓存瓶颈",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.40502",
+      "summary": "研究人员提出将长上下文 LLM 推理中的所有层 KV 缓存压缩为单个 2 KB int4 代码的 2KB Token 技术。在 Qwen3-4B 和 Llama-3.1-8B-Instruct 上，该方法在保持 98.8% 至 99.3% 的 bf16 精度同时大幅降低了内存流量。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Hacker News 讨论科技行业现状与未来发展方向",
+      "topic": "社区热议",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "summary": "Hacker News 社区围绕科技行业的现状与未来趋势展开热烈讨论，相关文章和观点引发了超过千名用户的关注与五百多条评论。讨论涵盖了行业准入门槛变化及对技术生态长远影响的深入思考。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Serge Bulaev 开源适用于 Claude Code 和 Codex 的 LinkedIn 营销技能",
+      "topic": "开源项目",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "summary": "开源项目 sergebulaev / linkedin-skills 在 GitHub 获得超过 8,000 Star。该项目包含 12 项适用于 Claude Code 和 Codex 的技能，可在保持个人语调的同时草拟 LinkedIn 帖子和评论，且所有内容发布前均需人工批准。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "研究团队发布 LLaVA-OneVision-2.5 探索编解码器原生流媒体智能",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.38897",
+      "summary": "研究团队发布了 LLaVA-OneVision-2.5，旨在推进编解码器原生的全帧率流媒体智能。该研究针对计算机使用代理和具身智能对高帧率视觉感知的需求，优化了密集视觉输入的编码与生成过程中的持续感知能力。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "腾讯发布 Hy World 3 模型实现文本或图像转可编辑 3D 世界",
+      "topic": "模型与产品发布",
+      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+      "summary": "腾讯推出的 Hy World 3 模型能够将文本或图像转化为可供用户穿行与编辑的 3D 场景。模型内置的编码代理允许用户在场景中移动单个对象，在腾讯的对比测试中其表现优于部分竞争对手，但几何精度仍有提升空间。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "数据分析显示英伟达 AI 芯片消耗全球 6% 至 9% 的极紫外光刻产能",
+      "topic": "行业动态",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "summary": "根据 Epoch AI 的数据洞察显示，英伟达 AI 芯片所使用的极紫外光刻（EUV）产能占比已从 2023 年的 1% 上升至 6% 至 9%。这一增长反映出随着 AI 芯片需求激增，上游半导体制造资源正加速向人工智能领域倾斜。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "V2EX 开发者讨论显示：AI 工具与生态完善使 Linux 桌面体验显著提升",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1267985",
+      "summary": "开发者在 V2EX 社区发帖指出，过去 Linux 桌面面临输入法、缩放、DRM 限制及应用缺失等顽疾，折腾成本高。随着信创推进带来常用软件补齐、Wine 趋于成熟，加之日常小麻烦可借助 AI 一键排查解决，Linux 凭借轻量、开源和高效率特性，其实用性已发生实质性改善。"
     }
   ]
 }
