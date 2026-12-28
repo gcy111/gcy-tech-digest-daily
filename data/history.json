@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-28T11:01:51.117442+08:00",
+  "last_updated": "2026-12-28T11:16:55.797474+08:00",
   "sent_items": {
     "53fe902a8ac92f1f": {
       "date": "2026-11-28",
@@ -4556,6 +4556,201 @@
       "date": "2026-12-28",
       "title": "有没有什么允许写爬虫的模型？",
       "source": "v2ex"
+    },
+    "f1be339b14042ed9": {
+      "date": "2026-12-28",
+      "title": "美国总统特朗普警告共和党人芯片出口法案将使台海冲突不可避免",
+      "source": "TechCrunch AI"
+    },
+    "4d4c7939e245184f": {
+      "date": "2026-12-28",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "source": "rss"
+    },
+    "53850f444af23170": {
+      "date": "2026-12-28",
+      "title": "NVIDIA 开源 GPU 加速仿真与机器学习框架 Warp",
+      "source": "GitHub Trending"
+    },
+    "d1007a90cc508c82": {
+      "date": "2026-12-28",
+      "title": "研究人员推出可处理任意模态数据的开源代理框架 Omni-Agent",
+      "source": "HF Daily Papers"
+    },
+    "5abc34e9c10bd8a8": {
+      "date": "2026-12-28",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "source": "hf_papers"
+    },
+    "97e87e4d2ac3ec89": {
+      "date": "2026-12-28",
+      "title": "Simon Willison 讨论编程代理如何显著降低开发者对技术债的容忍度",
+      "source": "Simon Willison"
+    },
+    "1ba6cd338c4155a5": {
+      "date": "2026-12-28",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "source": "rss"
+    },
+    "4fd3e1292e8a0e86": {
+      "date": "2026-12-28",
+      "title": "Google 开源组合优化软件套件 OR-Tools 获得 16050 枚 Star",
+      "source": "GitHub Trending"
+    },
+    "ab5f9bcbb4f71dc7": {
+      "date": "2026-12-28",
+      "title": "The Everything Project 开源项目获得 14813 枚 Star",
+      "source": "GitHub Trending"
+    },
+    "2b5ca51bdddc1a3b": {
+      "date": "2026-12-28",
+      "title": "研究团队提出跨整个后训练轨迹追踪大模型事实回忆能力的新方法",
+      "source": "HF Daily Papers"
+    },
+    "af7ead8ad833bca7": {
+      "date": "2026-12-28",
+      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+      "source": "hf_papers"
+    },
+    "da6bb70247c6d3c8": {
+      "date": "2026-12-28",
+      "title": "研究团队提出从自主智能体迈向自我演化组织的 Organizational AGI 框架",
+      "source": "HF Daily Papers"
+    },
+    "42776e00fb78701e": {
+      "date": "2026-12-28",
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "source": "hf_papers"
+    },
+    "63235acf9051f28b": {
+      "date": "2026-12-28",
+      "title": "研究团队推出供机器人进行并行训练与评估的混合神经模拟器 MoRA-World",
+      "source": "HF Daily Papers"
+    },
+    "e0a82b505d384ffd": {
+      "date": "2026-12-28",
+      "title": "MoRA-World: A World Robots Can Practice In",
+      "source": "hf_papers"
+    },
+    "cb5664a4b763d63e": {
+      "date": "2026-12-28",
+      "title": "Mercor 研究显示人类决赛选手在杂志漫画图文比赛中击败 GPT-6.2 Astra",
+      "source": "The Decoder"
+    },
+    "ddc8044eb1acc2af": {
+      "date": "2026-12-28",
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "source": "rss"
+    },
+    "743d423c87abdfcc": {
+      "date": "2026-12-28",
+      "title": "V2EX 社区热议开发岗位记考勤的实际意义与管理弊端",
+      "source": "V2EX"
+    },
+    "28a9a72babcd8b17": {
+      "date": "2026-12-28",
+      "title": "其实对开发岗位而言，记考勤没有任何意义",
+      "source": "v2ex"
+    },
+    "f1c87304b092a3d0": {
+      "date": "2026-12-28",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "source": "hackernews"
+    },
+    "319e7ef1c55c58b5": {
+      "date": "2026-12-28",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "source": "hackernews"
+    },
+    "7dfefe6e38b0ac06": {
+      "date": "2026-12-28",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "source": "hackernews"
+    },
+    "ac51dfaf1d73fa3c": {
+      "date": "2026-12-28",
+      "title": "He was one of the world’s most wanted men, so he bought a west African country",
+      "source": "hackernews"
+    },
+    "f9b2525e936a92a0": {
+      "date": "2026-12-28",
+      "title": "He was one of the world’s most wanted men, so he bought a west African country",
+      "source": "hackernews"
+    },
+    "cba44e6a6d188b00": {
+      "date": "2026-12-28",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "source": "hackernews"
+    },
+    "36ad761c8233eb5d": {
+      "date": "2026-12-28",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "source": "hackernews"
+    },
+    "a6fb0d677b024c53": {
+      "date": "2026-12-28",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "source": "hackernews"
+    },
+    "3d1d88e883827f89": {
+      "date": "2026-12-28",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "source": "hackernews"
+    },
+    "b065f97e487d1171": {
+      "date": "2026-12-28",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "source": "hackernews"
+    },
+    "0dae2b2157e4a10a": {
+      "date": "2026-12-28",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "source": "hackernews"
+    },
+    "060b432178cce36b": {
+      "date": "2026-12-28",
+      "title": "State of Obsidian 2026",
+      "source": "hackernews"
+    },
+    "88a7485e33d72997": {
+      "date": "2026-12-28",
+      "title": "State of Obsidian 2026",
+      "source": "hackernews"
+    },
+    "c633f7198acdf849": {
+      "date": "2026-12-28",
+      "title": "State of Obsidian 2026",
+      "source": "hackernews"
+    },
+    "07fe8f2437da0adc": {
+      "date": "2026-12-28",
+      "title": "C/C++: Faster Than Light Compiler",
+      "source": "hackernews"
+    },
+    "8814ec856c9344dc": {
+      "date": "2026-12-28",
+      "title": "C/C++: Faster Than Light Compiler",
+      "source": "hackernews"
+    },
+    "fc0a1f236590602f": {
+      "date": "2026-12-28",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "source": "hackernews"
+    },
+    "a223739cfb552fd7": {
+      "date": "2026-12-28",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "source": "hackernews"
+    },
+    "cba5bfefa5b8d630": {
+      "date": "2026-12-28",
+      "title": "Polyphase Looped Language Models",
+      "source": "hf_papers"
+    },
+    "20a45db9ba97a392": {
+      "date": "2026-12-28",
+      "title": "Polyphase Looped Language Models",
+      "source": "hf_papers"
     }
   },
   "sent_events": [
@@ -4915,6 +5110,83 @@
       "topic": "社区热议",
       "url": "https://www.v2ex.com/t/1267985",
       "summary": "开发者在 V2EX 社区发帖指出，过去 Linux 桌面面临输入法、缩放、DRM 限制及应用缺失等顽疾，折腾成本高。随着信创推进带来常用软件补齐、Wine 趋于成熟，加之日常小麻烦可借助 AI 一键排查解决，Linux 凭借轻量、开源和高效率特性，其实用性已发生实质性改善。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "美国总统特朗普警告共和党人芯片出口法案将使台海冲突不可避免",
+      "topic": "行业动态",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "美国总统特朗普向国会共和党人发送消息称，新的芯片出口管制法案可能导致世界大战，并使针对台湾的攻击变得不可避免。该法案此前已在众议院和参议院获得通过，若未在年底前被总统否决将正式成为法律，此前中国已表示将采取坚决反制措施。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "NVIDIA 开源 GPU 加速仿真与机器学习框架 Warp",
+      "topic": "开源项目",
+      "url": "https://github.com/NVIDIA/warp",
+      "summary": "NVIDIA 开源了 Python 框架 Warp，该框架支持将常规 Python 函数即时编译为高效的 CPU 或 GPU 内核代码。它提供物理模拟、机器人学及几何处理等丰富图元，其内核具备可微性，可与 PyTorch、JAX 和 Paddle 等主流机器学习框架无缝集成。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "研究人员推出可处理任意模态数据的开源代理框架 Omni-Agent",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.35524",
+      "summary": "研究人员推出了开源代理框架 Omni-Agent，使任意大语言模型无需额外训练即可感知、理解和推理任意模态数据。该框架采用感知与思维分层设计，在硬任务上的感知准确率提升 10.1 个百分点，整体答案准确率平均提高 8.8 个百分点，并在多个主干模型上取得显著增益。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Simon Willison 讨论编程代理如何显著降低开发者对技术债的容忍度",
+      "topic": "社区热议",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "summary": "开发者 Simon Willison 近期结合对 Colin Percival 的访谈指出，随着编程代理工具的普及，开发者重构代码、更新测试和文档的成本大幅降低。这种开发模式的转变使得技术债务不再需要作为短期妥协被长期搁置，而是可以通过简单的提示词由代理在数分钟内作为侧任务完成。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Google 开源组合优化软件套件 OR-Tools 获得 16050 枚 Star",
+      "topic": "开源项目",
+      "url": "https://github.com/google/or-tools",
+      "summary": "Google 维护的组合优化开源软件套件 OR-Tools 在 GitHub 获得 16050 枚 Star，今日新增 649 枚。该套件包含 CP 和 CP-SAT 等约束规划求解器，以及 Glop 和 PDLP 等线性规划求解器，可为开发者高效解决组合优化问题。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "The Everything Project 开源项目获得 14813 枚 Star",
+      "topic": "开源项目",
+      "url": "https://github.com/HeyPuter/everything",
+      "summary": "旨在从零重构并开源全球主流软件的 The Everything Project 项目在 GitHub 获得 14813 枚 Star，今日新增 1529 枚。该单体仓库收录了办公、协作、创意工具及工程设计等多领域的开源替代方案，要求 Node.js 22.12 或更新版本运行。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "研究团队提出跨整个后训练轨迹追踪大模型事实回忆能力的新方法",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.38888",
+      "summary": "研究人员针对大语言模型后训练阶段的事实遗忘问题提出新测量方法，相关论文在 Hugging Face 获得 24 个 Upvotes 与 4 个评论。该研究通过在中间检查点进行重复采样，克服了传统方法仅对比两个检查点或掩盖单个事实的局限。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "研究团队提出从自主智能体迈向自我演化组织的 Organizational AGI 框架",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.31967",
+      "summary": "探讨 AI 从独立基础模型向自我演化组织转型的论文在 Hugging Face 获得 62 个 Upvotes 与 3 个评论。文章指出人类通过具备明确角色、共享记忆与规则的组织取得突破，而传统静态智能体流水线难以应对长跨度任务，亟需向组织化架构演进。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "研究团队推出供机器人进行并行训练与评估的混合神经模拟器 MoRA-World",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.40964",
+      "summary": "面向机器人学习的混合神经模拟器 MoRA-World 论文在 Hugging Face 获得 20 个 Upvotes 与 2 个评论。该系统结合了视频生成与显式 3D 引导，能够有效克服真实机器人硬件成本高及场景重置困难的痛点，支持并行运行测试。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Mercor 研究显示人类决赛选手在杂志漫画图文比赛中击败 GPT-6.2 Astra",
+      "topic": "社区热议",
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "summary": "在一项由 Mercor 进行的研究中，GPT-6.2 Astra 在《纽约客》漫画图文配文比赛中有 74% 的概率输给人类决赛选手。虽然 AI 模型在原创性和双关语运用上表现更优，但在简练度与清晰度上仍有不足，且 Claude、Gemini 和 Astra 作为评委时更偏爱 AI 生成的内容。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "V2EX 社区热议开发岗位记考勤的实际意义与管理弊端",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1267962",
+      "summary": "V2EX 社区近日围绕“开发岗位记考勤是否有意义”展开讨论，收获 56 条评论。多数参与讨论的网友认为，开发岗的核心在于代码质量与完成速度，早晚到岗不影响整体效率，精神饱满地工作两小时往往胜过迷迷糊糊度过一整天。"
     }
   ]
 }
