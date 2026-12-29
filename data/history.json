@@ -1,147 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-28T11:16:55.797474+08:00",
+  "last_updated": "2026-12-29T09:38:39.358548+08:00",
   "sent_items": {
-    "53fe902a8ac92f1f": {
-      "date": "2026-11-28",
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "source": "hackernews"
-    },
-    "ad63488950df2db9": {
-      "date": "2026-11-28",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "source": "hackernews"
-    },
-    "277f65ff2789828f": {
-      "date": "2026-11-28",
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "source": "hackernews"
-    },
-    "4260980a42a07640": {
-      "date": "2026-11-28",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "source": "hackernews"
-    },
-    "e3645970c8ef3efe": {
-      "date": "2026-11-28",
-      "title": "Citroën Hydraulic System",
-      "source": "hackernews"
-    },
-    "1fbd0c597f682fec": {
-      "date": "2026-11-28",
-      "title": "The Balatro Timeline",
-      "source": "hackernews"
-    },
-    "a82635468b5d64f4": {
-      "date": "2026-11-28",
-      "title": "Atari Homebrew Awards Cancelled",
-      "source": "hackernews"
-    },
-    "f534775ea8486ab8": {
-      "date": "2026-11-28",
-      "title": "9/UX: a Macintosh-inspired desktop for 9front",
-      "source": "hackernews"
-    },
-    "6eaa9ee99079e3af": {
-      "date": "2026-11-28",
-      "title": "Cyberpunk Television Shows",
-      "source": "hackernews"
-    },
-    "20e0bc09d36dd6c6": {
-      "date": "2026-11-28",
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "source": "hackernews"
-    },
-    "6c9ffd3597ce81aa": {
-      "date": "2026-11-28",
-      "title": "RightFont 2026",
-      "source": "producthunt"
-    },
-    "8e9301117455a25e": {
-      "date": "2026-11-28",
-      "title": "Onset",
-      "source": "producthunt"
-    },
-    "6081070e7715c727": {
-      "date": "2026-11-28",
-      "title": "Ploid",
-      "source": "producthunt"
-    },
-    "bdc0330a83f36616": {
-      "date": "2026-11-28",
-      "title": "Depost AI",
-      "source": "producthunt"
-    },
-    "e92137e8f6c7e12c": {
-      "date": "2026-11-28",
-      "title": "Form Action Store",
-      "source": "producthunt"
-    },
-    "6696d03e6fb90aa1": {
-      "date": "2026-11-28",
-      "title": "Wizstar R1",
-      "source": "producthunt"
-    },
-    "16902de19cb26645": {
-      "date": "2026-11-28",
-      "title": "Espresso 27",
-      "source": "producthunt"
-    },
-    "5b30578e4e9512df": {
-      "date": "2026-11-28",
-      "title": "Remove Silence",
-      "source": "producthunt"
-    },
-    "2acf69edfeccf12e": {
-      "date": "2026-11-28",
-      "title": "What was your win this week!?",
-      "source": "devto"
-    },
-    "46f88ea32c2906f7": {
-      "date": "2026-11-28",
-      "title": "How I built my own OS",
-      "source": "devto"
-    },
-    "2c1272353ae3dabb": {
-      "date": "2026-11-28",
-      "title": "Writing Is Really Fun, But My Luck Had Other Plans 🐿",
-      "source": "devto"
-    },
-    "ec6ed36cf2f8e74a": {
-      "date": "2026-11-28",
-      "title": "Thinking on Constrained Deployments: Gemma E4B on 4GB 1650",
-      "source": "devto"
-    },
-    "4c9e974af5f3ecb5": {
-      "date": "2026-11-28",
-      "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
-      "source": "devto"
-    },
-    "1714ab92815cef78": {
-      "date": "2026-11-28",
-      "title": "The Best Café in Town Turns People Away. Your System Should Too",
-      "source": "devto"
-    },
-    "21dfc4d5206b2484": {
-      "date": "2026-11-28",
-      "title": "Porting an ADK Research and Judge Loop to Strands on Bedrock AgentCore, With A2A 1.x",
-      "source": "devto"
-    },
-    "7df969fc7a652b5d": {
-      "date": "2026-11-28",
-      "title": "Introducing a Website That Absolutely Nobody Asked For",
-      "source": "devto"
-    },
-    "fc7da58c6bf823b7": {
-      "date": "2026-11-28",
-      "title": "Chasing down why Ansible stalled on a fresh Ubuntu 26.04 box",
-      "source": "devto"
-    },
-    "f44fded8b37c9417": {
-      "date": "2026-11-28",
-      "title": "How to Add Crash Reporting and Session Replay to a React Native App",
-      "source": "devto"
-    },
     "e400b7891ea4e250": {
       "date": "2026-11-29",
       "title": "Audible removes download option for purchased audiobooks",
@@ -4751,6 +4611,246 @@
       "date": "2026-12-28",
       "title": "Polyphase Looped Language Models",
       "source": "hf_papers"
+    },
+    "27467d6f5adec0c2": {
+      "date": "2026-12-29",
+      "title": "OpenAI 发布 8 篇论文，尝试通过形式化证明探索 BSD 猜想",
+      "source": "量子位 QbitAI"
+    },
+    "750de43a9871d5b9": {
+      "date": "2026-12-29",
+      "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+      "source": "rss"
+    },
+    "279a0dce26478c34": {
+      "date": "2026-12-29",
+      "title": "Anthropic 确认 Claude Desktop 曾包含用于反滥用的设备检查模块",
+      "source": "Hacker News"
+    },
+    "dc89ce1960174758": {
+      "date": "2026-12-29",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "hackernews"
+    },
+    "4565a6f70d920185": {
+      "date": "2026-12-29",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "hackernews"
+    },
+    "e7a8c561fb13a596": {
+      "date": "2026-12-29",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "hackernews"
+    },
+    "96a492b11ae27e09": {
+      "date": "2026-12-29",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "hackernews"
+    },
+    "bc2ee214ac05c023": {
+      "date": "2026-12-29",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "hackernews"
+    },
+    "c6adbdc30f001866": {
+      "date": "2026-12-29",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "hackernews"
+    },
+    "8167441bc5617677": {
+      "date": "2026-12-29",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "hackernews"
+    },
+    "12af2ef2c6b324aa": {
+      "date": "2026-12-29",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "hackernews"
+    },
+    "394a68d512b9b501": {
+      "date": "2026-12-29",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "hackernews"
+    },
+    "6006859f38e608fc": {
+      "date": "2026-12-29",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "hackernews"
+    },
+    "22c7fc098d616486": {
+      "date": "2026-12-29",
+      "title": "Agent WeChat 开源项目发布，支持多端与 AI 智能体直接调用微信",
+      "source": "GitHub Trending"
+    },
+    "73717d6489b48e63": {
+      "date": "2026-12-29",
+      "title": "Lusor 框架开源，支持主流 AI 智能体直接驱动真实手机应用",
+      "source": "GitHub Trending"
+    },
+    "c1baeb4d3fd15522": {
+      "date": "2026-12-29",
+      "title": "MiniMax 公开 AI 管家 Bunny 底层架构，单窗口支持 20 项并行任务",
+      "source": "量子位 QbitAI"
+    },
+    "480dfe6e28abc47f": {
+      "date": "2026-12-29",
+      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "source": "rss"
+    },
+    "16ffef41f216e10c": {
+      "date": "2026-12-29",
+      "title": "腾讯云发布企业级 Token 治理实践指南，剖析 20% 任务消耗 80% 预算痛点",
+      "source": "量子位 QbitAI"
+    },
+    "5e06450963f84d92": {
+      "date": "2026-12-29",
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "source": "rss"
+    },
+    "ed579f9d52839986": {
+      "date": "2026-12-29",
+      "title": "NumericBridge 推出开源框架，自动诊断与修复 GPU 和 NPU 栈间数值差异",
+      "source": "HF Daily Papers"
+    },
+    "4c3f29d9ea7b8162": {
+      "date": "2026-12-29",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "source": "hf_papers"
+    },
+    "c892feb157da24ce": {
+      "date": "2026-12-29",
+      "title": "哈佛、斯坦福与 MIT 研究警告：用户可能需为自主 AI 代理的行为承担法律责任",
+      "source": "The Decoder"
+    },
+    "df9d7d554d49c5a2": {
+      "date": "2026-12-29",
+      "title": "Users could be liable for what AI agents do, even when they have little control over them",
+      "source": "rss"
+    },
+    "8b72498aca467558": {
+      "date": "2026-12-29",
+      "title": "谷歌宣布将于 2027 年 1 月起禁止未获许可的 AI 代理访问其广告管理平台",
+      "source": "The Decoder"
+    },
+    "f45846bc6a4c785b": {
+      "date": "2026-12-29",
+      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+      "source": "rss"
+    },
+    "cf3c0413fa8bc5cb": {
+      "date": "2026-12-29",
+      "title": "Senior SWE-bench 基准测试显示，模糊提示词显著限制了 AI 编程代理的表现",
+      "source": "The Decoder"
+    },
+    "5ff0b39e57e3f434": {
+      "date": "2026-12-29",
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "source": "rss"
+    },
+    "16c7e06bd4ef1691": {
+      "date": "2026-12-29",
+      "title": "DeepMind 研究指出，AI 尚不具备高效协作能力是当前人类工作岗位未被颠覆的主因",
+      "source": "The Decoder"
+    },
+    "97dd207cff7f7f9c": {
+      "date": "2026-12-29",
+      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers",
+      "source": "rss"
+    },
+    "9c8a99bb3716564c": {
+      "date": "2026-12-29",
+      "title": "V2EX 社区热议：不会编程的普通人使用 AI 独立开发软件的扩散范围",
+      "source": "V2EX"
+    },
+    "92358bc3dbdbd550": {
+      "date": "2026-12-29",
+      "title": "都说现在不会编程的人也能做软件, 有点儿好奇,这里手的\"不会编程的人\" 已经扩散到多大范围了?",
+      "source": "v2ex"
+    },
+    "7459cc682189e17f": {
+      "date": "2026-12-29",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "source": "hackernews"
+    },
+    "a14b807be76427e9": {
+      "date": "2026-12-29",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "source": "hackernews"
+    },
+    "e679838001e5f617": {
+      "date": "2026-12-29",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "source": "hackernews"
+    },
+    "4a8479704a8ac255": {
+      "date": "2026-12-29",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "source": "hackernews"
+    },
+    "f1651a71a483545b": {
+      "date": "2026-12-29",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "source": "hackernews"
+    },
+    "6e52bf7bd31cea39": {
+      "date": "2026-12-29",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "source": "hackernews"
+    },
+    "331d22111f919a6c": {
+      "date": "2026-12-29",
+      "title": "Major breach of Ansible's official registry",
+      "source": "hackernews"
+    },
+    "bdde3e38d9d0c30c": {
+      "date": "2026-12-29",
+      "title": "Major breach of Ansible's official registry",
+      "source": "hackernews"
+    },
+    "fdd218ac99dad684": {
+      "date": "2026-12-29",
+      "title": "Geoffrey Hinton wants open weights banned",
+      "source": "hackernews"
+    },
+    "b8869f271cadb6bb": {
+      "date": "2026-12-29",
+      "title": "Geoffrey Hinton wants open weights banned",
+      "source": "hackernews"
+    },
+    "9f5ccdf7bc458e1d": {
+      "date": "2026-12-29",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "source": "hackernews"
+    },
+    "c89e6f441c0e4c86": {
+      "date": "2026-12-29",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "source": "hackernews"
+    },
+    "2853cf88df09d06c": {
+      "date": "2026-12-29",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "source": "hackernews"
+    },
+    "95e0270f78da5a00": {
+      "date": "2026-12-29",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "source": "rss"
+    },
+    "f35e1b1032323da9": {
+      "date": "2026-12-29",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "source": "rss"
+    },
+    "67dcc16ab20484e1": {
+      "date": "2026-12-29",
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "source": "rss"
+    },
+    "b7efef67ed2a2de9": {
+      "date": "2026-12-29",
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "source": "rss"
     }
   },
   "sent_events": [
@@ -5187,6 +5287,90 @@
       "topic": "社区热议",
       "url": "https://www.v2ex.com/t/1267962",
       "summary": "V2EX 社区近日围绕“开发岗位记考勤是否有意义”展开讨论，收获 56 条评论。多数参与讨论的网友认为，开发岗的核心在于代码质量与完成速度，早晚到岗不影响整体效率，精神饱满地工作两小时往往胜过迷迷糊糊度过一整天。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "OpenAI 发布 8 篇论文，尝试通过形式化证明探索 BSD 猜想",
+      "topic": "论文研究",
+      "url": "https://www.qbitai.com/2026/12/519877.html",
+      "summary": "OpenAI 在 GitHub 公布 8 篇数学论文及 430 万行形式化证明代码，宣称在有理数域及阿贝尔簇上对 BSD 猜想取得进展。目前 MIT 研究人员正利用 Claude Code 对相关命题进行形式化验证，但克雷数学研究所强调，计算机辅助证明与数学界认可的严谨证明之间仍存在显著差距。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Anthropic 确认 Claude Desktop 曾包含用于反滥用的设备检查模块",
+      "topic": "行业动态",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "summary": "Anthropic 工程师确认，2026 年 12 月发布的 Claude Desktop 部分版本中包含名为 Umber Finch 的加密模块，旨在识别账号农场与转售商。官方表示该模块未读取聊天记录，目前已在 20.3155.2 等版本中彻底移除。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Agent WeChat 开源项目发布，支持多端与 AI 智能体直接调用微信",
+      "topic": "开源项目",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "summary": "开源项目 Agent WeChat 允许用户通过桌面端、命令行、HTTP API 或 OpenClaw 智能体直接使用微信功能，无需运行官方微信客户端。该项目基于 Rust 语言编写，支持消息、富媒体、语音通话及 Linux 配置文件兼容。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Lusor 框架开源，支持主流 AI 智能体直接驱动真实手机应用",
+      "topic": "开源项目",
+      "url": "https://github.com/lusor-ai/lusor",
+      "summary": "开源项目 Lusor 允许 Claude、ChatGPT、Cursor 等主流 AI 编码助手或通过 SDK 直接驱动真实的 iPhone 与 Android 应用。该工具支持本地 CLI、MCP 服务及云端手机，结合确定性脚本与 AI 智能体实现跨应用自动化操作。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "MiniMax 公开 AI 管家 Bunny 底层架构，单窗口支持 20 项并行任务",
+      "topic": "模型与产品发布",
+      "url": "https://www.qbitai.com/2026/12/519897.html",
+      "summary": "MiniMax 公开披露了 AI 管家 Bunny 的底层架构，实现单窗口统筹多任务并行处理。通过一条可维持数月的主对话，该系统最多可同时推进 20 项独立任务，大幅提升了长文本交互与复杂任务管理的效率。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "腾讯云发布企业级 Token 治理实践指南，剖析 20% 任务消耗 80% 预算痛点",
+      "topic": "行业动态",
+      "url": "https://www.qbitai.com/2026/12/519889.html",
+      "summary": "腾讯云发布《企业级Token治理实践指南》，拆解企业 AI 消耗来源及成本结构。报告指出 Token 用量暴涨不等于业务增长，并探讨了如何按任务精确算账以兼顾成本与实际业务效果。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "NumericBridge 推出开源框架，自动诊断与修复 GPU 和 NPU 栈间数值差异",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.41334",
+      "summary": "研究人员推出 NumericBridge 开源框架，用于诊断和缓解推理、微调及强化学习中跨 GPU 和 NPU 栈的数值差异。该框架利用智能体自主运行实验、定位成因并验证修复方案，在 HackerFace 获 15 票支持。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "哈佛、斯坦福与 MIT 研究警告：用户可能需为自主 AI 代理的行为承担法律责任",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+      "summary": "哈佛大学、斯坦福大学和麻省理工学院的研究人员警告称，用户可能需要为 AI 代理的错误承担责任，尽管用户对其控制力有限。在审查的 88 个系统提示词中，约 40% 包含可能与用户利益相悖的指令，研究建议责任划分应回归实际控制方。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "谷歌宣布将于 2027 年 1 月起禁止未获许可的 AI 代理访问其广告管理平台",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "summary": "谷歌宣布自 2027 年 1 月起，AI 代理和自主浏览器必须获得谷歌许可方可访问 Ad Manager 平台。虽然谷歌 Ads 此前已有类似限制，但官方表示此次调整并非对 AI 代理采取一刀切的全面封禁。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Senior SWE-bench 基准测试显示，模糊提示词显著限制了 AI 编程代理的表现",
+      "topic": "社区热议",
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "summary": "全新 Senior SWE-bench 基准测试表明，使用简短指令而非详细提示词时，顶级 AI 模型在编程任务中的正确率与代码质量表现受限。在测试的 18 个领先模型中，表现最好的 Claude Fable 5 得分仅为 34.6%，而提供更精确的指令能使正确解法比例平均提升 24.6 个百分点。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "DeepMind 研究指出，AI 尚不具备高效协作能力是当前人类工作岗位未被颠覆的主因",
+      "topic": "社区热议",
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "summary": "谷歌 DeepMind 研究人员构建的理论模型表明，当前 AI 模型擅长单项任务但缺乏团队协作能力，这解释了 AI 尚未对宏观经济造成冲击的原因。人类团队凭借马赛克智能占据优势，一旦 AI 解决协作瓶颈，公司规模与薪酬体系或将发生剧烈变化。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "V2EX 社区热议：不会编程的普通人使用 AI 独立开发软件的扩散范围",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1268129",
+      "summary": "V2EX 社区近日出现关于“不会编程的人能否独立做软件”的讨论，引发 65 条评论关注。发帖人指出，虽然产品经理和设计师具备软件相关背景，但目前难以准确评估完全不沾边的人群是否已能借助 AI 实现独立开发。"
     }
   ]
 }
