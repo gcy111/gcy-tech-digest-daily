@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-29T12:26:58.662479+08:00",
+  "last_updated": "2026-12-29T19:35:04.095050+08:00",
   "sent_items": {
     "e400b7891ea4e250": {
       "date": "2026-11-29",
@@ -5056,6 +5056,256 @@
       "date": "2026-12-29",
       "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
       "source": "hf_papers"
+    },
+    "6e9c5a3c5b518331": {
+      "date": "2026-12-29",
+      "title": "OpenAI 发布 Codex Cloud 实时预览功能，支持在浏览器与手机端调试应用",
+      "source": "The Decoder"
+    },
+    "d242c45cda490c0c": {
+      "date": "2026-12-29",
+      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+      "source": "rss"
+    },
+    "f18c8f49c40a8f4c": {
+      "date": "2026-12-29",
+      "title": "OpenAI 发布 Codex Cloud 实时预览功能，支持在浏览器与手机端调试应用",
+      "source": "量子位 QbitAI"
+    },
+    "2dcc5e148c6d373d": {
+      "date": "2026-12-29",
+      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+      "source": "rss"
+    },
+    "11c8d3517cc90832": {
+      "date": "2026-12-29",
+      "title": "OpenAI 计划于 2027 年上半年上市，战略重心转向收入增长与算力效率",
+      "source": "The Decoder"
+    },
+    "c020f2e4d045e97a": {
+      "date": "2026-12-29",
+      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+      "source": "rss"
+    },
+    "9e59cecd24074da0": {
+      "date": "2026-12-29",
+      "title": "微软测试表明去中心化的 AI 编码代理团队在大型项目中表现更佳且成本更低",
+      "source": "The Decoder"
+    },
+    "b7d7e89ea98031c8": {
+      "date": "2026-12-29",
+      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+      "source": "rss"
+    },
+    "3e548f05b94594c4": {
+      "date": "2026-12-29",
+      "title": "开源项目 Render Anything Engine 上线，支持通过 AI 使用 React 与 TypeScript 渲染多媒体",
+      "source": "GitHub Trending"
+    },
+    "0bb05dce14fab72b": {
+      "date": "2026-12-29",
+      "title": "研究团队开源 LLaDA3.0-Live 全双工语音模型，实现流式实时交互",
+      "source": "HF Daily Papers"
+    },
+    "0a6e347abc264bff": {
+      "date": "2026-12-29",
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "source": "hf_papers"
+    },
+    "cc5c529bc47f6814": {
+      "date": "2026-12-29",
+      "title": "Anthropic 估值突破 2 万亿美元，但开发者社区情绪跌至冰点",
+      "source": "Latent Space"
+    },
+    "d364492844af413c": {
+      "date": "2026-12-29",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trilli",
+      "source": "rss"
+    },
+    "332e4e3d0c102d41": {
+      "date": "2026-12-29",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trilli",
+      "source": "rss"
+    },
+    "bf01d8f93246053b": {
+      "date": "2026-12-29",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trilli",
+      "source": "rss"
+    },
+    "99c95dc0cb9006c9": {
+      "date": "2026-12-29",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trilli",
+      "source": "rss"
+    },
+    "e205fd8cd0e35c1f": {
+      "date": "2026-12-29",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trilli",
+      "source": "rss"
+    },
+    "dbf2e0c2e3577148": {
+      "date": "2026-12-29",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trilli",
+      "source": "rss"
+    },
+    "c41c440b86bcdbd4": {
+      "date": "2026-12-29",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trilli",
+      "source": "rss"
+    },
+    "5799f5022dc4d64d": {
+      "date": "2026-12-29",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trilli",
+      "source": "rss"
+    },
+    "44d1b13bd3b85aef": {
+      "date": "2026-12-29",
+      "title": "Sand.ai 开源视频生成模型 MAGI-2 并放出全套代码与权重",
+      "source": "量子位 QbitAI"
+    },
+    "2feb3b39b9ded00b": {
+      "date": "2026-12-29",
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "source": "rss"
+    },
+    "42e0b283e3364a51": {
+      "date": "2026-12-29",
+      "title": "研究人员提出 SpeedCUA 计算机使用代理，通过异步自对弈降低推理延迟",
+      "source": "HF Daily Papers"
+    },
+    "19fa6acf65e619ad": {
+      "date": "2026-12-29",
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "source": "hf_papers"
+    },
+    "6d5426ee11a00f1b": {
+      "date": "2026-12-29",
+      "title": "跨平台免费 AI 截图软件 Snippai 发布 1.0 版本，支持图文提取与公式转换",
+      "source": "V2EX"
+    },
+    "60c7bd06fc2c4c85": {
+      "date": "2026-12-29",
+      "title": "免费 AI 截图软件，历经 2 年迭代，终于发布 1.0 版本",
+      "source": "v2ex"
+    },
+    "f1b6cfbbaa550471": {
+      "date": "2026-12-29",
+      "title": "V2EX 开发者分享 2027 年最新 AI 编程工作流，日常编码多 agent 化",
+      "source": "V2EX"
+    },
+    "74b89b1e1baa8744": {
+      "date": "2026-12-29",
+      "title": "快 2027 年了，大家现在都是怎么写代码的？",
+      "source": "v2ex"
+    },
+    "e875d7a14de9332e": {
+      "date": "2026-12-29",
+      "title": "快 2027 年了，大家现在都是怎么写代码的？",
+      "source": "v2ex"
+    },
+    "4965d2bb6daa43ac": {
+      "date": "2026-12-29",
+      "title": "快 2027 年了，大家现在都是怎么写代码的？",
+      "source": "v2ex"
+    },
+    "e754bf2eeac7142d": {
+      "date": "2026-12-29",
+      "title": "DeepSeek 相关作者发文感慨身处人类黄金时代，算力硬件迎来华为卡支持",
+      "source": "量子位 QbitAI"
+    },
+    "a014641a3f0dee5a": {
+      "date": "2026-12-29",
+      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+      "source": "rss"
+    },
+    "e33a5584ce842439": {
+      "date": "2026-12-29",
+      "title": "Amazon Health AI 被指可通过自然语言暴露自身代码的潜在安全漏洞",
+      "source": "The Decoder"
+    },
+    "e6fcc4b5668d5c5c": {
+      "date": "2026-12-29",
+      "title": "Amazon's Health AI points out potential security flaws in its own code",
+      "source": "rss"
+    },
+    "09d7ff3fa5cdcc54": {
+      "date": "2026-12-29",
+      "title": "What will enter the public domain in 2027?",
+      "source": "hackernews"
+    },
+    "bfac6fac248f6ce8": {
+      "date": "2026-12-29",
+      "title": "What will enter the public domain in 2027?",
+      "source": "hackernews"
+    },
+    "a4dc3b347634eb47": {
+      "date": "2026-12-29",
+      "title": "What will enter the public domain in 2027?",
+      "source": "hackernews"
+    },
+    "57acd9b91c2c5b66": {
+      "date": "2026-12-29",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "source": "hackernews"
+    },
+    "682aefd63df367a8": {
+      "date": "2026-12-29",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "source": "hackernews"
+    },
+    "c8dba05f3d537405": {
+      "date": "2026-12-29",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "source": "hackernews"
+    },
+    "33cc158acc2c3b9f": {
+      "date": "2026-12-29",
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "source": "hf_papers"
+    },
+    "908f012c1dd9796d": {
+      "date": "2026-12-29",
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "source": "hf_papers"
+    },
+    "818e1a837a6cd279": {
+      "date": "2026-12-29",
+      "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+      "source": "hf_papers"
+    },
+    "af77439c2a5a83ad": {
+      "date": "2026-12-29",
+      "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+      "source": "hf_papers"
+    },
+    "5f564e9dc5c7a041": {
+      "date": "2026-12-29",
+      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "source": "rss"
+    },
+    "c6c570d3bc0e8470": {
+      "date": "2026-12-29",
+      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "source": "rss"
+    },
+    "c4dfd2e9f47598a9": {
+      "date": "2026-12-29",
+      "title": "花了半年做了个浏览器本地编辑 PDF 的工具，送 20 个终身 License",
+      "source": "v2ex"
+    },
+    "2fccc944bdd3fa74": {
+      "date": "2026-12-29",
+      "title": "花了半年做了个浏览器本地编辑 PDF 的工具，送 20 个终身 License",
+      "source": "v2ex"
+    },
+    "0bb727c61c52457f": {
+      "date": "2026-12-29",
+      "title": "北京 35+ 前端被裁后的下篇",
+      "source": "v2ex"
+    },
+    "890394a38a723dd4": {
+      "date": "2026-12-29",
+      "title": "北京 35+ 前端被裁后的下篇",
+      "source": "v2ex"
     }
   },
   "sent_events": [
@@ -5653,6 +5903,90 @@
       "topic": "行业动态",
       "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "summary": "当前 AI 并没有引发大规模失业，但对初级程序员岗位形成了挤压，同时催生了更多的修复工作与网络防御需求。这种代码生成方式可能为企业带来更多需要补救的软件安全隐患。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "OpenAI 发布 Codex Cloud 实时预览功能，支持在浏览器与手机端调试应用",
+      "topic": "模型与产品发布",
+      "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+      "summary": "OpenAI 为 Codex Cloud 推出了 iOS 应用的实时交互预览功能，ChatGPT Plus、Pro 及 Business 用户可在浏览器或 iPhone 直接调试云端生成的应用。该功能省去了本地配置 Xcode 的繁琐流程，但在原生应用的最终编译和真机安装阶段仍需 Mac 支持。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "OpenAI 计划于 2027 年上半年上市，战略重心转向收入增长与算力效率",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "summary": "OpenAI 总裁 Greg Brockman 透露公司将把核心业务指标转向顶线收入和计算效率，为 2027 年上半年的公开上市做准备。公司计划通过专用模型、广告、自有芯片及微软、亚马逊和谷歌等云合作伙伴扩大销售，应对日益增长的商业化审查压力。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "微软测试表明去中心化的 AI 编码代理团队在大型项目中表现更佳且成本更低",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "summary": "微软测试显示，当 AI 编码代理能够自主决定团队规模和分工、且没有固定主管时，它们在大型项目上的表现更好且成本更低。不过测试也暴露出协作漏洞，如主代理可能未能合理分配任务或遗漏关键模块的代码编写。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "开源项目 Render Anything Engine 上线，支持通过 AI 使用 React 与 TypeScript 渲染多媒体",
+      "topic": "开源项目",
+      "url": "https://github.com/shinyobjectz/raea",
+      "summary": "开源项目 Render Anything Engine (raea) 允许用户通过 AI 使用 React 和 TypeScript 编写视频、3D 场景和游戏，并在本地 GPU 上进行渲染。该应用提供时间轴编辑、3D 场景交互及本地文件智能检索功能，支持 macOS、Windows 和 Linux 系统。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "研究团队开源 LLaDA3.0-Live 全双工语音模型，实现流式实时交互",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.44721",
+      "summary": "开源社区推出了 LLaDA3.0-Live 全双工语音到语音模型，集成流式音频编码器、7.9B 混合专家语言骨干网络 Thinker 及表达性流式音频解码器 Talker。该模型专为实时交互设计，将感知、生成与委派对齐至统一因果时间线，单项获得 40 个赞。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Anthropic 估值突破 2 万亿美元，但开发者社区情绪跌至冰点",
+      "topic": "社区热议",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "summary": "Anthropic 的估值近期正式超过 2 万亿美元，但开发者对该公司的满意度却降至新低。知名开发者 Gergely Orosz 宣布卸载 Claude Desktop，相关争议成为 Hacker News 讨论热点。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Sand.ai 开源视频生成模型 MAGI-2 并放出全套代码与权重",
+      "topic": "开源项目",
+      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "summary": "Sand.ai 正式开源了视频生成模型 MAGI-2，并向社区放出了全套代码和模型权重。该开源举措旨在加速国产算力的适配与视频生成技术的发展。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "研究人员提出 SpeedCUA 计算机使用代理，通过异步自对弈降低推理延迟",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.41976",
+      "summary": "研究团队推出了面向实时计算机使用的 SpeedCUA 异步执行器-监督者代理，有效解决了高推理延迟限制。其中 4B 执行器负责 GUI 与编码动作，27B 监督者负责规划与纠错，并通过协同自对弈强化学习提升协作效率。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "跨平台免费 AI 截图软件 Snippai 发布 1.0 版本，支持图文提取与公式转换",
+      "topic": "开源项目",
+      "url": "https://www.v2ex.com/t/1268559#reply3",
+      "summary": "历经两年迭代的免费 AI 截图工具 Snippai 正式发布 1.0 版本。该软件支持 macOS、Windows 和 Linux 系统，能够通过截图自动识别文字、翻译外文、复制表格、转换 LaTeX 公式并支持交互式计算。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "V2EX 开发者分享 2027 年最新 AI 编程工作流，日常编码多 agent 化",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1268502#reply17",
+      "summary": "V2EX 社区开发者分享了面向 2027 年的日常 AI 编程工作流现状。目前的工作流已深度依赖多个 Agent 协同，包括用 ChatGPT 做需求与 UI 设计、Codex 与 Claude Code 编写代码，并使用 Agents Anywhere 进行多智能体管理。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "DeepSeek 相关作者发文感慨身处人类黄金时代，算力硬件迎来华为卡支持",
+      "topic": "社区热议",
+      "url": "https://www.qbitai.com/2026/12/519988.html",
+      "summary": "DeepSeek“才华埋昨天”作者发文表达对当前大模型行业进展的感慨，并提到今年引入了大量华为算力卡支持。相关言论引发行业对算力生态与研发速度的广泛关注。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Amazon Health AI 被指可通过自然语言暴露自身代码的潜在安全漏洞",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+      "summary": "安全公司 Rein Security 近期利用日常自然语言，成功引导 Amazon 旗下的健康 AI 助手描述其底层代码，并指出可能威胁患者数据安全的潜在风险。Amazon 对此回应称，研究人员夸大了该漏洞的实际危险程度。该事件引发了业界对医疗领域 AI 助手代码安全与提示词注入风险的持续关注。"
     }
   ]
 }
