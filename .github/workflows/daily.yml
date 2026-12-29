@@ -4,6 +4,8 @@ on:
   # 每天 UTC 22:37 运行 = 北京时间 06:37（避开整点减少延迟）
   schedule:
     - cron: '37 22 * * *'
+    - cron: '37 23 * * *'
+    - cron: '37 3 * * *'
 
   # 手动触发（支持 dry_run 仅生成预览 HTML 不发件、不写历史）
   workflow_dispatch:
