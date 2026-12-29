@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-29T09:38:39.358548+08:00",
+  "last_updated": "2026-12-29T12:26:58.662479+08:00",
   "sent_items": {
     "e400b7891ea4e250": {
       "date": "2026-11-29",
@@ -4851,6 +4851,211 @@
       "date": "2026-12-29",
       "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
       "source": "rss"
+    },
+    "b4111e5405460a03": {
+      "date": "2026-12-29",
+      "title": "Abdelrahman Elsayed 等人提出循环权重空间编程，让 LLM 编写的 Transformer 解决复杂迷宫算法推理",
+      "source": "HF Daily Papers"
+    },
+    "26aa350856bedcde": {
+      "date": "2026-12-29",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "source": "hf_papers"
+    },
+    "c7b9f618dd9ff1b3": {
+      "date": "2026-12-29",
+      "title": "Andrea Miele 等人发布 Basil 1B：基于资源高效训练的推理扩散语言模型",
+      "source": "HF Daily Papers"
+    },
+    "f1dd87d4c56b2491": {
+      "date": "2026-12-29",
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "source": "hf_papers"
+    },
+    "d4495cd37dec3439": {
+      "date": "2026-12-29",
+      "title": "Debangshu Banerjee 等人推出 SteerGen：利用数据时间策略引导 LLM 智能体修正错误",
+      "source": "HF Daily Papers"
+    },
+    "25a7fad6b3f08232": {
+      "date": "2026-12-29",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal",
+      "source": "hf_papers"
+    },
+    "532417b02dc5c4c9": {
+      "date": "2026-12-29",
+      "title": "DeepSeek 工程师刘胜与的观点引发关注：探讨开源竞争与 AI 发展",
+      "source": "Hacker News"
+    },
+    "562c3293cffcea5e": {
+      "date": "2026-12-29",
+      "title": "The Mind of a DeepSeek Engineer",
+      "source": "hackernews"
+    },
+    "dc416cbca48a23b0": {
+      "date": "2026-12-29",
+      "title": "The Mind of a DeepSeek Engineer",
+      "source": "hackernews"
+    },
+    "0477e04ae3d64c27": {
+      "date": "2026-12-29",
+      "title": "openJiuwen 的 JiuwenRouter 拿下模型路由双榜第一并实现显著降本",
+      "source": "量子位 QbitAI"
+    },
+    "bc3497905b55f5c4": {
+      "date": "2026-12-29",
+      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "source": "rss"
+    },
+    "f8446f3c03349514": {
+      "date": "2026-12-29",
+      "title": "开发者探讨使用 Codex CLI 搭配 Ego Browser 搭建前端开发工作流",
+      "source": "V2EX"
+    },
+    "039ae43b7f4a6d37": {
+      "date": "2026-12-29",
+      "title": "Codex CLI + Ego Browser 有这么搭配干活的吗？",
+      "source": "v2ex"
+    },
+    "3bd359fb6add49b3": {
+      "date": "2026-12-29",
+      "title": "研究团队推出 CADFlow 基准测试以评估多模态智能体在 CAD 任务中的表现",
+      "source": "HF Daily Papers"
+    },
+    "f9e4ce18613c3d65": {
+      "date": "2026-12-29",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "source": "hf_papers"
+    },
+    "a4adfd162232abc8": {
+      "date": "2026-12-29",
+      "title": "开发者社区热议 AI 编程普及带来的工程质量与维护挑战",
+      "source": "V2EX"
+    },
+    "3aa775c316596239": {
+      "date": "2026-12-29",
+      "title": "AI 时代工程质量问题？",
+      "source": "v2ex"
+    },
+    "3352176bbec7dfb3": {
+      "date": "2026-12-29",
+      "title": "风投与科技高管总结 2027 年 AI 创业者应对平台级竞争的五大生存法则",
+      "source": "TechCrunch AI"
+    },
+    "7019fb7f15a63b33": {
+      "date": "2026-12-29",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "source": "rss"
+    },
+    "a61d39fada50c10c": {
+      "date": "2026-12-29",
+      "title": "分析显示 AI 智能体与同行评议正推动科学研究中统计方法的标准化",
+      "source": "The Decoder"
+    },
+    "f3ab6c5b0c649167": {
+      "date": "2026-12-29",
+      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+      "source": "rss"
+    },
+    "299ab4d00e359229": {
+      "date": "2026-12-29",
+      "title": "科技媒体分析指出 AI 在职场普及的同时可能带来更多安全漏洞",
+      "source": "TechCrunch AI"
+    },
+    "c2d2f086a28f2e8c": {
+      "date": "2026-12-29",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "source": "rss"
+    },
+    "82f80a0164152c5d": {
+      "date": "2026-12-29",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "source": "hf_papers"
+    },
+    "0ac2dcd1169d2c04": {
+      "date": "2026-12-29",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "source": "hf_papers"
+    },
+    "9ae9680140cb5c17": {
+      "date": "2026-12-29",
+      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "source": "hf_papers"
+    },
+    "5fac83323c46fdf2": {
+      "date": "2026-12-29",
+      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "source": "hf_papers"
+    },
+    "fc0c8b53570233f0": {
+      "date": "2026-12-29",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "source": "hf_papers"
+    },
+    "5e3fb48c5979d5a8": {
+      "date": "2026-12-29",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "source": "hf_papers"
+    },
+    "579bb0124035d9a1": {
+      "date": "2026-12-29",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality an",
+      "source": "hf_papers"
+    },
+    "5e050afcc1ff3107": {
+      "date": "2026-12-29",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality an",
+      "source": "hf_papers"
+    },
+    "d46076afc7779ff9": {
+      "date": "2026-12-29",
+      "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+      "source": "hf_papers"
+    },
+    "fdd6a5fbade40c92": {
+      "date": "2026-12-29",
+      "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+      "source": "hf_papers"
+    },
+    "25bb7aaa77978451": {
+      "date": "2026-12-29",
+      "title": "Can a word-guessing game keep AI under control?",
+      "source": "rss"
+    },
+    "c4701de25b4d5200": {
+      "date": "2026-12-29",
+      "title": "Can a word-guessing game keep AI under control?",
+      "source": "rss"
+    },
+    "0d7fc4657a667c0c": {
+      "date": "2026-12-29",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "source": "rss"
+    },
+    "3c720a3fcef173cd": {
+      "date": "2026-12-29",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "source": "rss"
+    },
+    "164c2cd40711817d": {
+      "date": "2026-12-29",
+      "title": "一觉醒来 Gemini 又重置了，大家还蹬得动吗？",
+      "source": "v2ex"
+    },
+    "8127953e1d8b00f1": {
+      "date": "2026-12-29",
+      "title": "一觉醒来 Gemini 又重置了，大家还蹬得动吗？",
+      "source": "v2ex"
+    },
+    "8085f191134ced73": {
+      "date": "2026-12-29",
+      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+      "source": "hf_papers"
+    },
+    "c018365abd39f0e8": {
+      "date": "2026-12-29",
+      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+      "source": "hf_papers"
     }
   },
   "sent_events": [
@@ -5371,6 +5576,83 @@
       "topic": "社区热议",
       "url": "https://www.v2ex.com/t/1268129",
       "summary": "V2EX 社区近日出现关于“不会编程的人能否独立做软件”的讨论，引发 65 条评论关注。发帖人指出，虽然产品经理和设计师具备软件相关背景，但目前难以准确评估完全不沾边的人群是否已能借助 AI 实现独立开发。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Abdelrahman Elsayed 等人提出循环权重空间编程，让 LLM 编写的 Transformer 解决复杂迷宫算法推理",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.41432",
+      "summary": "研究人员提出通过循环权重空间编程（Looped Weight-Space Programming）将大模型算法直接写入 Transformer 模块权重中。在 Maze-Hard 迷宫测试中，拥有 2 万参数的手工写入 Transformer 模型实现了 100% 的解决率，且泛化能力可扩展至 10 万乘 10 万的超大迷宫。该方法迁移至其他 8 个基准测试，每个任务的 Token 成本仅需 1 至 37 美元。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Andrea Miele 等人发布 Basil 1B：基于资源高效训练的推理扩散语言模型",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.37545",
+      "summary": "研究团队推出 10 亿参数的块扩散语言模型 Basil 1B，专攻数学、代码与科学推理。该模型预训练与微调消耗 890 亿 Token 及 1500 个 H200 GPU 小时。在多项推理基准上，其性能匹敌参数量大 1.7 至 8 倍的扩散模型。得益于自博弈解码器与专用推理引擎，该模型在单张 H200 上最佳精度下可达每秒 900 Token，FP8 模式下超过 1400 Token。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Debangshu Banerjee 等人推出 SteerGen：利用数据时间策略引导 LLM 智能体修正错误",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.39241",
+      "summary": "研究团队开发了声明式策略语言 WO-TDL 与 SteerGen 系统，用于引导大模型智能体在多轮工具调用中避免违规动作。该系统能够预计算动作合规性，在拒绝错误操作时提供包含替代参数和前置动作序列的行动反馈。在 tau-bench 和 MANTRA 基准测试中，SteerGen 将任务完成准确率最多提升了 18.4 个百分点。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "DeepSeek 工程师刘胜与的观点引发关注：探讨开源竞争与 AI 发展",
+      "topic": "社区热议",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "summary": "近期，DeepSeek 内核优化研究员刘胜与在 9 月发表的文章《我不得不把才华埋葬在昨天》在 Hacker News 引起讨论。文中探讨了开源与闭源路线之争、AI 递归自改进带来的社会变革，以及他对技术垄断风险的担忧。刘胜与表达了在 AI 快速迭代背景下，通过自我革新以应对技术更迭的职业态度。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "openJiuwen 的 JiuwenRouter 拿下模型路由双榜第一并实现显著降本",
+      "topic": "行业动态",
+      "url": "https://www.qbitai.com/2026/12/519915.html",
+      "summary": "openJiuwen 团队的 JiuwenRouter 在模型路由双榜中夺得第一，在保持输出质量不降的前提下，成本节省率最高达 66.5%。该路由机制有效降低了多模型调用开销，为大模型落地提供了高性价比的分配方案。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "开发者探讨使用 Codex CLI 搭配 Ego Browser 搭建前端开发工作流",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1268416#reply1",
+      "summary": "有开发者分享了利用 Codex CLI 联合 Ego Browser 开展前端项目开发与自动化测试的实践经验。该组合能够辅助进行浏览器调试和页面操作，但目前仍需频繁手动确认，社区正探索更完整的 AI 闭环方案。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "研究团队推出 CADFlow 基准测试以评估多模态智能体在 CAD 任务中的表现",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.41332",
+      "summary": "研究人员推出了 CADFlow 基准测试，包含 130 个跨越机械设计、建筑和电路设计等五个领域的专业 CAD 任务。该基准旨在评估多模态大模型在长周期工具使用和视觉空间推理任务中的可靠性表现。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "开发者社区热议 AI 编程普及带来的工程质量与维护挑战",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1268364#reply35",
+      "summary": "多位开发者在社区讨论了全面采用 AI 辅助编程后对软件工程质量的影响。部分观点指出，AI 虽能快速生成短期原型，但也带来了测试环境无法稳定运行和后续维护困难等隐患。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "风投与科技高管总结 2027 年 AI 创业者应对平台级竞争的五大生存法则",
+      "topic": "行业动态",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary": "随着 OpenAI 等头部大厂不断拓展新市场，一位风险投资人和两位科技高管为 AI 初创企业创始人总结了五条生存经验。这些建议旨在帮助创业公司在巨头快速吞噬路线图的背景下保持自身竞争优势。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "分析显示 AI 智能体与同行评议正推动科学研究中统计方法的标准化",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+      "summary": "分析显示 AI 智能体正影响科学家的统计方法选择，且 AI 辅助的同行评议正强化这一偏好。对 140 万篇预印本的分析表明，某些研究实践在 2026 年的 arXiv 上激增高达 16 倍，在带有 AI 使用痕迹的论文中尤为显著。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "科技媒体分析指出 AI 在职场普及的同时可能带来更多安全漏洞",
+      "topic": "行业动态",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "当前 AI 并没有引发大规模失业，但对初级程序员岗位形成了挤压，同时催生了更多的修复工作与网络防御需求。这种代码生成方式可能为企业带来更多需要补救的软件安全隐患。"
     }
   ]
 }
