@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-30T09:28:02.074619+08:00",
+  "last_updated": "2026-12-30T10:59:42.387881+08:00",
   "sent_items": {
     "726cb17a94282561": {
       "date": "2026-11-30",
@@ -5436,6 +5436,171 @@
       "date": "2026-12-30",
       "title": "请教一下大家，使用 AI 开发时，是怎么使用会话的，每个新功能一个新会话，还是一个会话用到底",
       "source": "v2ex"
+    },
+    "99e1f7f0d7dd7471": {
+      "date": "2026-12-30",
+      "title": "研究人员推出 Gamma-Zero 粗到精世界动作模型，实现具身人形机器人全身动操协同",
+      "source": "HF Daily Papers"
+    },
+    "935c46388ee14b62": {
+      "date": "2026-12-30",
+      "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+      "source": "hf_papers"
+    },
+    "03cc0c472bc735fb": {
+      "date": "2026-12-30",
+      "title": "研究团队提出 Ruler-SI 噪声校准自适应验证框架，提升智能体自我提升效率",
+      "source": "HF Daily Papers"
+    },
+    "e09a54a01c6ea5f0": {
+      "date": "2026-12-30",
+      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "source": "hf_papers"
+    },
+    "e88e89a983817971": {
+      "date": "2026-12-30",
+      "title": "研究团队推出 YiMu 交互式视频生成模型，支持实时数字人化身与多模态控制",
+      "source": "HF Daily Papers"
+    },
+    "87d15c8762b5d788": {
+      "date": "2026-12-30",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "source": "hf_papers"
+    },
+    "ec0a11eb6f1426a2": {
+      "date": "2026-12-30",
+      "title": "开源项目 WindShare 发布，支持文件分享与 Cloudflare 部署",
+      "source": "V2EX"
+    },
+    "efe369e9ed19fc17": {
+      "date": "2026-12-30",
+      "title": "开源项目：分享文件很简单，选中文件，得到分享链接",
+      "source": "v2ex"
+    },
+    "96c5ff7a79183468": {
+      "date": "2026-12-30",
+      "title": "研究团队提出 OmniStream 框架，提升全模态大模型的多轮交互能力",
+      "source": "HF Daily Papers"
+    },
+    "01a0caa0e7bce8af": {
+      "date": "2026-12-30",
+      "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+      "source": "hf_papers"
+    },
+    "c8feb181ce760f6a": {
+      "date": "2026-12-30",
+      "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+      "source": "hf_papers"
+    },
+    "cfef7948931ebcdd": {
+      "date": "2026-12-30",
+      "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+      "source": "hf_papers"
+    },
+    "a76bdaf296b2fd15": {
+      "date": "2026-12-30",
+      "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+      "source": "hf_papers"
+    },
+    "6ab88be4c35c4012": {
+      "date": "2026-12-30",
+      "title": "Simon Willison 结合 OpenAI 语音工具实现 Mac 端 3D 打印语音控制",
+      "source": "Simon Willison"
+    },
+    "8c096a40190b554e": {
+      "date": "2026-12-30",
+      "title": "Jarvis",
+      "source": "rss"
+    },
+    "8a4241776b2d932c": {
+      "date": "2026-12-30",
+      "title": "V2EX 用户讨论在使用 Codex 时开启梯子 tun 模式的网络异常问题",
+      "source": "V2EX"
+    },
+    "a0d6f63975e3d166": {
+      "date": "2026-12-30",
+      "title": "平常使用 codex 时，梯子需要开 tun 模式吗？开了 tun 模式问题好多",
+      "source": "v2ex"
+    },
+    "8637316a3411da46": {
+      "date": "2026-12-30",
+      "title": "开发者 Amos Wenger 分享 AI 辅助编程体验：实现了成为发明者的童年愿望",
+      "source": "Simon Willison"
+    },
+    "a03790c3e1dbf02b": {
+      "date": "2026-12-30",
+      "title": "Quoting Amos Wenger",
+      "source": "rss"
+    },
+    "1e1d0dcacf14f3e7": {
+      "date": "2026-12-30",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "source": "hf_papers"
+    },
+    "44aec27625ae8e4e": {
+      "date": "2026-12-30",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "source": "hf_papers"
+    },
+    "a50d5834cc136cf6": {
+      "date": "2026-12-30",
+      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+      "source": "hf_papers"
+    },
+    "463d595d425fa8df": {
+      "date": "2026-12-30",
+      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+      "source": "hf_papers"
+    },
+    "11ea5e64e0fc65a9": {
+      "date": "2026-12-30",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "source": "rss"
+    },
+    "7ffdb3dbcd77084f": {
+      "date": "2026-12-30",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "source": "rss"
+    },
+    "7abb80c76cef2525": {
+      "date": "2026-12-30",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "source": "rss"
+    },
+    "d27c57135b6ba816": {
+      "date": "2026-12-30",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "source": "rss"
+    },
+    "0f89f8ba8bb258ce": {
+      "date": "2026-12-30",
+      "title": "是的又是我，昨晚小破站又又又被打了，大哥放过我吧",
+      "source": "v2ex"
+    },
+    "b0591f88b04a8042": {
+      "date": "2026-12-30",
+      "title": "是的又是我，昨晚小破站又又又被打了，大哥放过我吧",
+      "source": "v2ex"
+    },
+    "78e5543c1fa1ce68": {
+      "date": "2026-12-30",
+      "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+      "source": "hf_papers"
+    },
+    "585932f0eefcabfa": {
+      "date": "2026-12-30",
+      "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+      "source": "hf_papers"
+    },
+    "7b78a247fe873fff": {
+      "date": "2026-12-30",
+      "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions o",
+      "source": "hf_papers"
+    },
+    "dda0df3f9b012b5f": {
+      "date": "2026-12-30",
+      "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions o",
+      "source": "hf_papers"
     }
   },
   "sent_events": [
@@ -6201,6 +6366,62 @@
       "topic": "行业动态",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "summary": "XPeng 创始人兼 CEO 何小鹏接受 TechCrunch 采访时表示，公司的人形机器人业务预计在三到四年内将实现超过汽车业务的利润。这一战略转型标志着这家智能汽车制造商正加速押注具身智能赛道，寻求开辟全新的盈利增长引擎。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "研究人员推出 Gamma-Zero 粗到精世界动作模型，实现具身人形机器人全身动操协同",
+      "topic": "行业动态",
+      "url": "https://arxiv.org/abs/2612.44265",
+      "summary": "研究团队推出了 Gamma-Zero 粗到精世界动作模型，用于解决人形机器人全身运动与物体操作的协同难题。该模型基于超过 11,000 小时的第一人称视角人类示范数据进行训练，采用三层抽象架构将意图、动作与底层控制解耦。在物理机器人的真实世界实验中，该模型展现了跨连续交互协调全身运动的优越性能。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "研究团队提出 Ruler-SI 噪声校准自适应验证框架，提升智能体自我提升效率",
+      "topic": "行业动态",
+      "url": "https://arxiv.org/abs/2612.43788",
+      "summary": "研究人员提出了 Ruler-SI 噪声校准自适应验证框架，用以解决智能体自我提升过程中的评估噪声问题。该框架根据观察到的评分差异和评估噪声动态分配评估预算，能够提前拒绝无前景的候选模型。实验表明，Ruler-SI 在保持测试集增益的同时减少了 35% 的评估词元消耗。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "研究团队推出 YiMu 交互式视频生成模型，支持实时数字人化身与多模态控制",
+      "topic": "模型与产品发布",
+      "url": "https://arxiv.org/abs/2612.45409",
+      "summary": "研发团队推出了交互式视频生成模型 YiMu v1，专注于实时音视频数字人生成。该模型基于 MiniMax-H3 主干网络，通过因果自回归生成及两阶段教师强制训练，实现语音与视频同步。在并行执行和低精度推理下，YiMu v1 可流式传输 768p、24 fps 视频，首帧渲染时间为 900 毫秒。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "开源项目 WindShare 发布，支持文件分享与 Cloudflare 部署",
+      "topic": "开源项目",
+      "url": "https://www.v2ex.com/t/1268414#reply14",
+      "summary": "开源项目 WindShare 近期上线，提供文件分享功能。该项目支持生成分享链接，提供桌面版和命令行接口，并支持用户在 Cloudflare 上进行自行部署。项目仓库已开源，旨在简化文件传输流程。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "研究团队提出 OmniStream 框架，提升全模态大模型的多轮交互能力",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.31986",
+      "summary": "Xingrui Wang 等人针对全模态大模型在多轮交互中的不足，推出了 OmniStream 框架。该框架结合了全新的数据合成管道与后训练策略，包含 6.34 万场对话中的 9.46 万轮交互数据，有效实现了全模态理解能力向多轮交互能力的转化。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Simon Willison 结合 OpenAI 语音工具实现 Mac 端 3D 打印语音控制",
+      "topic": "社区热议",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "summary": "开发者 Simon Willison 借助 OpenAI 的 Skydive 语音控制功能操作 Mac 上的 Bambu Studio。用户通过口头描述简单 3D 对象，系统即可完成建模并发送至 3D 打印机，实现了高效的语音工作流整合。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "V2EX 用户讨论在使用 Codex 时开启梯子 tun 模式的网络异常问题",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1268683#reply18",
+      "summary": "有开发者在 V2EX 发帖探讨使用 Codex 时是否需要开启梯子的 tun 模式。反馈显示，开启 tun 模式虽然出于防封号考量，但常伴随网络断连、微信图片加载失败及 Codex 频繁提示重新连接等副作用，改用系统代理后则恢复正常。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "开发者 Amos Wenger 分享 AI 辅助编程体验：实现了成为发明者的童年愿望",
+      "topic": "社区热议",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "summary": "开发者 Amos Wenger 近期发文谈及对 AI 辅助编程的看法。他表示自己不再执着于手写代码的传统细节，而是借助大模型获得了全新的掌控感，达成了儿时想要成为发明者的愿望。"
     }
   ]
 }
