@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-30T11:43:14.425213+08:00",
+  "last_updated": "2026-12-30T19:14:13.201745+08:00",
   "sent_items": {
     "726cb17a94282561": {
       "date": "2026-11-30",
@@ -5746,6 +5746,226 @@
       "date": "2026-12-30",
       "title": "新时代乞丐",
       "source": "v2ex"
+    },
+    "4afcc323ed0bb554": {
+      "date": "2026-12-30",
+      "title": "Alphabet 确认 Gemini 测试环境遭代码窃取，FBI 已介入调查",
+      "source": "The Decoder"
+    },
+    "12c2a32c3123891e": {
+      "date": "2026-12-30",
+      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+      "source": "rss"
+    },
+    "ea672abb2bebec90": {
+      "date": "2026-12-30",
+      "title": "Alphabet 确认 Gemini 测试环境遭代码窃取，FBI 已介入调查",
+      "source": "量子位 QbitAI"
+    },
+    "8c9caf16567f323d": {
+      "date": "2026-12-30",
+      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+      "source": "rss"
+    },
+    "21302fb12d0b2e2d": {
+      "date": "2026-12-30",
+      "title": "Cursor 发布官方插件仓库 cursor/plugins，涵盖工作流与多智能体编排",
+      "source": "GitHub Trending"
+    },
+    "e0999e923d3eb4d3": {
+      "date": "2026-12-30",
+      "title": "小米发布 Xiaomi-Robotics-2 具身智能基座模型，支持真实场景长时自主作业",
+      "source": "量子位 QbitAI"
+    },
+    "9993ff24bb28b382": {
+      "date": "2026-12-30",
+      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "source": "rss"
+    },
+    "89c10bd79a141156": {
+      "date": "2026-12-30",
+      "title": "小米发布 Xiaomi-Robotics-2 具身智能基座模型，支持真实场景长时自主作业",
+      "source": "量子位 QbitAI"
+    },
+    "b94b49c2bb118aeb": {
+      "date": "2026-12-30",
+      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "source": "rss"
+    },
+    "49a1c7e387a4e695": {
+      "date": "2026-12-30",
+      "title": "Firecrawl 开源知识基础设施，支持多智能体进行网页抓取与数据源调用",
+      "source": "GitHub Trending"
+    },
+    "76df3d01e7f125e4": {
+      "date": "2026-12-30",
+      "title": "Anthropic 承认桌面端包含 Umber Finch 监测模块并已发布版本移除",
+      "source": "V2EX"
+    },
+    "253ad0e5264c2a58": {
+      "date": "2026-12-30",
+      "title": "Claude 客户端有 Umber Finch 监测模块，居然在这里没有帖子？",
+      "source": "v2ex"
+    },
+    "ef29f0f708d2a9c5": {
+      "date": "2026-12-30",
+      "title": "研究人员评估智能体通过无梯度编辑修改模型权重的控制能力",
+      "source": "HF Daily Papers"
+    },
+    "7a7e12530e1687e6": {
+      "date": "2026-12-30",
+      "title": "When Agents Can Rewrite Model Weights",
+      "source": "hf_papers"
+    },
+    "d36ab48149cd3140": {
+      "date": "2026-12-30",
+      "title": "When Agents Can Rewrite Model Weights",
+      "source": "hf_papers"
+    },
+    "0ffe84a2f8852d24": {
+      "date": "2026-12-30",
+      "title": "When Agents Can Rewrite Model Weights",
+      "source": "hf_papers"
+    },
+    "a506fd7606f53abb": {
+      "date": "2026-12-30",
+      "title": "开发者在 V2EX 讨论多台机器间不同 AI 编程智能体的上下文同步方案",
+      "source": "V2EX"
+    },
+    "a08983859ff467b4": {
+      "date": "2026-12-30",
+      "title": "关于不同机器 不同 agent 有什么好的协作方案么？",
+      "source": "v2ex"
+    },
+    "e163033d6a88dda9": {
+      "date": "2026-12-30",
+      "title": "关于不同机器 不同 agent 有什么好的协作方案么？",
+      "source": "v2ex"
+    },
+    "4fbf67cf774c6d11": {
+      "date": "2026-12-30",
+      "title": "关于不同机器 不同 agent 有什么好的协作方案么？",
+      "source": "v2ex"
+    },
+    "165ccf881c750382": {
+      "date": "2026-12-30",
+      "title": "NAVER CLOUD 团队发布多模态智能体模型 HyperCLOVA X OMNI",
+      "source": "HF Daily Papers"
+    },
+    "8bb218eb7bf1872d": {
+      "date": "2026-12-30",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "source": "hf_papers"
+    },
+    "aee5feb2a9de30a4": {
+      "date": "2026-12-30",
+      "title": "开发者发帖感叹拥有多款 AI Pro 订阅但缺乏变现路径与创意而感到迷茫",
+      "source": "V2EX"
+    },
+    "dc0bfc8af5687697": {
+      "date": "2026-12-30",
+      "title": "我拥有 ChatGPT Pro、Google AI Pro、Cursor Pro，Token 用不完，有点创意和想象力但不多，也没有生产资料，我现在只有迷茫。",
+      "source": "v2ex"
+    },
+    "1f2dc174e14e0ff5": {
+      "date": "2026-12-30",
+      "title": "我拥有 ChatGPT Pro、Google AI Pro、Cursor Pro，Token 用不完，有点创意和想象力但不多，也没有生产资料，我现在只有迷茫。",
+      "source": "v2ex"
+    },
+    "48c55ea46c14e0d2": {
+      "date": "2026-12-30",
+      "title": "我拥有 ChatGPT Pro、Google AI Pro、Cursor Pro，Token 用不完，有点创意和想象力但不多，也没有生产资料，我现在只有迷茫。",
+      "source": "v2ex"
+    },
+    "437a181c31470e30": {
+      "date": "2026-12-30",
+      "title": "阿里发布新一代语音模型 Qwen-Audio-4 并在语音合成登顶全球第一",
+      "source": "量子位 QbitAI"
+    },
+    "9321df3627c58291": {
+      "date": "2026-12-30",
+      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+      "source": "rss"
+    },
+    "ce7faa1beadc4f9b": {
+      "date": "2026-12-30",
+      "title": "Meta AI 负责人 Alexandr Wang 称人类愚蠢论言论属于思维实验",
+      "source": "The Decoder"
+    },
+    "2ae061d03e8a8d48": {
+      "date": "2026-12-30",
+      "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace the",
+      "source": "rss"
+    },
+    "5a1d83ffb2dcecfe": {
+      "date": "2026-12-30",
+      "title": "360集团针对银企直联系统遭AI攻击事件，推出AI全自动防御体系",
+      "source": "量子位 QbitAI"
+    },
+    "867218b61a433d87": {
+      "date": "2026-12-30",
+      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+      "source": "rss"
+    },
+    "78ddb48b10aef7ae": {
+      "date": "2026-12-30",
+      "title": "OpenBMB / VoxCPM",
+      "source": "github"
+    },
+    "3b20bea83af5247c": {
+      "date": "2026-12-30",
+      "title": "physicsdolphin / nv-uefi-unlocker",
+      "source": "github"
+    },
+    "7d665f009faa6162": {
+      "date": "2026-12-30",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "source": "hackernews"
+    },
+    "4511685f30d21efc": {
+      "date": "2026-12-30",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "source": "hackernews"
+    },
+    "7c6c2a5d30d91aa3": {
+      "date": "2026-12-30",
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "source": "hf_papers"
+    },
+    "e0502bf8b412d448": {
+      "date": "2026-12-30",
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "source": "hf_papers"
+    },
+    "7af93c2a4ae4c668": {
+      "date": "2026-12-30",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "source": "hf_papers"
+    },
+    "fbc10f66a446308a": {
+      "date": "2026-12-30",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "source": "hf_papers"
+    },
+    "44deb38fcb66ff73": {
+      "date": "2026-12-30",
+      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+      "source": "rss"
+    },
+    "1477605ad800cee4": {
+      "date": "2026-12-30",
+      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+      "source": "rss"
+    },
+    "7502afa8a1f996c6": {
+      "date": "2026-12-30",
+      "title": "一年一度，私企老登的服从性测试，公司群里的信息",
+      "source": "v2ex"
+    },
+    "8aadeb877d5cf59e": {
+      "date": "2026-12-30",
+      "title": "一年一度，私企老登的服从性测试，公司群里的信息",
+      "source": "v2ex"
     }
   },
   "sent_events": [
@@ -6595,6 +6815,90 @@
       "topic": "社区热议",
       "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
       "summary": "Hacker News 社区近期讨论了软件工程中抽象层的必要性。文章分析了 Spring Boot 等框架的复杂执行逻辑，提出在 AI 智能体辅助编程普及的背景下，开发者可能倾向于减少冗余的抽象层以降低系统理解成本。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Alphabet 确认 Gemini 测试环境遭代码窃取，FBI 已介入调查",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+      "summary": "攻击者利用员工凭证漏洞入侵 Google 独立云端测试环境，窃取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 的部分代码。Alphabet 已向美国证券交易委员会提交文件，将此事件定性为重要事件，联邦调查局正展开调查。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Cursor 发布官方插件仓库 cursor/plugins，涵盖工作流与多智能体编排",
+      "topic": "开源项目",
+      "url": "https://github.com/cursor/plugins",
+      "summary": "Cursor 官方推出开源插件项目 cursor/plugins，为流行开发者工具、框架及 SaaS 产品提供独立的插件目录。该仓库收录了包括代码审查、多智能体并行编排、SDK 集成在内的多种开发者工具插件。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "小米发布 Xiaomi-Robotics-2 具身智能基座模型，支持真实场景长时自主作业",
+      "topic": "模型与产品发布",
+      "url": "https://www.qbitai.com/2026/12/520099.html",
+      "summary": "小米正式发布国内首个真实场景开箱即用的通用机器人基座模型 Xiaomi-Robotics-2。该模型在 RoboCasa365 评测中以 69.2% 的平均成功率位列 Non-agentic 组第一，支持零样本泛化完成 200 多个开放任务，并实现小米汽车超级工厂连续 20 小时料箱折叠作业。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Firecrawl 开源知识基础设施，支持多智能体进行网页抓取与数据源调用",
+      "topic": "开源项目",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "Firecrawl 是一个面向 AI 智能体的开源知识基础设施项目，支持将智能体连接至真实网页与 Alexandria 数据库。该工具提供网页搜索、Markdown 清洗、结构化数据提取及多智能体交互能力。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Anthropic 承认桌面端包含 Umber Finch 监测模块并已发布版本移除",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1268680#reply21",
+      "summary": "Anthropic 工程师 Addy Osmani 承认桌面端存在 Umber Finch 监测模块，目前已在发布的 Windows 与 macOS 桌面端 20.3155.2 版本中移除该模块。移动端将在后续更新中移除相关代码，且公司正按要求删除测试期间收集的数据。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "研究人员评估智能体通过无梯度编辑修改模型权重的控制能力",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.44245",
+      "summary": "研究人员针对智能体通过编辑模型权重来改善推理能力的现象展开重新评估，发现在禁用思考的截断响应下原模型与编辑后模型几乎相符。通过在 Qwen3.5 检查点上测试四个智能体，发现智能体能控制现有行为但新增推理证据有限。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "开发者在 V2EX 讨论多台机器间不同 AI 编程智能体的上下文同步方案",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1268767#reply19",
+      "summary": "开发者在社区发帖探讨不同设备与不同 AI 编程智能体之间的协作方案，指出在公司电脑与家里电脑切换开发时面临上下文无法同步的痛点，引发关于跨机协作与状态管理的讨论。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "NAVER CLOUD 团队发布多模态智能体模型 HyperCLOVA X OMNI",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.43893",
+      "summary": "NAVER CLOUD 团队推出 HyperCLOVA X OMNI 多模态模型，支持文本、图像、视频和音频输入并能执行文本与工具调用。在 K-OnlineWebArena 基准测试中其视觉模式完成率为 88.3%，且单任务 GPU 租赁成本保持在 0.46 美元。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "开发者发帖感叹拥有多款 AI Pro 订阅但缺乏变现路径与创意而感到迷茫",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1268835#reply12",
+      "summary": "有开发者发帖表示自己拥有 ChatGPT Pro、Google AI Pro、Cursor Pro 等订阅且 Token 充足，但在尝试用 AI 做副业和自媒体时流量和收入均不理想，月收入不足 200 元人民币，因而对行业与个人出路产生迷茫。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "阿里发布新一代语音模型 Qwen-Audio-4 并在语音合成登顶全球第一",
+      "topic": "模型与产品发布",
+      "url": "https://www.qbitai.com/2026/12/520085.html",
+      "summary": "12 月 30 日，阿里正式发布全新一代语音模型 Qwen-Audio-4 系列，其语音合成能力在评测中登顶全球第一，展现出强大的音频理解与生成性能。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Meta AI 负责人 Alexandr Wang 称人类愚蠢论言论属于思维实验",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+      "summary": "Meta AI 负责人 Alexandr Wang 就此前关于人类相比 AI 而言「非常愚蠢」并将被 AI 取代的言论进行澄清，表示相关言论是在私下聚会中针对最坏情况进行的思维实验，辩论内容刻意聚焦在极端假设上。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "360集团针对银企直联系统遭AI攻击事件，推出AI全自动防御体系",
+      "topic": "行业动态",
+      "url": "https://www.qbitai.com/2026/12/520070.html",
+      "summary": "360集团于12月29日举办媒体说明会，针对近期发生的银企直联系统遭AI攻击事件作出回应，并宣布推出AI全自动防御体系。该事件表明智能体正加速成为未来网络攻防的主体，迫使安全防护必须向自动化与智能化全面转型。"
     }
   ]
 }
