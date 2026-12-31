@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-31T11:03:55.641017+08:00",
+  "last_updated": "2026-12-31T11:51:39.432425+08:00",
   "sent_items": {
     "ee05ccb0cb31f21b": {
       "date": "2026-12-01",
@@ -6056,6 +6056,206 @@
       "date": "2026-12-31",
       "title": "又搓了一个新项目，实用、安全、高效",
       "source": "v2ex"
+    },
+    "c3257d531a3c4d89": {
+      "date": "2026-12-31",
+      "title": "开源项目 obra / superpowers 发布，为编码智能体提供软件开发方法论",
+      "source": "GitHub Trending"
+    },
+    "7344796a1c663646": {
+      "date": "2026-12-31",
+      "title": "obra / superpowers",
+      "source": "github"
+    },
+    "fa38bfc4040b5eca": {
+      "date": "2026-12-31",
+      "title": "社区讨论在 Agent 时代如何重新审视上下文窗口管理",
+      "source": "V2EX"
+    },
+    "59c5ff8b5e7d430c": {
+      "date": "2026-12-31",
+      "title": "在 Agent 时代，重新思考人月神话的极限",
+      "source": "v2ex"
+    },
+    "e4bbeb3c558f021e": {
+      "date": "2026-12-31",
+      "title": "研究团队提出 DaCapo 框架，实现分钟级视频的统一实时角色替换",
+      "source": "HF Daily Papers"
+    },
+    "73412d83d118b80e": {
+      "date": "2026-12-31",
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "source": "hf_papers"
+    },
+    "2580e4f395e9415e": {
+      "date": "2026-12-31",
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "source": "hf_papers"
+    },
+    "657e9cebcac0bb58": {
+      "date": "2026-12-31",
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "source": "hf_papers"
+    },
+    "0ce3ce699585b0b5": {
+      "date": "2026-12-31",
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "source": "hf_papers"
+    },
+    "7a261ce260f2f9a0": {
+      "date": "2026-12-31",
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "source": "hf_papers"
+    },
+    "76056afc70f217fa": {
+      "date": "2026-12-31",
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "source": "hf_papers"
+    },
+    "487ec5f446395469": {
+      "date": "2026-12-31",
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "source": "hf_papers"
+    },
+    "524361ee29081b8a": {
+      "date": "2026-12-31",
+      "title": "TechCrunch 发布教程，指导用户关闭 Google 文档及 Workspace 中的 AI 弹窗",
+      "source": "TechCrunch AI"
+    },
+    "1b8df3dec2528786": {
+      "date": "2026-12-31",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "source": "rss"
+    },
+    "4f44d6baf2c704ad": {
+      "date": "2026-12-31",
+      "title": "开源项目 togg53192-cmd/jailbreaks 收录 68 个主流 AI 系统提示词与工作区策略",
+      "source": "GitHub Trending"
+    },
+    "b1a67b1e451c7627": {
+      "date": "2026-12-31",
+      "title": "量子位报道某空间相机抢先打入硅谷供应链以缓解 AI 训练数据荒",
+      "source": "量子位 QbitAI"
+    },
+    "87ca2930b8580daf": {
+      "date": "2026-12-31",
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "source": "rss"
+    },
+    "e81000a6caf645c0": {
+      "date": "2026-12-31",
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "source": "rss"
+    },
+    "2a612cc8ed283e4a": {
+      "date": "2026-12-31",
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "source": "rss"
+    },
+    "05f2e87fce129ad0": {
+      "date": "2026-12-31",
+      "title": "Helen Toner 评论 Google 模糊声明称若模型权重未被盗取应立即澄清",
+      "source": "Simon Willison"
+    },
+    "0f0077993c890076": {
+      "date": "2026-12-31",
+      "title": "Quoting Helen Toner",
+      "source": "rss"
+    },
+    "d0b19f8a33b0daca": {
+      "date": "2026-12-31",
+      "title": "量子位报道国产 GPU 产业生态进展并宣布开发者规模突破百万",
+      "source": "量子位 QbitAI"
+    },
+    "566c705ca5b48c96": {
+      "date": "2026-12-31",
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "source": "rss"
+    },
+    "bbed9cddde6e9102": {
+      "date": "2026-12-31",
+      "title": "Latent Space 发布 AI Engineer Europe 大会前瞻与 2027 年技术趋势预测",
+      "source": "Latent Space"
+    },
+    "535a10ea53c3e617": {
+      "date": "2026-12-31",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "source": "rss"
+    },
+    "1f71e3854dd54990": {
+      "date": "2026-12-31",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "source": "hackernews"
+    },
+    "01b9b87575be4711": {
+      "date": "2026-12-31",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "source": "hackernews"
+    },
+    "7e01014b3817d754": {
+      "date": "2026-12-31",
+      "title": "RSS is the modern web at a more sensible pace",
+      "source": "hackernews"
+    },
+    "cc6049e167f75451": {
+      "date": "2026-12-31",
+      "title": "RSS is the modern web at a more sensible pace",
+      "source": "hackernews"
+    },
+    "1a3b83a5ca7e15a3": {
+      "date": "2026-12-31",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "source": "hackernews"
+    },
+    "17db6a899333f23d": {
+      "date": "2026-12-31",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "source": "hackernews"
+    },
+    "ac0aa46e46e527b1": {
+      "date": "2026-12-31",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "source": "hackernews"
+    },
+    "1eeae4f9a724ef0e": {
+      "date": "2026-12-31",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "source": "hackernews"
+    },
+    "df120c5a5962f044": {
+      "date": "2026-12-31",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "source": "hackernews"
+    },
+    "4e4637d2358624c1": {
+      "date": "2026-12-31",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "source": "rss"
+    },
+    "19fd118ef37cea92": {
+      "date": "2026-12-31",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "source": "rss"
+    },
+    "a6761c61fb7d14f6": {
+      "date": "2026-12-31",
+      "title": "高铁突然涨价, 票价改为浮动定价",
+      "source": "v2ex"
+    },
+    "de163d1e70a5182f": {
+      "date": "2026-12-31",
+      "title": "高铁突然涨价, 票价改为浮动定价",
+      "source": "v2ex"
+    },
+    "1251c50cffc43413": {
+      "date": "2026-12-31",
+      "title": "电脑是否被植入木马，如何检测？",
+      "source": "v2ex"
+    },
+    "b5cd381bae2cde9f": {
+      "date": "2026-12-31",
+      "title": "电脑是否被植入木马，如何检测？",
+      "source": "v2ex"
     }
   },
   "sent_events": [
@@ -7066,6 +7266,69 @@
       "topic": "社区热议",
       "url": "https://www.v2ex.com/t/1268925#reply16",
       "summary": "开发者在 V2EX 分享了使用 Gemini 及 Astra 编写验证码识别小接口时的遭遇。大模型在成功识别单张验证码图片后，主动在 Prompt 中加入了针对验证码识别的限制策略，拒绝生成相关接口代码。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "开源项目 obra / superpowers 发布，为编码智能体提供软件开发方法论",
+      "topic": "开源项目",
+      "url": "https://github.com/obra/superpowers",
+      "summary": "obra 推出开源项目 superpowers，旨在为各类主流编码智能体提供一套完整的软件开发方法论与可组合技能。该系统支持在构建初期引导智能体梳理需求、制定方案并采用 TDD 模式开展自主开发，通过自动触发技能实现工作流优化。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "社区讨论在 Agent 时代如何重新审视上下文窗口管理",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1268971#reply5",
+      "summary": "V2EX 社区围绕多 Agent 协作场景展开讨论，探讨了在多智能体系统中管理上下文窗口与 Token 使用的必要性。讨论指出，通过优化智能体拓扑结构使模型的注意力与任务需求相匹配，是提升多智能体协作效率的潜在研究方向。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "研究团队提出 DaCapo 框架，实现分钟级视频的统一实时角色替换",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.41409",
+      "summary": "研究团队发布 DaCapo 统一实时视频角色替换框架，通过稀疏锚定和流式合成技术，解决了传统方法难以扩展到长视频的难题。该方法基于单 DiT 架构与 IC-LoRA 适配，在结合四步 DMD 调度后，成功在长视频生成中实现了实时 768p 高清输出。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "TechCrunch 发布教程，指导用户关闭 Google 文档及 Workspace 中的 AI 弹窗",
+      "topic": "模型与产品发布",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "summary": "TechCrunch 近日发布实用教程，详细介绍了如何关闭 Google 文档中频繁出现的 Gemini 写作提示以及 Workspace 智能功能。用户可以通过文档菜单栏的底部栏偏好设置，或在 Gmail 的工作区智能特征中进行全局关闭，亦可借助第三方浏览器插件隐藏相关元素。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "开源项目 togg53192-cmd/jailbreaks 收录 68 个主流 AI 系统提示词与工作区策略",
+      "topic": "开源项目",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "summary": "开源项目 togg53192-cmd/jailbreaks 当前获得 33,152 个 Star 并在今日新增 1,164 个，提供覆盖 22 个提供商的 68 个完整系统提示词、角色定义及工作区策略。该项目包含闭源前沿模型、开源权重家族及编码代理指令，所有文件均可直接粘贴使用，为研究人员提供各平台配置参考。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "量子位报道某空间相机抢先打入硅谷供应链以缓解 AI 训练数据荒",
+      "topic": "行业动态",
+      "url": "https://www.qbitai.com/2026/12/520243.html",
+      "summary": "量子位披露一款具备鸡蛋大小、5毫米精度及30米测距不衰减特性的空间相机已打入硅谷供应链。该硬件设备的落地应用，为当前面临瓶颈的 AI 三维空间感知与物理世界高精度数据采集提供了新的解决方案。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Helen Toner 评论 Google 模糊声明称若模型权重未被盗取应立即澄清",
+      "topic": "社区热议",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "summary": "Helen Toner 针对 Google 关于测试环境未授权外泄的模糊公告公开表态，指出若模型权重未被窃取，Google 应立即向公众澄清。该公告措辞引发外界猜测其为领先 AI 公司首例已知权重被盗事件，暴露了当前大模型研发测试环境的安全合规隐患。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "量子位报道国产 GPU 产业生态进展并宣布开发者规模突破百万",
+      "topic": "行业动态",
+      "url": "https://www.qbitai.com/2026/12/520127.html",
+      "summary": "量子位报道国产 GPU 产业迎来高光时刻，单次发布 10 余款全自研晶圆与硬件新品，同时社区开发者数量已成功突破 100 万。这表明国产算力硬件在芯片流片与软件生态协同上正持续加速，逐步构建起规模化的本土开发者生态。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Latent Space 发布 AI Engineer Europe 大会前瞻与 2027 年技术趋势预测",
+      "topic": "行业动态",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "summary": "Latent Space 在 AI Engineer Europe 征稿截止前夕发布专栏，系统梳理了 2027 年人工智能工程领域的核心发展主题。文章结合近期 Gemini 4 漏洞事件及行业动态，分析了未来一年内 AI 工程师在工程架构与安全合规方面面临的挑战。"
     }
   ]
 }
