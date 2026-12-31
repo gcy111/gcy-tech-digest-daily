@@ -1,147 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-30T19:14:13.201745+08:00",
+  "last_updated": "2026-12-31T11:03:55.641017+08:00",
   "sent_items": {
-    "726cb17a94282561": {
-      "date": "2026-11-30",
-      "title": "Banned from Google?",
-      "source": "hackernews"
-    },
-    "391a8805ce46d4e1": {
-      "date": "2026-11-30",
-      "title": "If you want failover to work well, use it often",
-      "source": "hackernews"
-    },
-    "46f4a8a1bb1e495e": {
-      "date": "2026-11-30",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "source": "hackernews"
-    },
-    "9a5961f7f12fd285": {
-      "date": "2026-11-30",
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "source": "hackernews"
-    },
-    "39ddf24b717da94f": {
-      "date": "2026-11-30",
-      "title": "Claude and I found a dwarf planet candidate",
-      "source": "hackernews"
-    },
-    "04048d64bc691229": {
-      "date": "2026-11-30",
-      "title": "Post-Quantum Encryption Adoption",
-      "source": "hackernews"
-    },
-    "36ed469d2d4e8172": {
-      "date": "2026-11-30",
-      "title": "Self-hosted software development factory",
-      "source": "hackernews"
-    },
-    "56047620beb78009": {
-      "date": "2026-11-30",
-      "title": "Cyanobacterium can adapt to simulated Martian conditions",
-      "source": "hackernews"
-    },
-    "4110d6929546353f": {
-      "date": "2026-11-30",
-      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
-      "source": "hackernews"
-    },
-    "61294944bcec8a81": {
-      "date": "2026-11-30",
-      "title": "How to Brew Solar Powered Coffee",
-      "source": "hackernews"
-    },
-    "3ff845b8a0dd4517": {
-      "date": "2026-11-30",
-      "title": "Aide",
-      "source": "producthunt"
-    },
-    "103858afdf4e900e": {
-      "date": "2026-11-30",
-      "title": "DeskVac",
-      "source": "producthunt"
-    },
-    "adf13b6386f08ad0": {
-      "date": "2026-11-30",
-      "title": "T-Scriptor for iPhone & iPad",
-      "source": "producthunt"
-    },
-    "78ce8c3ef6e6767c": {
-      "date": "2026-11-30",
-      "title": "Pulldog",
-      "source": "producthunt"
-    },
-    "d4e408f348b92524": {
-      "date": "2026-11-30",
-      "title": "mellow",
-      "source": "producthunt"
-    },
-    "ee7ce57d4d479e12": {
-      "date": "2026-11-30",
-      "title": "Bobble.do",
-      "source": "producthunt"
-    },
-    "cd11586c43073d6d": {
-      "date": "2026-11-30",
-      "title": "Voice Cursor",
-      "source": "producthunt"
-    },
-    "82c4e51005f39c22": {
-      "date": "2026-11-30",
-      "title": "Rudimate",
-      "source": "producthunt"
-    },
-    "57e9f2243c27490f": {
-      "date": "2026-11-30",
-      "title": "🍲 Welcome to the OSS Potluck Party! 🎉",
-      "source": "devto"
-    },
-    "3dc084713f9ccabf": {
-      "date": "2026-11-30",
-      "title": "🐾 DEV Pet Corner #8: Show Us Your Pets!",
-      "source": "devto"
-    },
-    "b4c10eee651dc093": {
-      "date": "2026-11-30",
-      "title": "I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly ",
-      "source": "devto"
-    },
-    "21cff4b3dc2fd2e6": {
-      "date": "2026-11-30",
-      "title": "No model grades the model. Then who grades the gate?",
-      "source": "devto"
-    },
-    "e02ac0a0191bf502": {
-      "date": "2026-11-30",
-      "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
-      "source": "devto"
-    },
-    "2e936e9b1f12221c": {
-      "date": "2026-11-30",
-      "title": "A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome",
-      "source": "devto"
-    },
-    "958c4c231e391193": {
-      "date": "2026-11-30",
-      "title": "C# 15 Unpacked: Collection Expressions Finally Take Arguments",
-      "source": "devto"
-    },
-    "8380a778f3d0a992": {
-      "date": "2026-11-30",
-      "title": "BeeLadybug: born from a daydream",
-      "source": "devto"
-    },
-    "5c822cadb22e885e": {
-      "date": "2026-11-30",
-      "title": "Node can finally mask WebSocket frames without a native addon",
-      "source": "devto"
-    },
-    "8dad5d466a070080": {
-      "date": "2026-11-30",
-      "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
-      "source": "devto"
-    },
     "ee05ccb0cb31f21b": {
       "date": "2026-12-01",
       "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
@@ -5966,6 +5826,236 @@
       "date": "2026-12-30",
       "title": "一年一度，私企老登的服从性测试，公司群里的信息",
       "source": "v2ex"
+    },
+    "2eedc39aae2244e2": {
+      "date": "2026-12-31",
+      "title": "SpaceX 内部曾利用 Anthropic 模型数据进行模型蒸馏",
+      "source": "Hacker News"
+    },
+    "76ff45397c65afcc": {
+      "date": "2026-12-31",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "source": "hackernews"
+    },
+    "73f497d0eff26ee6": {
+      "date": "2026-12-31",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "source": "hackernews"
+    },
+    "e888a60dfaba4d47": {
+      "date": "2026-12-31",
+      "title": "SpaceX 内部曾利用 Anthropic 模型数据进行模型蒸馏",
+      "source": "The Decoder"
+    },
+    "5d0cf9fe258ea973": {
+      "date": "2026-12-31",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "source": "hackernews"
+    },
+    "e7cd4ee7bae69326": {
+      "date": "2026-12-31",
+      "title": "字节跳动推出可编程世界模型 SeedWorld 以生成互动 4D 世界",
+      "source": "The Decoder"
+    },
+    "93780e73ce7fb98f": {
+      "date": "2026-12-31",
+      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "source": "rss"
+    },
+    "59409e6f544d1411": {
+      "date": "2026-12-31",
+      "title": "国内开发者利用 Claude 解封号跑大模型蒸馏获取高额利润",
+      "source": "V2EX"
+    },
+    "00709f486a9acc27": {
+      "date": "2026-12-31",
+      "title": "收了几天 claude 解封号了，揭秘下收这个是做什么",
+      "source": "v2ex"
+    },
+    "862af0476a4d8460": {
+      "date": "2026-12-31",
+      "title": "Anthropic 对使用 Claude Opus 5.6 的企业限制零数据保留政策",
+      "source": "The Decoder"
+    },
+    "9b8f87e4d644066e": {
+      "date": "2026-12-31",
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "source": "rss"
+    },
+    "5c0c9421614bfdc8": {
+      "date": "2026-12-31",
+      "title": "V2EX 用户热议利用 AI 长期对话记忆进行年末客观复盘",
+      "source": "V2EX"
+    },
+    "592fc0231691f3b4": {
+      "date": "2026-12-31",
+      "title": "2026 年马上过去了，可以用 AI 复盘下自己",
+      "source": "v2ex"
+    },
+    "cb104792e7738f16": {
+      "date": "2026-12-31",
+      "title": "研究团队提出 MemGist 架构以解决大语言模型长期记忆瓶颈",
+      "source": "HF Daily Papers"
+    },
+    "a66aa62cc17dc37c": {
+      "date": "2026-12-31",
+      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+      "source": "hf_papers"
+    },
+    "d0e6d8e272db4a46": {
+      "date": "2026-12-31",
+      "title": "独立浏览器项目 Ladybird 宣布正式推出 Windows Alpha 版本",
+      "source": "Hacker News"
+    },
+    "f4edbecd427593d3": {
+      "date": "2026-12-31",
+      "title": "Ladybird is now available for Windows",
+      "source": "hackernews"
+    },
+    "fa8370bb32f66f58": {
+      "date": "2026-12-31",
+      "title": "Ladybird is now available for Windows",
+      "source": "hackernews"
+    },
+    "6318668a0ee34bab": {
+      "date": "2026-12-31",
+      "title": "开发者发布纯 Swift 构建的 Mac 跨语言翻译工作台 Korgino",
+      "source": "V2EX"
+    },
+    "230b2899df31a13c": {
+      "date": "2026-12-31",
+      "title": "[送终身 License] 支持语音输入和实时字幕的 Mac 翻译工作台，主要不想用沉浸式翻译了",
+      "source": "v2ex"
+    },
+    "e4a685329a69c5c2": {
+      "date": "2026-12-31",
+      "title": "阿里巴巴发布 Qwen-Image-3.5 图像生成与编辑模型",
+      "source": "The Decoder"
+    },
+    "729ee617db74dacc": {
+      "date": "2026-12-31",
+      "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "source": "rss"
+    },
+    "d2fb86347b74c16d": {
+      "date": "2026-12-31",
+      "title": "医学期刊 NEJM AI 将 AI 辅助检查纳入同行评审标准流程",
+      "source": "The Decoder"
+    },
+    "0924c8caa3ec4d83": {
+      "date": "2026-12-31",
+      "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+      "source": "rss"
+    },
+    "915e633da36d3dd5": {
+      "date": "2026-12-31",
+      "title": "V2EX 用户讨论大语言模型因安全策略拒绝编写验证码识别接口",
+      "source": "V2EX"
+    },
+    "a80e071e35b6bef3": {
+      "date": "2026-12-31",
+      "title": "做个验证码识别的小接口，AI 不给我干。",
+      "source": "v2ex"
+    },
+    "705a67ce31a556f5": {
+      "date": "2026-12-31",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "source": "hackernews"
+    },
+    "23c57576dbd131a1": {
+      "date": "2026-12-31",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "source": "hackernews"
+    },
+    "5fe204f456bb0913": {
+      "date": "2026-12-31",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "source": "hackernews"
+    },
+    "f0c03c4471dc616d": {
+      "date": "2026-12-31",
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "source": "hackernews"
+    },
+    "43dcab703931fd52": {
+      "date": "2026-12-31",
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "source": "hackernews"
+    },
+    "b0dfa692c58ee20a": {
+      "date": "2026-12-31",
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "source": "hackernews"
+    },
+    "49c1761fc65471c8": {
+      "date": "2026-12-31",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "source": "hackernews"
+    },
+    "f6a8aa259820880b": {
+      "date": "2026-12-31",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "source": "hackernews"
+    },
+    "7c47fd8b72aa4655": {
+      "date": "2026-12-31",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "source": "hackernews"
+    },
+    "b0e43295a0704b73": {
+      "date": "2026-12-31",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "source": "hackernews"
+    },
+    "ee22939b3868ade2": {
+      "date": "2026-12-31",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "source": "rss"
+    },
+    "149c8ce9dbd8f198": {
+      "date": "2026-12-31",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "source": "rss"
+    },
+    "f7b8eef801199599": {
+      "date": "2026-12-31",
+      "title": "When AI agents call, South Korea says it's OK to hang up",
+      "source": "rss"
+    },
+    "ef042a8fead75b5c": {
+      "date": "2026-12-31",
+      "title": "When AI agents call, South Korea says it's OK to hang up",
+      "source": "rss"
+    },
+    "5c2a5ed70382a20f": {
+      "date": "2026-12-31",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "source": "rss"
+    },
+    "72cba09c8288ae5a": {
+      "date": "2026-12-31",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "source": "rss"
+    },
+    "62fbfa27871a205b": {
+      "date": "2026-12-31",
+      "title": "提醒一下，OpenAI 9 月底送的积分今天到期（2026 年 12 月 31 日）",
+      "source": "v2ex"
+    },
+    "507024ad27d37566": {
+      "date": "2026-12-31",
+      "title": "提醒一下，OpenAI 9 月底送的积分今天到期（2026 年 12 月 31 日）",
+      "source": "v2ex"
+    },
+    "8bf15adf39eb0ad0": {
+      "date": "2026-12-31",
+      "title": "又搓了一个新项目，实用、安全、高效",
+      "source": "v2ex"
+    },
+    "1fce631fe75a58bc": {
+      "date": "2026-12-31",
+      "title": "又搓了一个新项目，实用、安全、高效",
+      "source": "v2ex"
     }
   },
   "sent_events": [
@@ -6899,6 +6989,83 @@
       "topic": "行业动态",
       "url": "https://www.qbitai.com/2026/12/520070.html",
       "summary": "360集团于12月29日举办媒体说明会，针对近期发生的银企直联系统遭AI攻击事件作出回应，并宣布推出AI全自动防御体系。该事件表明智能体正加速成为未来网络攻防的主体，迫使安全防护必须向自动化与智能化全面转型。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "SpaceX 内部曾利用 Anthropic 模型数据进行模型蒸馏",
+      "topic": "行业动态",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "summary": "据《纽约时报》报道，SpaceX 内部团队曾通过对比及使用 Anthropic 的 Claude 模型输出作为训练数据来优化 Grok。该行为违反了 Anthropic 的服务条款，导致相关访问权限被封禁。尽管 Anthropic 高管介入并叫停了该项目，但双方因计算资源合作关系未公开冲突。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "字节跳动推出可编程世界模型 SeedWorld 以生成互动 4D 世界",
+      "topic": "模型与产品发布",
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+      "summary": "字节跳动发布名为 SeedWorld 的世界模型，旨在生成包含物理与声音的 3D 场景并提供精准控制。该模型支持通过文本、图像或草图输入，对空间、时间和交互进行独立控制，目前 SeedWorld 1.0 预览版正向企业合作伙伴定向邀请开放。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "国内开发者利用 Claude 解封号跑大模型蒸馏获取高额利润",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1268945#reply18",
+      "summary": "有国内开发者在社区透露大量收购并解封 Claude 账号的原因是用于跑大模型蒸馏。由于当前 Claude 额度翻倍且解封号权重较高不易触发风控，通过升级 Ultra 账号在 7 天内即可收回成本并获取丰厚回报。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Anthropic 对使用 Claude Opus 5.6 的企业限制零数据保留政策",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "summary": "Anthropic 将默认的 30 天数据保留政策扩展至 Claude Opus 5.6 模型。此举旨在通过跨多个请求临时保留提示词和输出，以便自动化安全系统检测诸如多轮越狱和国家级间谍活动等安全威胁，企业客户若不符合内部使用等豁免条件将受到影响。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "V2EX 用户热议利用 AI 长期对话记忆进行年末客观复盘",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1268949#reply3",
+      "summary": "V2EX 开发者分享了利用常用 AI 的长期对话记忆进行年末复盘的提示词方法。该方法要求 AI 结合历史交互给出客观定位、盲区剖析及五年推演，帮助开发者审视自身项目的商业价值与实际局限。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "研究团队提出 MemGist 架构以解决大语言模型长期记忆瓶颈",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.45943",
+      "summary": "针对大语言模型在长期交互和长程代理任务中面临的信息丢失与适应性差问题，研究人员提出了原生内存架构 MemGist。该架构通过混合内存表示与自主机制，试图提升大语言模型端到端可训练的内存管理效率。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "独立浏览器项目 Ladybird 宣布正式推出 Windows Alpha 版本",
+      "topic": "开源项目",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "summary": "开源独立浏览器项目 Ladybird 官方宣布推出面向 Windows 系统的 Alpha 版本。该版本在 Hacker News 上获得了 962 个点赞与 459 条评论，标志着其跨平台支持能力的进一步扩展。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "开发者发布纯 Swift 构建的 Mac 跨语言翻译工作台 Korgino",
+      "topic": "开源项目",
+      "url": "https://www.v2ex.com/t/1268781",
+      "summary": "开发者推出采用纯 Swift（AppKit 与 SwiftUI）构建的 Mac 跨语言工作台 Korgino，并向社区发放 30 个终身激活码。该应用集成双路会议双语字幕、离线声纹、AI 纪要追问及本地自动脱敏等功能，支持对接 40 多个服务与 Ollama 离线运行。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "阿里巴巴发布 Qwen-Image-3.5 图像生成与编辑模型",
+      "topic": "模型与产品发布",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "summary": "阿里巴巴发布全新图像生成与编辑模型 Qwen-Image-3.5。官方表示，该模型支持在数百次编辑过程中保持图像细节不变，能够组合最多 10 张参考图，并可直接生成带透明背景的文件。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "医学期刊 NEJM AI 将 AI 辅助检查纳入同行评审标准流程",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "summary": "医学期刊 NEJM AI 宣布自 2027 年起将同行评审的外部审核要求由两名减少至一名，并将 AI 辅助编辑检查设为标准评审流程的一部分。在此政策下，AI 工具仅用于标记错误而不做决策，所有决定仍由人类编辑做出。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "V2EX 用户讨论大语言模型因安全策略拒绝编写验证码识别接口",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1268925#reply16",
+      "summary": "开发者在 V2EX 分享了使用 Gemini 及 Astra 编写验证码识别小接口时的遭遇。大模型在成功识别单张验证码图片后，主动在 Prompt 中加入了针对验证码识别的限制策略，拒绝生成相关接口代码。"
     }
   ]
 }
