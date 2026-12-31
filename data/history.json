@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-31T11:51:39.432425+08:00",
+  "last_updated": "2026-12-31T19:30:56.944822+08:00",
   "sent_items": {
     "ee05ccb0cb31f21b": {
       "date": "2026-12-01",
@@ -6256,6 +6256,226 @@
       "date": "2026-12-31",
       "title": "电脑是否被植入木马，如何检测？",
       "source": "v2ex"
+    },
+    "8715d70f7c6f5657": {
+      "date": "2026-12-31",
+      "title": "ByteDance 开源智能体运行时 deer-flow 2.0",
+      "source": "GitHub Trending"
+    },
+    "fd46f9049b4b951e": {
+      "date": "2026-12-31",
+      "title": "OpenBMB 开源 MiniCPM-o 5.5 模型",
+      "source": "GitHub Trending"
+    },
+    "eaa61ff2df8c916f": {
+      "date": "2026-12-31",
+      "title": "阿里巴巴发布 Qwen Image 3.5 与 Qwen Audio 4",
+      "source": "Latent Space"
+    },
+    "bca3c8602b29119f": {
+      "date": "2026-12-31",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4...",
+      "source": "rss"
+    },
+    "1697196ec90f4c9d": {
+      "date": "2026-12-31",
+      "title": "Anthropic CEO Dario Amodei 计划加强安全投入",
+      "source": "The Decoder"
+    },
+    "84ba40fb5559e4cf": {
+      "date": "2026-12-31",
+      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+      "source": "rss"
+    },
+    "16475392b2f2bf8f": {
+      "date": "2026-12-31",
+      "title": "Anthropic CEO Dario Amodei 计划加强安全投入",
+      "source": "related"
+    },
+    "23e577bf81151706": {
+      "date": "2026-12-31",
+      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+      "source": "rss"
+    },
+    "4f57af1546621c9d": {
+      "date": "2026-12-31",
+      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+      "source": "rss"
+    },
+    "6a3218732e1f489b": {
+      "date": "2026-12-31",
+      "title": "Hatchet 推出支持多语言的背景任务与持久工作流编排引擎",
+      "source": "GitHub Trending"
+    },
+    "365b8979a85bf0c9": {
+      "date": "2026-12-31",
+      "title": "研究团队提出 SkyCUA 框架以提升计算机视觉智能体执行效率",
+      "source": "HF Daily Papers"
+    },
+    "8a831681c6d8a0f2": {
+      "date": "2026-12-31",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "source": "hf_papers"
+    },
+    "0f12985f6f8745ed": {
+      "date": "2026-12-31",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "source": "hf_papers"
+    },
+    "40852ddeab15ddb6": {
+      "date": "2026-12-31",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "source": "hf_papers"
+    },
+    "b929bff056326360": {
+      "date": "2026-12-31",
+      "title": "研究人员发布 9B 机器人控制视觉语言模型 WoRV-0",
+      "source": "HF Daily Papers"
+    },
+    "b2d538d2db6596a9": {
+      "date": "2026-12-31",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "source": "hf_papers"
+    },
+    "9025f83e73283fab": {
+      "date": "2026-12-31",
+      "title": "美国五大机构联合发布后量子密码过渡指引并列出优先替换算法",
+      "source": "The Decoder"
+    },
+    "33bd1069b503e83f": {
+      "date": "2026-12-31",
+      "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+      "source": "rss"
+    },
+    "bf08397c4ec1f2a9": {
+      "date": "2026-12-31",
+      "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+      "source": "rss"
+    },
+    "af3a2012e27d2077": {
+      "date": "2026-12-31",
+      "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+      "source": "rss"
+    },
+    "216483710fd9ceed": {
+      "date": "2026-12-31",
+      "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+      "source": "rss"
+    },
+    "9297f7adcfa25d98": {
+      "date": "2026-12-31",
+      "title": "研究人员推出多智能体大模型服务系统缓存优化方案 Cast",
+      "source": "HF Daily Papers"
+    },
+    "9a6e03dcf8b2d6a2": {
+      "date": "2026-12-31",
+      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "source": "hf_papers"
+    },
+    "32d41bca1d59120c": {
+      "date": "2026-12-31",
+      "title": "开源账号侦查工具 Maigret 支持通过用户名跨平台收集个人档案",
+      "source": "GitHub Trending"
+    },
+    "ecc3cdfb2bd874e2": {
+      "date": "2026-12-31",
+      "title": "聚合阅读项目「什么值得看」推出多源早晚报及跨天时间线",
+      "source": "V2EX"
+    },
+    "867e4203cb8bdd79": {
+      "date": "2026-12-31",
+      "title": "什么值得看（smzdk）更新了：150+外媒早晚报、跨天事件时间线，顺便开了免费 RSS/TG [送码]",
+      "source": "v2ex"
+    },
+    "e68456f6ff8da5c2": {
+      "date": "2026-12-31",
+      "title": "新型具身模型实现200余项任务零样本泛化且效率大幅提升",
+      "source": "量子位 QbitAI"
+    },
+    "a57f9cc979046345": {
+      "date": "2026-12-31",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "source": "rss"
+    },
+    "fd33010ca2e103ac": {
+      "date": "2026-12-31",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "source": "rss"
+    },
+    "e86d30b522ab2a03": {
+      "date": "2026-12-31",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "source": "rss"
+    },
+    "bf741f88f304a7c4": {
+      "date": "2026-12-31",
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "source": "hackernews"
+    },
+    "a75f72f0122e6196": {
+      "date": "2026-12-31",
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "source": "hackernews"
+    },
+    "3aa2b7bcf3a2fda6": {
+      "date": "2026-12-31",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "source": "hf_papers"
+    },
+    "e884d679d1fa0a0c": {
+      "date": "2026-12-31",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "source": "hf_papers"
+    },
+    "a4c4d0b8e4dd2856": {
+      "date": "2026-12-31",
+      "title": "Learning the dynamics of clinical trajectories during hospitalization",
+      "source": "hf_papers"
+    },
+    "da36ddee605e6cc9": {
+      "date": "2026-12-31",
+      "title": "Learning the dynamics of clinical trajectories during hospitalization",
+      "source": "hf_papers"
+    },
+    "11ee8a92df35b6a9": {
+      "date": "2026-12-31",
+      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speec",
+      "source": "hf_papers"
+    },
+    "261f17d9026cbd58": {
+      "date": "2026-12-31",
+      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speec",
+      "source": "hf_papers"
+    },
+    "649cc2f372e36d8d": {
+      "date": "2026-12-31",
+      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+      "source": "hf_papers"
+    },
+    "a510ba1c014a093f": {
+      "date": "2026-12-31",
+      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+      "source": "hf_papers"
+    },
+    "d780a007ec599117": {
+      "date": "2026-12-31",
+      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "source": "hf_papers"
+    },
+    "be36f1d606ea936f": {
+      "date": "2026-12-31",
+      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "source": "hf_papers"
+    },
+    "f18687114b05a0c4": {
+      "date": "2026-12-31",
+      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+      "source": "hf_papers"
+    },
+    "12b7a5871a694bfc": {
+      "date": "2026-12-31",
+      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+      "source": "hf_papers"
     }
   },
   "sent_events": [
@@ -7329,6 +7549,90 @@
       "topic": "行业动态",
       "url": "https://latent.space/p/ainews-gemini-4-breach/",
       "summary": "Latent Space 在 AI Engineer Europe 征稿截止前夕发布专栏，系统梳理了 2027 年人工智能工程领域的核心发展主题。文章结合近期 Gemini 4 漏洞事件及行业动态，分析了未来一年内 AI 工程师在工程架构与安全合规方面面临的挑战。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "ByteDance 开源智能体运行时 deer-flow 2.0",
+      "topic": "开源项目",
+      "url": "https://github.com/bytedance/deer-flow",
+      "summary": "ByteDance 开源了重写的智能体运行时 deer-flow 2.0，该版本于 2026 年 2 月 28 日在 GitHub Trending 榜单排名第一。系统基于 LangGraph 与 LangChain 构建，集成内存、沙箱及独立工具集，支持多智能体编排与自动化任务处理。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "OpenBMB 开源 MiniCPM-o 5.5 模型",
+      "topic": "模型与产品发布",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "summary": "OpenBMB 开源了 MiniCPM-o 5.5，采用 35B-A3B MoE 架构，支持全双工全模态交互。该模型在 Omni-StreamingEval 评测中获得 76.6 分，具备边思考边处理音视频及工具调用的能力，并可在 M4 iPad 等端侧设备上运行。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "阿里巴巴发布 Qwen Image 3.5 与 Qwen Audio 4",
+      "topic": "模型与产品发布",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "summary": "阿里巴巴发布了 Qwen Image 3.5 与 Qwen Audio 4 模型，均未采用开源权重策略。第三方分析指出 Qwen Image 3.5 在图像模型中表现突出，Qwen Audio 4 在 TTS 领域具有竞争力。此外，行业报告披露了 Anthropic 桌面端产品在设备指纹收集及沙箱流量代理方面的争议。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Anthropic CEO Dario Amodei 计划加强安全投入",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "summary": "Anthropic 首席执行官 Dario Amodei 在近期未遂入侵事件后表示，公司将把安全工作作为 1 月份的工作重点。他强调，面对模型权重被窃取的风险，行业需加大安全投入，即使这可能影响模型开发进度。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Hatchet 推出支持多语言的背景任务与持久工作流编排引擎",
+      "topic": "开源项目",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "summary": "开源项目 Hatchet 是一个用于大规模编排背景任务、AI 智能体及持久工作流的平台，在 GitHub 获得 8591 星标。它支持 Python、TypeScript、Go 和 Ruby 等多语言应用，提供队列管理、自动重试、实时监控和日志记录等功能。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "研究团队提出 SkyCUA 框架以提升计算机视觉智能体执行效率",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.48821",
+      "summary": "研究人员针对计算机视觉智能体依赖视觉语言模型映射截图至动作、生成推理过程导致执行延迟的问题，提出了 SkyCUA 双速框架。该框架在共享冻结骨干网络上学习直接动作预测，通过快慢协作与蒸馏技术让快速策略在不生成详细推理的前提下完成点击预测。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "研究人员发布 9B 机器人控制视觉语言模型 WoRV-0",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.47164",
+      "summary": "研究团队推出在模拟演示中训练的紧凑型 9B 视觉语言模型 WoRV-0，用于实现具备记忆和推理能力的本地机器人控制。在 RoboMME 评估中，GPT-6 Astra 的零样本成功率达到 92.1%，而该模型通过 Adaptive Keypose 文本动作表示来记忆不可见证据并控制机器人。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "美国五大机构联合发布后量子密码过渡指引并列出优先替换算法",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+      "summary": "包括 NSA、CISA 和 NIST 在内的五大美国机构联合发布加密警告，明确了企业在向后量子密码过渡时应优先替换的加密算法。机构要求企业快速淘汰 DSA 以及 P-256 和 Ed25519 等易受攻击的算法，Anthropic 和 OpenAI 的数学研究为此次警告提供了参考。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "研究人员推出多智能体大模型服务系统缓存优化方案 Cast",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.46239",
+      "summary": "针对多智能体系统中前缀键值缓存重复利用率受智能体放置策略影响的问题，研究人员推出了 Cast 成本模型。该模型联合预测前缀保留、未命中预填充需求和共享步长时间，在运行时自适应调整服务实例中的智能体归类，在四个多智能体工作流中降低了服务开销。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "开源账号侦查工具 Maigret 支持通过用户名跨平台收集个人档案",
+      "topic": "开源项目",
+      "url": "https://github.com/soxoj/maigret",
+      "summary": "开源工具 Maigret 仅凭用户名即可在海量网站中检查账户并从网页抓取公开信息，无需配置 API 密钥，在 GitHub 拥有 42590 星标并带有 AI 档案分析演示功能。它能够超越单纯的账号枚举，为信息安全和开源情报分析提供身份调查辅助。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "聚合阅读项目「什么值得看」推出多源早晚报及跨天时间线",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1268921",
+      "summary": "聚合阅读项目「什么值得看」近期进行了重大更新，新增了每日早晚报汇总 150+ 海内外一手源、跨天事件热点追踪时间线以及每周汇总功能。平台同步开通了免费精简 RSS、Telegram 频道和 GitHub 每日归档供用户免费订阅。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "新型具身模型实现200余项任务零样本泛化且效率大幅提升",
+      "topic": "行业动态",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "summary": "量子位QbitAI报道显示，新型具身模型在200余项任务上实现了零样本泛化，运行效率展现出显著优势。该技术突破拓展了智能体在复杂现实场景中的泛化应用边界，为具身智能的高效落地提供了新的解法。"
     }
   ]
 }
