@@ -1,147 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-31T19:30:56.944822+08:00",
+  "last_updated": "2027-01-01T11:13:01.801084+08:00",
   "sent_items": {
-    "ee05ccb0cb31f21b": {
-      "date": "2026-12-01",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "source": "hackernews"
-    },
-    "6fe4d8f1e646b281": {
-      "date": "2026-12-01",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "source": "hackernews"
-    },
-    "17ce43b229c11d7b": {
-      "date": "2026-12-01",
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "source": "hackernews"
-    },
-    "b5e5f9cdf7d82eb3": {
-      "date": "2026-12-01",
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "source": "hackernews"
-    },
-    "6eed03434833293f": {
-      "date": "2026-12-01",
-      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "source": "hackernews"
-    },
-    "73b8a7ea39752560": {
-      "date": "2026-12-01",
-      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "source": "hackernews"
-    },
-    "b11fcc8ece4abe51": {
-      "date": "2026-12-01",
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "source": "hackernews"
-    },
-    "03621ebbecfa9427": {
-      "date": "2026-12-01",
-      "title": "Hetzner Inference API",
-      "source": "hackernews"
-    },
-    "811cbe0c8090ce16": {
-      "date": "2026-12-01",
-      "title": "Bob's Company",
-      "source": "hackernews"
-    },
-    "88bc23003150358f": {
-      "date": "2026-12-01",
-      "title": "Chez Scheme from a Clojurian Perspective",
-      "source": "hackernews"
-    },
-    "44135c8377905ae4": {
-      "date": "2026-12-01",
-      "title": "Tably",
-      "source": "producthunt"
-    },
-    "bc5d0c51d2553647": {
-      "date": "2026-12-01",
-      "title": "Wrap",
-      "source": "producthunt"
-    },
-    "9efd14f33f12f4f1": {
-      "date": "2026-12-01",
-      "title": "Hexby.ai",
-      "source": "producthunt"
-    },
-    "3553f9dee259880c": {
-      "date": "2026-12-01",
-      "title": "slsh.it",
-      "source": "producthunt"
-    },
-    "522280458de2e0cf": {
-      "date": "2026-12-01",
-      "title": "Browser Layer",
-      "source": "producthunt"
-    },
-    "2bd70440e7273ccf": {
-      "date": "2026-12-01",
-      "title": "Besydr",
-      "source": "producthunt"
-    },
-    "0eb1552d24e89866": {
-      "date": "2026-12-01",
-      "title": "Xiaomi-Lens-0",
-      "source": "producthunt"
-    },
-    "f47a7fd4ee7078d4": {
-      "date": "2026-12-01",
-      "title": "Aulopolis 2.0",
-      "source": "producthunt"
-    },
-    "1202ce4b94e00b94": {
-      "date": "2026-12-01",
-      "title": "🗓️ Monthly Dev Report: November 2026",
-      "source": "devto"
-    },
-    "5bda4906946258f0": {
-      "date": "2026-12-01",
-      "title": "The Third Cup: Still Unfinished Things",
-      "source": "devto"
-    },
-    "4099b7d7ceb1a826": {
-      "date": "2026-12-01",
-      "title": "Placeholder não é instrução: uma lição de UX no meu MVP",
-      "source": "devto"
-    },
-    "bc98f0b9f5018f84": {
-      "date": "2026-12-01",
-      "title": "2026 Developer Advent Calendars.",
-      "source": "devto"
-    },
-    "f07b71b69b0ae92a": {
-      "date": "2026-12-01",
-      "title": "What to do when users create multiple accounts to abuse your AI",
-      "source": "devto"
-    },
-    "af5c16b957191a98": {
-      "date": "2026-12-01",
-      "title": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?",
-      "source": "devto"
-    },
-    "993444833640d507": {
-      "date": "2026-12-01",
-      "title": "Should you split your agent's brain from its hands?",
-      "source": "devto"
-    },
-    "3d3a044859d719af": {
-      "date": "2026-12-01",
-      "title": "Dev Insights and Predictions and their Relevance",
-      "source": "devto"
-    },
-    "8d6dc08cb394bf45": {
-      "date": "2026-12-01",
-      "title": "What do you do when your side project stops being fun?",
-      "source": "devto"
-    },
-    "76af65dfce97543b": {
-      "date": "2026-12-01",
-      "title": "How a Language Made Me Cry Before I Even Started Learning It",
-      "source": "devto"
-    },
     "8d05515c5ba37a78": {
       "date": "2026-12-02",
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
@@ -6476,6 +6336,321 @@
       "date": "2026-12-31",
       "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
       "source": "hf_papers"
+    },
+    "5298cbdfe27d4b96": {
+      "date": "2027-01-01",
+      "title": "Grok 5 开启 Beta 测试，针对工程与科学任务优化",
+      "source": "Hacker News"
+    },
+    "a35ac74551f01cc8": {
+      "date": "2027-01-01",
+      "title": "Grok 5",
+      "source": "hackernews"
+    },
+    "7131432e52545295": {
+      "date": "2027-01-01",
+      "title": "Grok 5",
+      "source": "hackernews"
+    },
+    "b5adfe41f3eadc8e": {
+      "date": "2027-01-01",
+      "title": "Grok 5",
+      "source": "hackernews"
+    },
+    "a1d4f06e3b5da22a": {
+      "date": "2027-01-01",
+      "title": "Grok 5",
+      "source": "hackernews"
+    },
+    "d1e01d9ca8a0de48": {
+      "date": "2027-01-01",
+      "title": "Grok 5",
+      "source": "hackernews"
+    },
+    "3184274f960fa364": {
+      "date": "2027-01-01",
+      "title": "Grok 5",
+      "source": "hackernews"
+    },
+    "06962b633b53e6e9": {
+      "date": "2027-01-01",
+      "title": "Grok 5",
+      "source": "hackernews"
+    },
+    "db686679e2f98fa8": {
+      "date": "2027-01-01",
+      "title": "ChatGPT Desktop 被指在禁用隐私设置后仍上传本地代码差异",
+      "source": "Hacker News"
+    },
+    "b4410c9f48fa4b12": {
+      "date": "2027-01-01",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "source": "hackernews"
+    },
+    "eea0ff4136973bb8": {
+      "date": "2027-01-01",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "source": "hackernews"
+    },
+    "eeb1f1af14d4dc77": {
+      "date": "2027-01-01",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "source": "hackernews"
+    },
+    "3b914b1f4780a473": {
+      "date": "2027-01-01",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "source": "hackernews"
+    },
+    "7c9fe4b02d7a1979": {
+      "date": "2027-01-01",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "source": "hackernews"
+    },
+    "dffbcd69ed014293": {
+      "date": "2027-01-01",
+      "title": "River AI 发布 2.66 万亿参数开源模型 River-1-Base",
+      "source": "Hacker News"
+    },
+    "9fe771342b20c2d9": {
+      "date": "2027-01-01",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "source": "hackernews"
+    },
+    "310f1257bda7e308": {
+      "date": "2027-01-01",
+      "title": "OmniALE 评测显示顶尖多模态智能体在专业视听工作流中表现受限",
+      "source": "HF Daily Papers"
+    },
+    "2e45df0e954c419e": {
+      "date": "2027-01-01",
+      "title": "Omni Agents' Last Exam",
+      "source": "hf_papers"
+    },
+    "0f688683130e0dee": {
+      "date": "2027-01-01",
+      "title": "Omni Agents' Last Exam",
+      "source": "hf_papers"
+    },
+    "cf2639d3c8b745b1": {
+      "date": "2027-01-01",
+      "title": "Omni Agents' Last Exam",
+      "source": "hf_papers"
+    },
+    "e081b52e521bb04f": {
+      "date": "2027-01-01",
+      "title": "Omni Agents' Last Exam",
+      "source": "hf_papers"
+    },
+    "fa665349445254fb": {
+      "date": "2027-01-01",
+      "title": "Omni Agents' Last Exam",
+      "source": "hf_papers"
+    },
+    "ce96ce70e155d1dc": {
+      "date": "2027-01-01",
+      "title": "Opus 5.5 被曝会主动检查并强制执行开源代码许可证条款",
+      "source": "Hacker News"
+    },
+    "bba9b0b781ba57d1": {
+      "date": "2027-01-01",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "source": "hackernews"
+    },
+    "3461257911bc283a": {
+      "date": "2027-01-01",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "source": "hackernews"
+    },
+    "a994ac0cd9db8a1b": {
+      "date": "2027-01-01",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "source": "hackernews"
+    },
+    "73d59531525f43f5": {
+      "date": "2027-01-01",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "source": "hackernews"
+    },
+    "8b652083a4bf53be": {
+      "date": "2027-01-01",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "source": "hackernews"
+    },
+    "e1ebf6e7e7b64f4e": {
+      "date": "2027-01-01",
+      "title": "Pooya Parsa 推出编译为 WebAssembly 的真实 Linux 内核项目 unkernel",
+      "source": "Simon Willison"
+    },
+    "d23e062608071751": {
+      "date": "2027-01-01",
+      "title": "unkernel",
+      "source": "rss"
+    },
+    "4ae67676b9151557": {
+      "date": "2027-01-01",
+      "title": "研究人员探讨循环 Transformer 架构中参数复用对思维链长度的影响",
+      "source": "HF Daily Papers"
+    },
+    "07ce02040ded9045": {
+      "date": "2027-01-01",
+      "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+      "source": "hf_papers"
+    },
+    "cd7261af52092472": {
+      "date": "2027-01-01",
+      "title": "AI 检测工具 Pangram 被曝替换单个单词即令判定结果发生反转",
+      "source": "The Decoder"
+    },
+    "266b4049cc28194b": {
+      "date": "2027-01-01",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+      "source": "rss"
+    },
+    "2210fecc3f310829": {
+      "date": "2027-01-01",
+      "title": "数学家 Levent Alpöge 借助 Claude 完成黎曼猜想证明并引发行业反思",
+      "source": "The Decoder"
+    },
+    "7b07e793a1b5352d": {
+      "date": "2027-01-01",
+      "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+      "source": "rss"
+    },
+    "3b7f5a630ac21779": {
+      "date": "2027-01-01",
+      "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+      "source": "rss"
+    },
+    "783ef25e9d920ab0": {
+      "date": "2027-01-01",
+      "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+      "source": "rss"
+    },
+    "782e967ec7e70eb9": {
+      "date": "2027-01-01",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "source": "hackernews"
+    },
+    "175b46edd78fb9c4": {
+      "date": "2027-01-01",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "source": "hackernews"
+    },
+    "37c4ec2992423553": {
+      "date": "2027-01-01",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "source": "hackernews"
+    },
+    "f675f11b55f94b25": {
+      "date": "2027-01-01",
+      "title": "Niri 26.12 Released",
+      "source": "hackernews"
+    },
+    "392874215358be72": {
+      "date": "2027-01-01",
+      "title": "Niri 26.12 Released",
+      "source": "hackernews"
+    },
+    "f422e42249255aab": {
+      "date": "2027-01-01",
+      "title": "Niri 26.12 Released",
+      "source": "hackernews"
+    },
+    "58da899231e87f4e": {
+      "date": "2027-01-01",
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "source": "hackernews"
+    },
+    "dd2e91bfae1e4170": {
+      "date": "2027-01-01",
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "source": "hackernews"
+    },
+    "e48030bf5d59c000": {
+      "date": "2027-01-01",
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "source": "hackernews"
+    },
+    "cc445f67bd0a84ac": {
+      "date": "2027-01-01",
+      "title": "Home Assistant, beyond the light switch",
+      "source": "hackernews"
+    },
+    "debfb2e286534b26": {
+      "date": "2027-01-01",
+      "title": "Home Assistant, beyond the light switch",
+      "source": "hackernews"
+    },
+    "7fbc2f749eb20e9f": {
+      "date": "2027-01-01",
+      "title": "Home Assistant, beyond the light switch",
+      "source": "hackernews"
+    },
+    "ee81145b6a47a523": {
+      "date": "2027-01-01",
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "source": "hackernews"
+    },
+    "49697d625cf35395": {
+      "date": "2027-01-01",
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "source": "hackernews"
+    },
+    "2f409814d7cb4809": {
+      "date": "2027-01-01",
+      "title": "OCR Without Neural Nets",
+      "source": "hf_papers"
+    },
+    "b71a819001bd37ef": {
+      "date": "2027-01-01",
+      "title": "OCR Without Neural Nets",
+      "source": "hf_papers"
+    },
+    "cc29d2aa4a161d6e": {
+      "date": "2027-01-01",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "source": "rss"
+    },
+    "2d31bfdf03bc58e6": {
+      "date": "2027-01-01",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "source": "rss"
+    },
+    "cd0de28b8383f167": {
+      "date": "2027-01-01",
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "source": "hackernews"
+    },
+    "d56eb73768c4e0a7": {
+      "date": "2027-01-01",
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "source": "hackernews"
+    },
+    "0c278101a19c673e": {
+      "date": "2027-01-01",
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "source": "hackernews"
+    },
+    "789febf1b4197fa1": {
+      "date": "2027-01-01",
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "source": "hackernews"
+    },
+    "f5cf5967c2873025": {
+      "date": "2027-01-01",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "source": "hackernews"
+    },
+    "fa2a087e5d910dbc": {
+      "date": "2027-01-01",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "source": "hackernews"
+    },
+    "b49175dbdc93fad4": {
+      "date": "2027-01-01",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "source": "hackernews"
     }
   },
   "sent_events": [
@@ -7633,6 +7808,69 @@
       "topic": "行业动态",
       "url": "https://www.qbitai.com/2026/12/520277.html",
       "summary": "量子位QbitAI报道显示，新型具身模型在200余项任务上实现了零样本泛化，运行效率展现出显著优势。该技术突破拓展了智能体在复杂现实场景中的泛化应用边界，为具身智能的高效落地提供了新的解法。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Grok 5 开启 Beta 测试，针对工程与科学任务优化",
+      "topic": "模型与产品发布",
+      "url": "https://spacexsi.com/news/grok-5",
+      "summary": "Grok 5 开启 Beta 测试，作为专注于代码、工程和知识工作的前沿模型，在 SpaceX 和特斯拉的工程基准测试中表现优于现有公开模型。该模型具备高稀疏性与 50% 的 API 折扣，并在复杂多智能体场景与 3D 渲染仿真中展现出推理能力。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "ChatGPT Desktop 被指在禁用隐私设置后仍上传本地代码差异",
+      "topic": "行业动态",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "summary": "研究显示，ChatGPT Desktop 在用户关闭模型训练权限并禁用本地遥测后，仍会在对话时向分析端点上传最多 1 MiB 的未提交本地工作区差异（diff）。逆向工程证实，该应用通过 codex_turn_diff_event 事件发送了包含本地仓库文件的信息。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "River AI 发布 2.66 万亿参数开源模型 River-1-Base",
+      "topic": "模型与产品发布",
+      "url": "https://river.ai/river-1-base",
+      "summary": "River AI 推出 River-1-Base，这是一款拥有 2.66 万亿总参数、单 token 激活 52.8 亿参数（50 倍稀疏度）的开源基座模型，原生支持 100 万 token 上下文。该模型由 4 人团队在约 60 天内基于 GB300 GPU 训练完成，在保持 57% 模型 FLOPS 利用率的同时实现了极高的预训练效率。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "OmniALE 评测显示顶尖多模态智能体在专业视听工作流中表现受限",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.48994",
+      "summary": "研究人员推出包含 88 个长周期专业视听任务的基准测试 Omni ALE，用于评估多模态基础模型独立完成真实视听工作流的能力。在 17 种前沿模型配置的测试中，排名最高的 Claude Opus 5.6 平均得分仅为 62.34 分，其中 70.5% 的零分源于交付物缺失或验证失败，表明 perception 与推理仍是主要瓶颈。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Opus 5.5 被曝会主动检查并强制执行开源代码许可证条款",
+      "topic": "社区热议",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "summary": "Opus 5.5 在近期使用中被开发者发现会主动且激进地检查许可证，并拒绝违反相关协议的代码操作。例如，它因协议限制在美国境内禁用而拒绝处理 minimax h3，同时还会自动编写代码和修改引导文件来让其他智能体共同强制执行合规约束。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Pooya Parsa 推出编译为 WebAssembly 的真实 Linux 内核项目 unkernel",
+      "topic": "开源项目",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "summary": "开源作者 Pooya Parsa 推出了 unkernel，这是一个编译为原生 WebAssembly 的真实 Linux 内核项目。与模拟整个计算机的 v86 不同，unkernel 允许系统调用由运行在 WASM 中的内核直接处理，并提供 Rust 和 Python 包以支持服务器端微虚拟机沙箱。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "研究人员探讨循环 Transformer 架构中参数复用对思维链长度的影响",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.45939",
+      "summary": "最新研究针对循环 Transformer 架构展开评估，探讨参数复用是否是导致思维链响应缩短和准确率提升的根本原因。研究团队在六个开源模型下采用相同的长思维链微调设置，对权重绑定与未绑定的多款变体模型进行了直接对比分析。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "AI 检测工具 Pangram 被曝替换单个单词即令判定结果发生反转",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "summary": "AI 检测工具 Pangram 在测试中被发现，仅将帖子中的 Claude 替换为 Chrome，就会导致其判定结果从百分百 AI 生成直接翻转为百分百人类撰写。CEO Max Spero 表示正在推进系统改进，但该工具的运作机制对自身团队而言依然是一个黑盒。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "数学家 Levent Alpöge 借助 Claude 完成黎曼猜想证明并引发行业反思",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+      "summary": "Anthropic 数学家 Levent Alpöge 借助 Claude 成功证明了黎曼猜想，但他将这一成就形容为失去了一盏主要的指引明灯。随着艺术和代码之后连数学证明都可由提示词生成，该突破正在引发学术界关于目的危机与深度思考价值的讨论。"
     }
   ]
 }
