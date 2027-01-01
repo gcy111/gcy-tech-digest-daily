@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2027-01-01T11:59:49.919899+08:00",
+  "last_updated": "2027-01-01T19:46:58.817608+08:00",
   "sent_items": {
     "8d05515c5ba37a78": {
       "date": "2026-12-02",
@@ -6811,6 +6811,226 @@
       "date": "2027-01-01",
       "title": "What Do People Do All Day?",
       "source": "hackernews"
+    },
+    "a1c0dc4d478480fd": {
+      "date": "2027-01-01",
+      "title": "Codex Desktop 即使在关闭分析功能后仍向服务器发送原始 Git diff",
+      "source": "Hacker News"
+    },
+    "cbbfecf4b47c2ae4": {
+      "date": "2027-01-01",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "source": "hackernews"
+    },
+    "9afa545a6a379ffa": {
+      "date": "2027-01-01",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "source": "hackernews"
+    },
+    "a3264897f14dde64": {
+      "date": "2027-01-01",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "source": "hackernews"
+    },
+    "cc6198cb8b49496f": {
+      "date": "2027-01-01",
+      "title": "Motty 开源桌面 SSH 客户端集成终端、SFTP 与 AI 助手",
+      "source": "GitHub Trending"
+    },
+    "2648ca5648c9a0a3": {
+      "date": "2027-01-01",
+      "title": "React Bits 开源动画组件库支持通过 MCP 服务供 AI 编码智能体调用",
+      "source": "GitHub Trending"
+    },
+    "882ce923c486c28e": {
+      "date": "2027-01-01",
+      "title": "英伟达开源 SkillEvaluator 用于评估和提升 AI 代理技能与插件质量",
+      "source": "GitHub Trending"
+    },
+    "861d4c5ecdfff7a8": {
+      "date": "2027-01-01",
+      "title": "Hugging Face 开源本地低延迟语音智能体框架 speech-to-speech",
+      "source": "GitHub Trending"
+    },
+    "3b1ea85c0cd23941": {
+      "date": "2027-01-01",
+      "title": "Reflex-RUA 提出基于协同演化包装器与策略混合的机器人智能体架构",
+      "source": "HF Daily Papers"
+    },
+    "d1c15c027a1b97ab": {
+      "date": "2027-01-01",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "source": "hf_papers"
+    },
+    "19ae65372b479d3d": {
+      "date": "2027-01-01",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "source": "hf_papers"
+    },
+    "563f51a87e1f2b09": {
+      "date": "2027-01-01",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "source": "hf_papers"
+    },
+    "017a49135bcc2b79": {
+      "date": "2027-01-01",
+      "title": "Anthropic 披露涉及反欺诈厂商 Sift 的第二起 Claude 数据泄露事件",
+      "source": "The Decoder"
+    },
+    "cff5531716b16b1b": {
+      "date": "2027-01-01",
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "source": "rss"
+    },
+    "c1ddc187b4fc0886": {
+      "date": "2027-01-01",
+      "title": "社区讨论 Agnes-3.1-Pro 模型在 GPQA-Diamond 取得较高评测成绩",
+      "source": "V2EX"
+    },
+    "11cb5e8feb10331f": {
+      "date": "2027-01-01",
+      "title": "2027.1.1",
+      "source": "v2ex"
+    },
+    "3658fd5fedb66f59": {
+      "date": "2027-01-01",
+      "title": "2027.1.1",
+      "source": "v2ex"
+    },
+    "5d379548dfc68043": {
+      "date": "2027-01-01",
+      "title": "2027.1.1",
+      "source": "v2ex"
+    },
+    "5545ce3fdb83acfb": {
+      "date": "2027-01-01",
+      "title": "webProgramBench 基准用于评估编码智能体从头重建实时应用的能力",
+      "source": "HF Daily Papers"
+    },
+    "de17e3c842f671ef": {
+      "date": "2027-01-01",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interact",
+      "source": "hf_papers"
+    },
+    "c560545f2010b0ee": {
+      "date": "2027-01-01",
+      "title": "社区讨论各厂商个人智能体收集使用习惯数据类似数据蒸馏过程",
+      "source": "V2EX"
+    },
+    "8edc406fa722640f": {
+      "date": "2027-01-01",
+      "title": "有没有觉得各个大厂的 personal agent 有点像在蒸馏",
+      "source": "v2ex"
+    },
+    "351b657028d949db": {
+      "date": "2027-01-01",
+      "title": "Manifold AI流形空间完成超 3 亿元 A1 轮融资以构建国产具身 Astra",
+      "source": "量子位 QbitAI"
+    },
+    "b316b777fd7eadc7": {
+      "date": "2027-01-01",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "source": "rss"
+    },
+    "f79763c5531d5d34": {
+      "date": "2027-01-01",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "source": "rss"
+    },
+    "aaf8fbe46d1608c9": {
+      "date": "2027-01-01",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "source": "rss"
+    },
+    "c1942d681a40bbb7": {
+      "date": "2027-01-01",
+      "title": "钛盘团队将同步盘功能独立为 t.File 并用 Rust 重写",
+      "source": "V2EX"
+    },
+    "2fc48cba38a8e03c": {
+      "date": "2027-01-01",
+      "title": "之前在钛盘里没做好的同步盘，我们拆出来用 Rust 重做成了独立产品 t.File",
+      "source": "v2ex"
+    },
+    "6920173d65fd847a": {
+      "date": "2027-01-01",
+      "title": "google / osv-scanner",
+      "source": "github"
+    },
+    "b4c1f3891d0e98fc": {
+      "date": "2027-01-01",
+      "title": "LadybirdBrowser / ladybird",
+      "source": "github"
+    },
+    "659f4550117f754c": {
+      "date": "2027-01-01",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "source": "hackernews"
+    },
+    "0233b7bf05b979e8": {
+      "date": "2027-01-01",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "source": "hackernews"
+    },
+    "85cc9dd2124bd315": {
+      "date": "2027-01-01",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "source": "hackernews"
+    },
+    "fd66a0bac537490e": {
+      "date": "2027-01-01",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "source": "hackernews"
+    },
+    "8df1a4ff18ae13a6": {
+      "date": "2027-01-01",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "source": "hackernews"
+    },
+    "9b205ec8eb7adcac": {
+      "date": "2027-01-01",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "source": "hackernews"
+    },
+    "efb3cc5a396d7352": {
+      "date": "2027-01-01",
+      "title": "Open Problems in History",
+      "source": "hackernews"
+    },
+    "9903bbb20a95953e": {
+      "date": "2027-01-01",
+      "title": "Open Problems in History",
+      "source": "hackernews"
+    },
+    "5bbfb68d1c89cc19": {
+      "date": "2027-01-01",
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "source": "rss"
+    },
+    "b5daa6d099f0ee4f": {
+      "date": "2027-01-01",
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "source": "rss"
+    },
+    "9b2ce297e8340af5": {
+      "date": "2027-01-01",
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "source": "rss"
+    },
+    "63f19a47538ea25c": {
+      "date": "2027-01-01",
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "source": "rss"
+    },
+    "e8d3686b8810dfee": {
+      "date": "2027-01-01",
+      "title": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！",
+      "source": "v2ex"
+    },
+    "f1c2f5cc4f10e0b8": {
+      "date": "2027-01-01",
+      "title": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！",
+      "source": "v2ex"
     }
   },
   "sent_events": [
@@ -8094,6 +8314,90 @@
       "topic": "行业动态",
       "url": "https://latent.space/p/2026-recap/",
       "summary": "Latent Space 播客近期发布 2026 年度回顾内容并联合 Gergely Orosz 探讨了技术创作中的运气与隐空间构建。内容复盘了过去一年技术社区的热点，总结了前端开发与技术传播的经验教训。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Codex Desktop 即使在关闭分析功能后仍向服务器发送原始 Git diff",
+      "topic": "行业动态",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "summary": "安全审计与独立测试发现，Codex Desktop（Linux ARM64 版本 26.1218.102019）在本地分析与 ChatGPT 账户数据改进选项均已显式关闭的情况下，仍向后端接口发送包含未过滤 Git 差异数据的 POST 请求。该行为将增加敏感凭证外泄风险，且与用户隐私预期不符。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Motty 开源桌面 SSH 客户端集成终端、SFTP 与 AI 助手",
+      "topic": "开源项目",
+      "url": "https://github.com/t8y2/motty",
+      "summary": "开源桌面 SSH 客户端 Motty 将终端、SFTP 面板、端口转发、远程桌面与 AI 助手整合在单一窗口中。该工具支持通过 AES-256-GCM 加密保管密码，并提供浏览器端构建版本，以适应无头服务器或 NAS 等无需安装桌面应用的场景。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "React Bits 开源动画组件库支持通过 MCP 服务供 AI 编码智能体调用",
+      "topic": "开源项目",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "summary": "React Bits 提供了超过 220 个免费的动画组件与背景，涵盖文本、微交互和画布特效，并支持通过 shadcn CLI 安装。其 Pro 版本引入了 MCP 服务端，允许 Claude Code、Cursor 等编码智能体直接检索、预览和安装组件。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "英伟达开源 SkillEvaluator 用于评估和提升 AI 代理技能与插件质量",
+      "topic": "开源项目",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "summary": "英伟达开源的 SkillEvaluator 工具用于检查 AI 代理技能和插件的质量、安全性、重叠度与兼容性。该工具包含超过 500 条静态检测规则，支持在无需 API 密钥的情况下完成第一阶段的代码质量与安全扫描。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Hugging Face 开源本地低延迟语音智能体框架 speech-to-speech",
+      "topic": "开源项目",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "summary": "Hugging Face 推出了完全在本地运行的开源低延迟语音智能体框架 speech-to-speech，其默认流水线采用 Silero VAD、Parakeet TDT、Qwen3.5-4B 与 Qwen3-TTS。该项目无需 API 密钥或云服务，且支持 OpenAI Realtime 协议，已在数千台 Reachy Mini 机器人上实现生产环境运行。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Reflex-RUA 提出基于协同演化包装器与策略混合的机器人智能体架构",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.47935",
+      "summary": "研究团队针对视觉语言模型在机器人控制中耗时且昂贵的问题，提出了 Reflex-RUA 高效层级机器人智能体架构。该架构通过协同演化包装器与策略混合机制，平衡了前沿大模型与快速动作策略，降低了运行延迟与成本。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Anthropic 披露涉及反欺诈厂商 Sift 的第二起 Claude 数据泄露事件",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "summary": "Anthropic 披露了旗下 Claude 的第二起数据泄露事件，该事件可追溯至 2024 年夏季，涉及与防欺诈厂商 Sift 共享的数据。泄露内容包含页面 URL、聊天标题、项目及构件名称，且可能涵盖完整的提示词或搜索词。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "社区讨论 Agnes-3.1-Pro 模型在 GPQA-Diamond 取得较高评测成绩",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1269296#reply2",
+      "summary": "社区网友讨论了 Agnes-AI 发布的 Agnes-3.1-Pro 模型，其在 GPQA-Diamond 评测集上获得了 94.42 的成绩，在 HLE-Diamond 上达到 40.7。讨论认为如果能进一步降低幻觉率，该模型的综合性能将非常强劲。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "webProgramBench 基准用于评估编码智能体从头重建实时应用的能力",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.44359",
+      "summary": "研究人员推出了 webProgramBench 基准，用以测试编码智能体能否通过黑盒交互从头重建完整的真实世界应用程序。该基准克服了以往软件开发基准仅评估部分代码生成或视觉相似性的局限，全面考察智能体的端到端应用构建能力。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "社区讨论各厂商个人智能体收集使用习惯数据类似数据蒸馏过程",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1269207",
+      "summary": "V2EX 社区网友发帖讨论各大厂商推出的个人智能体产品，认为用户在使用付费个人智能体的同时，自身的使用习惯数据被厂商获取并用于模型的进一步训练和蒸馏。该观点引发了关于用户数据主权与隐私边界的广泛讨论。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Manifold AI流形空间完成超 3 亿元 A1 轮融资以构建国产具身 Astra",
+      "topic": "行业动态",
+      "url": "https://www.qbitai.com/2026/12/520317.html",
+      "summary": "Manifold AI流形空间官方宣布完成超过 3 亿元的 A1 轮融资，资金将用于构建国产“具身 Astra”项目。此次融资体现了资本市场对具身智能赛道及国产机器人底层大模型研发的持续投入。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "钛盘团队将同步盘功能独立为 t.File 并用 Rust 重写",
+      "topic": "开源项目",
+      "url": "https://www.v2ex.com/t/1269231",
+      "summary": "钛盘团队将原有同步盘功能独立重构为独立产品 t.File，底层同步核心使用 Rust 从头重写，并推出支持全平台及 NAS 的 2.0 版本客户端。该工具采用点对点直连实现多端同步，个人日常使用免费，且不强制上传云端。"
     }
   ]
 }
