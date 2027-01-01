@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2027-01-01T11:13:01.801084+08:00",
+  "last_updated": "2027-01-01T11:59:49.919899+08:00",
   "sent_items": {
     "8d05515c5ba37a78": {
       "date": "2026-12-02",
@@ -6651,6 +6651,166 @@
       "date": "2027-01-01",
       "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "source": "hackernews"
+    },
+    "6fe4c39202328df8": {
+      "date": "2027-01-01",
+      "title": "开发者发布默认只读的本地面板 agent-xray，用于监控多 AI 编程工具的开局上下文",
+      "source": "V2EX"
+    },
+    "d0fc1825a692c8b4": {
+      "date": "2027-01-01",
+      "title": "继上周的 skill-trigger 之后，又写了个默认只读的本地面板 agent-xray，用来看清 Claude Code / Codex / Cursor 到底是谁在吃开局上下文",
+      "source": "v2ex"
+    },
+    "623020be02cb8a2c": {
+      "date": "2027-01-01",
+      "title": "Nightwatch Cybersecurity 团队发布关于在 Mac 上实现“足够好”本地推理的指南",
+      "source": "Hacker News"
+    },
+    "a96ff3804d36f2a5": {
+      "date": "2027-01-01",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "source": "hackernews"
+    },
+    "778bd5cb6392897a": {
+      "date": "2027-01-01",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "source": "hackernews"
+    },
+    "34fbf5fa981b5a3c": {
+      "date": "2027-01-01",
+      "title": "安全社区披露 ARTEX 攻击活动特征与防护策略，其利用常规工具与多代理并行探测",
+      "source": "Hacker News"
+    },
+    "44f04cb6fb7d5c1d": {
+      "date": "2027-01-01",
+      "title": "ARTEX attacks and how to stop them",
+      "source": "hackernews"
+    },
+    "6399d2c290933289": {
+      "date": "2027-01-01",
+      "title": "OpenAI 代理应用“张量几何”方法探索黎曼猜想，引发数学界关注",
+      "source": "TechCrunch AI"
+    },
+    "0dbf4c8f48580b31": {
+      "date": "2027-01-01",
+      "title": "AI is coming up with math that even experts find strange",
+      "source": "rss"
+    },
+    "c2bb472e8c0b924b": {
+      "date": "2027-01-01",
+      "title": "Brendan Gregg 发布 Performance Prompts 性能提示词探讨",
+      "source": "Hacker News"
+    },
+    "5a5b47098024109f": {
+      "date": "2027-01-01",
+      "title": "Performance Prompts",
+      "source": "hackernews"
+    },
+    "98141719db98aca2": {
+      "date": "2027-01-01",
+      "title": "Performance Prompts",
+      "source": "hackernews"
+    },
+    "fb1a639cbff0aa2f": {
+      "date": "2027-01-01",
+      "title": "V2EX 社区热议 2027 年 AI 订阅方案选择与 20 美元档位对比",
+      "source": "V2EX"
+    },
+    "343e7b8ec2253c3c": {
+      "date": "2027-01-01",
+      "title": "2027 年大家都准备订阅哪个 AI 套餐？先说我自己，比较穷，只能在 20 美元的档位里选。目前用 ChatGPT Plus，2027 年准备换成 Google AI Pro。",
+      "source": "v2ex"
+    },
+    "5d0778d1d456b0d5": {
+      "date": "2027-01-01",
+      "title": "Hacker News 讨论 Anthropic 近期争议决策与高管言论风波",
+      "source": "Hacker News"
+    },
+    "c08fe9c262a13147": {
+      "date": "2027-01-01",
+      "title": "研究人员提出 R-DiT：引入递归深度的扩散 Transformer 模型",
+      "source": "HF Daily Papers"
+    },
+    "cc244a7f2d813317": {
+      "date": "2027-01-01",
+      "title": "R-DiT: Recursive Diffusion Transformers",
+      "source": "hf_papers"
+    },
+    "58aa2234e606ca99": {
+      "date": "2027-01-01",
+      "title": "Latent Space 发布 2026 年度回顾与 Gergely Orosz 访谈",
+      "source": "Latent Space"
+    },
+    "9866ec17c0004392": {
+      "date": "2027-01-01",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "source": "rss"
+    },
+    "60ed1295d33d8548": {
+      "date": "2027-01-01",
+      "title": "Quoting Ben Collins",
+      "source": "rss"
+    },
+    "a04ace40cfe613f9": {
+      "date": "2027-01-01",
+      "title": "Quoting Ben Collins",
+      "source": "rss"
+    },
+    "a3d21827af066778": {
+      "date": "2027-01-01",
+      "title": "最近招聘有感",
+      "source": "v2ex"
+    },
+    "0cb8d96e30b8e7cc": {
+      "date": "2027-01-01",
+      "title": "最近招聘有感",
+      "source": "v2ex"
+    },
+    "ec7f2f29e62ca372": {
+      "date": "2027-01-01",
+      "title": "我能下载任何推特和微信的视频，能靠这个赚点钱吗？",
+      "source": "v2ex"
+    },
+    "2f95fd1014e0c49b": {
+      "date": "2027-01-01",
+      "title": "我能下载任何推特和微信的视频，能靠这个赚点钱吗？",
+      "source": "v2ex"
+    },
+    "869b17204830dee4": {
+      "date": "2027-01-01",
+      "title": "Tibo 宣布要再来一次重置",
+      "source": "v2ex"
+    },
+    "7d953800518dcc8e": {
+      "date": "2027-01-01",
+      "title": "Tibo 宣布要再来一次重置",
+      "source": "v2ex"
+    },
+    "b53bca980da74190": {
+      "date": "2027-01-01",
+      "title": "兄弟们，9 点重置",
+      "source": "v2ex"
+    },
+    "31b7a1aafaad9bef": {
+      "date": "2027-01-01",
+      "title": "兄弟们，9 点重置",
+      "source": "v2ex"
+    },
+    "1120ae548ea4a51f": {
+      "date": "2027-01-01",
+      "title": "What Do People Do All Day?",
+      "source": "hackernews"
+    },
+    "eb78b4a9735f239c": {
+      "date": "2027-01-01",
+      "title": "What Do People Do All Day?",
+      "source": "hackernews"
+    },
+    "cef54021d80a5ab4": {
+      "date": "2027-01-01",
+      "title": "What Do People Do All Day?",
+      "source": "hackernews"
     }
   },
   "sent_events": [
@@ -7871,6 +8031,69 @@
       "topic": "行业动态",
       "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
       "summary": "Anthropic 数学家 Levent Alpöge 借助 Claude 成功证明了黎曼猜想，但他将这一成就形容为失去了一盏主要的指引明灯。随着艺术和代码之后连数学证明都可由提示词生成，该突破正在引发学术界关于目的危机与深度思考价值的讨论。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "开发者发布默认只读的本地面板 agent-xray，用于监控多 AI 编程工具的开局上下文",
+      "topic": "开源项目",
+      "url": "https://www.v2ex.com/t/1269218#reply0",
+      "summary": "开发者针对 Claude Code、Codex 和 Cursor 推出默认只读的本地面板 agent-xray。该工具旨在解决多工具混用时个人与项目级 CLAUDE.md、Skill 规则冲突以及开局上下文悄悄膨胀的问题。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Nightwatch Cybersecurity 团队发布关于在 Mac 上实现“足够好”本地推理的指南",
+      "topic": "开源项目",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "summary": "安全机构 Nightwatch Cybersecurity 于 2026 年底发布题为《“足够好”的 Mac 本地推理》的技术文章。该文探讨了在苹果硬件上运行本地模型的实际效能与可行方案。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "安全社区披露 ARTEX 攻击活动特征与防护策略，其利用常规工具与多代理并行探测",
+      "topic": "行业动态",
+      "url": "https://stopartex.com/ttps",
+      "summary": "安全社区公开 ARTEX 攻击活动的战术技术与防范方法。该攻击会话常呈现“爆发后长暂停”的思考特征，通过请求虚构路径探测 404 状态，并驱动多个 AI 代理并行覆盖写入测试文件。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "OpenAI 代理应用“张量几何”方法探索黎曼猜想，引发数学界关注",
+      "topic": "论文研究",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "summary": "OpenAI 旗下 AI 代理近期在数学领域应用名为“张量几何”的技术，针对黎曼猜想等难题生成了新的推理路径。顶尖数学家指出，该方法生成的数学逻辑与现有体系差异巨大，目前尚处于理论构建与验证阶段，尚未形成公认的定论。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Brendan Gregg 发布 Performance Prompts 性能提示词探讨",
+      "topic": "行业动态",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "summary": "知名性能专家 Brendan Gregg 近期发布 Performance Prompts 相关探讨，引发 Hacker News 社区 330 点赞与 57 条评论。该讨论聚焦于如何通过提示词优化系统性能分析与排查效率。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "V2EX 社区热议 2027 年 AI 订阅方案选择与 20 美元档位对比",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1269061",
+      "summary": "V2EX 社区近期发起关于 2027 年 AI 套餐订阅选择的讨论，收获 53 条评论。讨论者主要评估了在 20 美元档位中，从 ChatGPT Plus 转向 Google AI Pro 的性价比与实用性差异。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Hacker News 讨论 Anthropic 近期争议决策与高管言论风波",
+      "topic": "行业动态",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "summary": "Hacker News 社区以 100 点赞和 117 条评论热议 Anthropic 近期的一系列争议决策。讨论源于该公司某 RL 研究人员在个人账号发表关于 AI 安全边界与精英控制权的争议言论引发的信任危机。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "研究人员提出 R-DiT：引入递归深度的扩散 Transformer 模型",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.48479",
+      "summary": "Hojung Jung 等研究者于 2026 年 12 月底提交了 Recursive Diffusion Transformers 论文，提出将递归深度作为新的计算缩放轴。该方法通过共享 Transformer 块重复精炼隐藏表示，在不显著增加参数和内存的情况下提升了生成计算深度。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Latent Space 发布 2026 年度回顾与 Gergely Orosz 访谈",
+      "topic": "行业动态",
+      "url": "https://latent.space/p/2026-recap/",
+      "summary": "Latent Space 播客近期发布 2026 年度回顾内容并联合 Gergely Orosz 探讨了技术创作中的运气与隐空间构建。内容复盘了过去一年技术社区的热点，总结了前端开发与技术传播的经验教训。"
     }
   ]
 }
