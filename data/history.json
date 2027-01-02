@@ -1,142 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2027-01-01T19:46:58.817608+08:00",
+  "last_updated": "2027-01-02T10:55:37.705846+08:00",
   "sent_items": {
-    "8d05515c5ba37a78": {
-      "date": "2026-12-02",
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "source": "hackernews"
-    },
-    "4120e03c855e0740": {
-      "date": "2026-12-02",
-      "title": "Advent of Code 2026",
-      "source": "hackernews"
-    },
-    "13a4faa3da60dda2": {
-      "date": "2026-12-02",
-      "title": "Don't Trust People Who Talk Like This",
-      "source": "hackernews"
-    },
-    "e682cf2128f55a64": {
-      "date": "2026-12-02",
-      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
-      "source": "hackernews"
-    },
-    "0846f8eeba458ffa": {
-      "date": "2026-12-02",
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "source": "hackernews"
-    },
-    "a1b87781d5b1e213": {
-      "date": "2026-12-02",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "source": "hackernews"
-    },
-    "b010de42a8b32f8b": {
-      "date": "2026-12-02",
-      "title": "TinyGo 0.45.0",
-      "source": "hackernews"
-    },
-    "f4044281c5314844": {
-      "date": "2026-12-02",
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "source": "hackernews"
-    },
-    "b9a13a76ff69b824": {
-      "date": "2026-12-02",
-      "title": "AI 'Prepping' for the Medium Term",
-      "source": "hackernews"
-    },
-    "45b1e1c66af37634": {
-      "date": "2026-12-02",
-      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-      "source": "hackernews"
-    },
-    "99b378792a0803a8": {
-      "date": "2026-12-02",
-      "title": "GWork",
-      "source": "producthunt"
-    },
-    "078f4ff56810c365": {
-      "date": "2026-12-02",
-      "title": "Amazon Ergo",
-      "source": "producthunt"
-    },
-    "da1be9aaae5c8000": {
-      "date": "2026-12-02",
-      "title": "Wellows 2.0",
-      "source": "producthunt"
-    },
-    "a6146ee529b31588": {
-      "date": "2026-12-02",
-      "title": "Atelier by Drippy",
-      "source": "producthunt"
-    },
-    "48e3c04443079cf7": {
-      "date": "2026-12-02",
-      "title": "Snuggly",
-      "source": "producthunt"
-    },
-    "fa2eb64c9b55a8aa": {
-      "date": "2026-12-02",
-      "title": "Phanera",
-      "source": "producthunt"
-    },
-    "bf06fa063d15f38e": {
-      "date": "2026-12-02",
-      "title": "Atelier Social MCP",
-      "source": "producthunt"
-    },
-    "03024c5c1e5317fd": {
-      "date": "2026-12-02",
-      "title": "I Provisioned My Keycloak Infrastructure With Terraform. Here’s What I’d Automate",
-      "source": "devto"
-    },
-    "35a9191d7e794aa6": {
-      "date": "2026-12-02",
-      "title": "Approved, but Locked Outside My Own House 🐝🔑",
-      "source": "devto"
-    },
-    "56093bb956d2d057": {
-      "date": "2026-12-02",
-      "title": "The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With Numbers You Can Check",
-      "source": "devto"
-    },
-    "dd40838a95763f36": {
-      "date": "2026-12-02",
-      "title": "How a Small Team Ships Four Products: Our AI-Assisted Workflow, Start to Finish",
-      "source": "devto"
-    },
-    "f0a244bab546c946": {
-      "date": "2026-12-02",
-      "title": "Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught u",
-      "source": "devto"
-    },
-    "5fe0e541d33a749f": {
-      "date": "2026-12-02",
-      "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
-      "source": "devto"
-    },
-    "361514c2e1cc1e96": {
-      "date": "2026-12-02",
-      "title": "Claude Code Sabotage: My engine ran 300x slower, every motion ballooned to 2,000 lines, and the logi",
-      "source": "devto"
-    },
-    "80fcd4850c020920": {
-      "date": "2026-12-02",
-      "title": "How Does a Background Job Know the Database Is Busy?",
-      "source": "devto"
-    },
-    "35dd3cbdc290f833": {
-      "date": "2026-12-02",
-      "title": "🧑‍💻 Portfolio Revamp: Powered by Agents, Steered by Me 🤖",
-      "source": "devto"
-    },
-    "64499d452785b97c": {
-      "date": "2026-12-02",
-      "title": "Reliable Background Jobs in Node.js with BullMQ: Paid Twice, Still No Cake",
-      "source": "devto"
-    },
     "f6c7bedde0bc9734": {
       "date": "2026-12-03",
       "title": "Cloudflare will be fully post-quantum in 2027",
@@ -7031,58 +6896,204 @@
       "date": "2027-01-01",
       "title": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！",
       "source": "v2ex"
+    },
+    "97b8980bb8f7f5eb": {
+      "date": "2027-01-02",
+      "title": "River AI 发布开源基座模型 River-1，四人团队低成本完成训练",
+      "source": "The Decoder"
+    },
+    "0305aaba7643b87f": {
+      "date": "2027-01-02",
+      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "source": "rss"
+    },
+    "32b01a29458ef93c": {
+      "date": "2027-01-02",
+      "title": "开发者推出 Tiiii 实时翻译字幕 App，支持端侧本地识别与生词自动标注",
+      "source": "V2EX"
+    },
+    "9d6c45852b7a561d": {
+      "date": "2027-01-02",
+      "title": "一个自动标注难词的 实时翻译字幕 app，送兑换码",
+      "source": "v2ex"
+    },
+    "fc999a26a061da84": {
+      "date": "2027-01-02",
+      "title": "River AI 发布开源基座模型 River-1，四人团队低成本完成训练",
+      "source": "The Decoder"
+    },
+    "c299f3c3fdb75d90": {
+      "date": "2027-01-02",
+      "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for ",
+      "source": "rss"
+    },
+    "20a19a1c8daf04f2": {
+      "date": "2027-01-02",
+      "title": "技术博主 Simon Willison 总结 2026 年大模型趋势，指出循环工具调用成为智能体核心",
+      "source": "Simon Willison"
+    },
+    "70dedbac53279c99": {
+      "date": "2027-01-02",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "source": "rss"
+    },
+    "0107222dcb7012df": {
+      "date": "2027-01-02",
+      "title": "Hacker News 讨论防范 AI 供应商锁定：多厂商策略成业务共识",
+      "source": "Hacker News"
+    },
+    "d88b133b24a6de33": {
+      "date": "2027-01-02",
+      "title": "微软研究表明黑客利用 AI 自动化攻击：低成本即可发起连续攻势",
+      "source": "The Decoder"
+    },
+    "7255e627156ac3fe": {
+      "date": "2027-01-02",
+      "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+      "source": "rss"
+    },
+    "4a7648751ac9f7a4": {
+      "date": "2027-01-02",
+      "title": "研究者发布免 AI 语音检测方案：仅需 18 KiB C 语言代码",
+      "source": "Hacker News"
+    },
+    "172896f6e4930f45": {
+      "date": "2027-01-02",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "source": "hackernews"
+    },
+    "d9eb24be6ea20bdf": {
+      "date": "2027-01-02",
+      "title": "研究人员提出 RoboITT 后训练方法：通过主动与反应式接管学习机器人失败案例",
+      "source": "HF Daily Papers"
+    },
+    "18982f915c6e9a3b": {
+      "date": "2027-01-02",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "source": "hf_papers"
+    },
+    "f88d071931da33c4": {
+      "date": "2027-01-02",
+      "title": "开发者开源本地多 AI Agent 桌面应用缓存方案：解决高频进程查询瓶颈",
+      "source": "V2EX"
+    },
+    "a869a21ef78faf9d": {
+      "date": "2027-01-02",
+      "title": "开源项目：写本地多 AI Agent 编排的桌面应用时，顺手造了个轮子解决缓存查询",
+      "source": "v2ex"
+    },
+    "83eceacad59728f1": {
+      "date": "2027-01-02",
+      "title": "V2EX 社区热议 AI Agent 架构：强模型一条龙优于多模型弱执行组合",
+      "source": "V2EX"
+    },
+    "c2340a6b7a5b2335": {
+      "date": "2027-01-02",
+      "title": "你还在将“规划”+“执行”+“审查”分派给不同模型嘛？",
+      "source": "v2ex"
+    },
+    "5e98cf7a5371f99c": {
+      "date": "2027-01-02",
+      "title": "研究团队发布 DofiAvatar：实现高性价比且可部署的实时数字人生成",
+      "source": "HF Daily Papers"
+    },
+    "7d653488b88e945b": {
+      "date": "2027-01-02",
+      "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+      "source": "hf_papers"
+    },
+    "c2575dfc87b9a9f1": {
+      "date": "2027-01-02",
+      "title": "研究团队提出 Dropout Forcing 算法，解决长视频生成中历史帧误差累积问题",
+      "source": "HF Daily Papers"
+    },
+    "3cbdb585e60a6eb1": {
+      "date": "2027-01-02",
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "source": "hf_papers"
+    },
+    "bb85457d16d0a45e": {
+      "date": "2027-01-02",
+      "title": "localhost has automatic subdomains",
+      "source": "hackernews"
+    },
+    "a610f9b29ed23347": {
+      "date": "2027-01-02",
+      "title": "localhost has automatic subdomains",
+      "source": "hackernews"
+    },
+    "eafde5d27ac33425": {
+      "date": "2027-01-02",
+      "title": "localhost has automatic subdomains",
+      "source": "hackernews"
+    },
+    "3d08cc4c581fc8f3": {
+      "date": "2027-01-02",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "source": "hackernews"
+    },
+    "9462b29e5b7d5ec0": {
+      "date": "2027-01-02",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "source": "hackernews"
+    },
+    "50f473af0aa05747": {
+      "date": "2027-01-02",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "source": "hackernews"
+    },
+    "8bc5d2aee331e625": {
+      "date": "2027-01-02",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "source": "hackernews"
+    },
+    "9b210abefe04103d": {
+      "date": "2027-01-02",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "source": "hackernews"
+    },
+    "a23f1dbde2426267": {
+      "date": "2027-01-02",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "source": "hackernews"
+    },
+    "8047786b3a9928fb": {
+      "date": "2027-01-02",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "source": "hackernews"
+    },
+    "c810805a4bf13a5f": {
+      "date": "2027-01-02",
+      "title": "Public Domain Day 2027 in Literature",
+      "source": "hackernews"
+    },
+    "a3ccec465311104d": {
+      "date": "2027-01-02",
+      "title": "Public Domain Day 2027 in Literature",
+      "source": "hackernews"
+    },
+    "1a06cd08f84d5e9f": {
+      "date": "2027-01-02",
+      "title": "agy 又重置了，时间紧任务重",
+      "source": "v2ex"
+    },
+    "421f48bc53501f41": {
+      "date": "2027-01-02",
+      "title": "agy 又重置了，时间紧任务重",
+      "source": "v2ex"
+    },
+    "58a0ed5b4edff456": {
+      "date": "2027-01-02",
+      "title": "用软路由和 iPhone 全家桶的记得关热点",
+      "source": "v2ex"
+    },
+    "db306caf44b7a58f": {
+      "date": "2027-01-02",
+      "title": "用软路由和 iPhone 全家桶的记得关热点",
+      "source": "v2ex"
     }
   },
   "sent_events": [
-    {
-      "date": "2026-12-20",
-      "title": "OpenAI 称内部模型破解 BSD 猜想，证明已上 GitHub 待同行评审",
-      "topic": "论文研究",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "summary": "OpenAI 称其内部 AI 模型给出椭圆曲线 BSD 猜想的弱形式证明，即千禧年奖所覆盖版本，并在 GitHub 发布 Lean 形式化与自然语言两版。该猜想悬置超 60 年，证明尚未经同行评审，Clay 数学研究所此前强调形式验证不等于人类理解。"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Google Research 开源 Harness²，递归优化智能体框架",
-      "topic": "开源项目",
-      "url": "https://github.com/google-research/harness2",
-      "summary": "Google Research 发布 Harness²，不改模型权重、递归优化智能体框架，单步在 WorkBuddy-Bench 提升最多 11.5 分、JobBench 提升 4.5 分、LAB 部分通过率提升 11.8 个百分点。"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "开发者推出 MITNC-1.0 许可证，以 MIT 条款排除 Anthropic",
-      "topic": "社区热议",
-      "url": "https://github.com/the-shop/mitnc",
-      "summary": "项目 the-shop/mitnc 发布 MITNC-1.0：以 MIT 条款授权所有人复制、修改、分发与售卖，但排除 Anthropic 及其关联方、爬虫与训练评测流程。项目称系回应 Anthropic 12 月 18 日限制公开用户做 LLM 预训练。"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "用户称 Opus 5.5 拒答生物相关代码，HN 讨论质疑护栏边界",
-      "topic": "行业动态",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "summary": "有科研用户在 Hacker News 反映，Opus 5.5 近期以安全护栏为由拒绝处理其「机器学习用于生物学」代码及通用生物信息学工具申请，而其分析对象仅为健康供体稳态数据。讨论涉及限制是否延伸至本地推理与小型模型训练。"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "剑桥与谷歌云研究：优化后的单智能体可媲美多智能体团队",
-      "topic": "论文研究",
-      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
-      "summary": "剑桥大学与 Google Cloud AI Research 测试显示，在 Claude Sonnet 5 与 Gemini 3.8 Flash 上，经过优化的单智能体达到或超过所有被测多智能体团队。其成本通常更低，最低约为团队方案的三分之一，运行速度最高快三倍。研究者建议开发者先充分挖掘单智能体的能力上限。"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "OpenAI 模型 28 小时为 Etched 芯片写出推理代码，单操作达性能上限 97%",
-      "topic": "论文研究",
-      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-      "summary": "OpenAI 的模型在 28 小时内为架构未出现在训练数据中的 Etched 芯片编写推理代码，单个操作达到预估性能上限的 97%。搭配 Deepseek-V3.1 时，输出生成速度提升最高 116%。该结果被视为 Anthropic 所警示的 AI 自我优化反馈循环的实证。"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "VoiceStudio 开源：本地运行 ElevenLabs 替代方案，支持 646 种语言",
-      "topic": "开源项目",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "summary": "debpalash/VoiceStudio 在 GitHub 开源，提供完全本地运行的 ElevenLabs 替代方案，涵盖声音克隆、声音设计、视频配音、听写、转写与有声书制作，支持 646 种语言。项目当前获 130953 星，单日新增 656 星。"
-    },
     {
       "date": "2026-12-24",
       "title": "MLflow 登上 GitHub Trending，官方称月下载量超 6000 万",
@@ -8398,6 +8409,90 @@
       "topic": "开源项目",
       "url": "https://www.v2ex.com/t/1269231",
       "summary": "钛盘团队将原有同步盘功能独立重构为独立产品 t.File，底层同步核心使用 Rust 从头重写，并推出支持全平台及 NAS 的 2.0 版本客户端。该工具采用点对点直连实现多端同步，个人日常使用免费，且不强制上传云端。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "SpaceXSI 发布 Grok 5 测试版模型，编程基准测试得分提升",
+      "topic": "模型与产品发布",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "summary": "SpaceXSI 发布了 Grok 5 测试版模型。在 Artificial Analysis 的评测中，该模型获得 60 分，在 Terminal-Bench 4.1 编程基准测试中解题率达到 68%。API 调用成本较前代降低 52% 至 89%，目前该模型在整体性能上仍落后于部分头部模型。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "开发者推出 Tiiii 实时翻译字幕 App，支持端侧本地识别与生词自动标注",
+      "topic": "开源项目",
+      "url": "https://www.v2ex.com/t/1269358",
+      "summary": "独立开发者推出了一款名为 Tiiii（钛字幕）的实时翻译字幕 App，支持完全本地语音识别、双语字幕及根据上下文为英文生词标注中文释义。实测表明其在本地流式处理和多模型混用上表现优异，可在无网环境下直接运行。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "River AI 发布开源基座模型 River-1，四人团队低成本完成训练",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+      "summary": "River AI 发布了拥有 2.66 万亿参数（528 亿激活参数）的开源权重模型 River-1-Base。该模型由四人团队在约 60 天内，使用 2,304 枚 Nvidia GB300 芯片、耗资不到 800 万美元训练完成。在未见代码测试中，该模型表现出较低的字节位损失值。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "技术博主 Simon Willison 总结 2026 年大模型趋势，指出循环工具调用成为智能体核心",
+      "topic": "社区热议",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "summary": "知名技术博主 Simon Willison 发布年度大模型趋势总结，指出 2026 年是“循环工具调用之年”。通过多轮对话有效驱动工具来实现设定目标的智能体模式，已彻底重塑了软件工程的实践方式并推动了开源与闭源模型的快速迭代。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Hacker News 讨论防范 AI 供应商锁定：多厂商策略成业务共识",
+      "topic": "社区热议",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "summary": "开发者在 Hacker News 讨论如何避免 AI 供应商锁定，指出过度依赖单一厂商存在业务风险。随着市场波动加剧和高效能模型频繁迭代，多厂商策略已成为降低基础设施风险的关键。社区热议凸显了企业对技术自主权和业务连续性的高度关注。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "微软研究表明黑客利用 AI 自动化攻击：低成本即可发起连续攻势",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+      "summary": "多起网络攻击在假期期间击中企业与政府机构，促使法国关闭部分公共服务并引发美国多州进入紧急状态。微软研究表明，攻击者仅需花费 30 美元即可驱动 AI एजेंट连续工作数天，利用已知安全漏洞自动化执行攻击。这一趋势显示 AI 正在显著降低网络攻击的门槛与成本。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "研究者发布免 AI 语音检测方案：仅需 18 KiB C 语言代码",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "summary": "研究人员推出了一种无需依赖人工智能的语音检测方法，整个实现仅占用 18 KiB 的 C 语言代码体积。该方案为资源受限的嵌入式系统提供了一种轻量级、无 AI 的技术路径。它在保持高效的同时大幅降低了计算与存储开销。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "研究人员提出 RoboITT 后训练方法：通过主动与反应式接管学习机器人失败案例",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.51119",
+      "summary": "研究团队推出了 RoboITT 后训练方法，通过在故障点实施主动预防和反应式恢复接管来解决视觉语言动作策略的不足。该方法通过重放失败试验并结合演示进行训练，提升机器人在仿真和硬件环境中的纠错能力。实验表明这能有效改善策略在复杂场景下的表现。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "开发者开源本地多 AI Agent 桌面应用缓存方案：解决高频进程查询瓶颈",
+      "topic": "开源项目",
+      "url": "https://www.v2ex.com/t/1269360#reply0",
+      "summary": "开发者在编写基于 Go 的本地多 AI Agent 桌面应用时，针对模型列表及集成环境高频查询的痛点开源了优化缓存方案。通过对 Codex 等应用进程的初始化与模型发现引入有效缓存机制，解决了频繁拉取带来的性能损耗。这优化了用户高频切换与选择模型时的响应体验。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "V2EX 社区热议 AI Agent 架构：强模型一条龙优于多模型弱执行组合",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1269258",
+      "summary": "V2EX 社区讨论指出，采用“强规划、弱执行、强审查”的多模型组合方案往往受限于执行端模型的上限，并会因缓存命中率降低而拉高 Token 成本。讨论认为强模型一条龙的独立并行队列才是当前的最优解。这为开发者在设计 Agent 架构时提供了成本与效果平衡的参考。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "研究团队发布 DofiAvatar：实现高性价比且可部署的实时数字人生成",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.47762",
+      "summary": "研究人员推出了 DofiAvatar 多模态框架，旨在平衡数字人生成的视觉质量与低部署成本。该框架结合了离线生成的 14B 模型与用于实时流式传输的 5B 模型，并通过渐进式微调和蒸馏技术优化性能。此外，该项目还针对华为昇腾加速器进行了硬件层面的训练与推理优化。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "研究团队提出 Dropout Forcing 算法，解决长视频生成中历史帧误差累积问题",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.49296",
+      "summary": "研究人员针对自回归视频生成模型提出 Dropout Forcing 历史正则化方法。该方法解决了直接丢弃历史 KV 令牌导致的注意力权重偏差与误差传播问题，提升了分钟级长视频生成的时序连续性与模型鲁棒性。"
     }
   ]
 }
