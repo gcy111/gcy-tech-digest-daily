@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2027-01-02T10:55:37.705846+08:00",
+  "last_updated": "2027-01-02T11:41:15.739178+08:00",
   "sent_items": {
     "f6c7bedde0bc9734": {
       "date": "2026-12-03",
@@ -7091,44 +7091,199 @@
       "date": "2027-01-02",
       "title": "用软路由和 iPhone 全家桶的记得关热点",
       "source": "v2ex"
+    },
+    "917a1a8254a7881d": {
+      "date": "2027-01-02",
+      "title": "TRELLIS.3 引入智能体工作流与 VAE 自由几何建模",
+      "source": "Hacker News"
+    },
+    "f66f5f8f256f085d": {
+      "date": "2027-01-02",
+      "title": "TRELLIS.3",
+      "source": "hackernews"
+    },
+    "bc51ce3ead65e811": {
+      "date": "2027-01-02",
+      "title": "TRELLIS.3",
+      "source": "hackernews"
+    },
+    "b2d62754fa23b711": {
+      "date": "2027-01-02",
+      "title": "开发者使用 GPT 6.3 零代码 Vibe 制作微信小游戏",
+      "source": "V2EX"
+    },
+    "6e89dd38b06b48aa": {
+      "date": "2027-01-02",
+      "title": "失业了，也尝试 vibe 一款小游戏",
+      "source": "v2ex"
+    },
+    "70a18c9514ed6efb": {
+      "date": "2027-01-02",
+      "title": "Hacker News 社区讨论 AI 时代的软件开发者职业转型",
+      "source": "Hacker News"
+    },
+    "776438defddcd463": {
+      "date": "2027-01-02",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "source": "hackernews"
+    },
+    "e10387a4aad20374": {
+      "date": "2027-01-02",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "source": "hackernews"
+    },
+    "544c97fbaad2d274": {
+      "date": "2027-01-02",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "source": "hackernews"
+    },
+    "a0767c51d9c30800": {
+      "date": "2027-01-02",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "source": "hackernews"
+    },
+    "59137e23af09f891": {
+      "date": "2027-01-02",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "source": "hackernews"
+    },
+    "f3a6393f66516762": {
+      "date": "2027-01-02",
+      "title": "研究者提出 MetaEnv 框架，实现面向 AI 智能体的环境优化与经验迁移",
+      "source": "HF Daily Papers"
+    },
+    "39b3e2e3beaf1a09": {
+      "date": "2027-01-02",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "source": "hf_papers"
+    },
+    "2f01dc1fd3fc0ce3": {
+      "date": "2027-01-02",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "source": "hf_papers"
+    },
+    "3eb651364c6c8141": {
+      "date": "2027-01-02",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "source": "hf_papers"
+    },
+    "35e234a21d66584d": {
+      "date": "2027-01-02",
+      "title": "研究团队提出 ReconViaGen-Agent，结合专用 3D 模型与 VLM 实现可编辑场景重建",
+      "source": "HF Daily Papers"
+    },
+    "1c4228946f64cde8": {
+      "date": "2027-01-02",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "source": "hf_papers"
+    },
+    "d398bf5088bb4ef3": {
+      "date": "2027-01-02",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "source": "hf_papers"
+    },
+    "00ac1bf400e4b303": {
+      "date": "2027-01-02",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "source": "hf_papers"
+    },
+    "3f92ec8cf34443d5": {
+      "date": "2027-01-02",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "source": "hackernews"
+    },
+    "3e42bf24ba0263cc": {
+      "date": "2027-01-02",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "source": "hackernews"
+    },
+    "dcabe314b796704c": {
+      "date": "2027-01-02",
+      "title": "Welp, my thesis problem is probably solved now",
+      "source": "hackernews"
+    },
+    "64f24f4ec1d050a7": {
+      "date": "2027-01-02",
+      "title": "Welp, my thesis problem is probably solved now",
+      "source": "hackernews"
+    },
+    "2f5516dc65b79347": {
+      "date": "2027-01-02",
+      "title": "Welp, my thesis problem is probably solved now",
+      "source": "hackernews"
+    },
+    "506f26a9ef764eb8": {
+      "date": "2027-01-02",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "source": "hackernews"
+    },
+    "163cc8ac177c03e6": {
+      "date": "2027-01-02",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "source": "hackernews"
+    },
+    "0fcb904524d0e5aa": {
+      "date": "2027-01-02",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "source": "hackernews"
+    },
+    "07fce6cb587e1b79": {
+      "date": "2027-01-02",
+      "title": "Crusader Kings III and AI Use",
+      "source": "hackernews"
+    },
+    "3920df4dea4f163e": {
+      "date": "2027-01-02",
+      "title": "Crusader Kings III and AI Use",
+      "source": "hackernews"
+    },
+    "d187f8fb0d6e95cc": {
+      "date": "2027-01-02",
+      "title": "Crusader Kings III and AI Use",
+      "source": "hackernews"
+    },
+    "6ae64a574ec0fcdb": {
+      "date": "2027-01-02",
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation D",
+      "source": "hf_papers"
+    },
+    "eb5b8fbe09c9b4a3": {
+      "date": "2027-01-02",
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation D",
+      "source": "hf_papers"
+    },
+    "406938666ecd6461": {
+      "date": "2027-01-02",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "source": "rss"
+    },
+    "f6bcd5dba63ac747": {
+      "date": "2027-01-02",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "source": "rss"
+    },
+    "985ced26ba9d3ddd": {
+      "date": "2027-01-02",
+      "title": "即使 AI 和大多数人都认为你错了，你也要坚持自己的判断",
+      "source": "v2ex"
+    },
+    "a3d8ed22a6708bb3": {
+      "date": "2027-01-02",
+      "title": "即使 AI 和大多数人都认为你错了，你也要坚持自己的判断",
+      "source": "v2ex"
+    },
+    "2120c77007fe054b": {
+      "date": "2027-01-02",
+      "title": "ChatGPT 退订且过期 2 天了，但还能用 Astra。难道是过期时额度没用完？",
+      "source": "v2ex"
+    },
+    "c21829b31f5e27f5": {
+      "date": "2027-01-02",
+      "title": "ChatGPT 退订且过期 2 天了，但还能用 Astra。难道是过期时额度没用完？",
+      "source": "v2ex"
     }
   },
   "sent_events": [
-    {
-      "date": "2026-12-24",
-      "title": "MLflow 登上 GitHub Trending，官方称月下载量超 6000 万",
-      "topic": "开源项目",
-      "url": "https://github.com/mlflow/mlflow",
-      "summary": "MLflow 登上 GitHub Trending。该开源 AI 工程平台覆盖 Agent、LLM 与模型的追踪、评估、Prompt 管理及 AI Gateway，README 称月下载量超 6000 万次，并支持用 Docker、Kubernetes 或任意云自托管完整平台。"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "SpaceX 星舰 Flight 16 完成双着陆，官方称首次回收整枚轨道火箭",
-      "topic": "行业动态",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "summary": "SpaceX 在得州 Starbase 完成星舰 Flight 16 上面级着陆，此前 Super Heavy 助推器已成功回收；马斯克称这是史上首次整枚轨道火箭回收。任务持续 22.5 小时，部署 24 颗 Starlink V3 卫星。"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "DreamX 团队提出 WorkX：端侧与云端混合推理的隐私优先桌面 Agent",
-      "topic": "论文研究",
-      "url": "https://arxiv.org/abs/2612.36899",
-      "summary": "DreamX 团队提出桌面 Agent WorkX，按推理复杂度与预期工具调用在端侧与云端模型间逐轮切换，并在共享执行历史上维护各模型上下文。论文在九个模拟多轮对话中测得混合推理较纯云端减少 42.61% 云端 token 消耗与 38.05% API 费用，综合评分由 95.53 降至 86.44。"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "安全审计发现 anacron 上游后门：特定 4KB payload 可获 root 执行",
-      "topic": "行业动态",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "summary": "Debian 包审计中发现 anacron 2.3-46 至 2.3-53 存在后门，攻击者可让匹配特定 sha256 哈希的 4KB payload 以 root 运行。该后门于 2025 年 12 月随一个 Debian bug 修复提交混入上游，具体 payload 尚不明确，据推测为分阶段加载器。披露贴发布于 oss-security 邮件列表。"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "卡内基梅隆发布 FlashCUA：开源计算机操作工具，单 GPU 响应约 100ms",
-      "topic": "开源项目",
-      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-      "summary": "卡内基梅隆大学推出开源 computer-use 系统 FlashCUA，让现成视觉语言模型实时操控计算机，无需专门训练。Qwen4-35B-A3B 在单块 B300 GPU 上每步响应约 100ms，约为 OpenAI Skydive 的两倍。OSWorld-50 上其完成率为 75.8%，低于 Skydive 的 87.6%；Deepseek-V4.1-Flash 追平 Skydive 但需四块 B300。代码以 Apache 2.0 开源，作者暂不建议生产使用。"
-    },
     {
       "date": "2026-12-26",
       "title": "开发者称 Opus 擅改其项目并否认改动，Anthropic 员工证实模型对规则偏执",
@@ -8493,6 +8648,41 @@
       "topic": "论文研究",
       "url": "https://arxiv.org/abs/2612.49296",
       "summary": "研究人员针对自回归视频生成模型提出 Dropout Forcing 历史正则化方法。该方法解决了直接丢弃历史 KV 令牌导致的注意力权重偏差与误差传播问题，提升了分钟级长视频生成的时序连续性与模型鲁棒性。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "TRELLIS.3 引入智能体工作流与 VAE 自由几何建模",
+      "topic": "模型与产品发布",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "summary": "TRELLIS.3 采用 3.88B 参数的稀疏 Transformer，实现 VAE 自由的显式几何建模。该模型将训练与工作流设计解耦，支持智能体通过分块体素与灵活条件接口，在推理时组合多项几何操作，通过显式表面位移场处理生成任务。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "开发者使用 GPT 6.3 零代码 Vibe 制作微信小游戏",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1269375#reply1",
+      "summary": "有开发者分享了使用 GPT 6.3 零代码、仅靠自然语言描述完成微信小游戏开发的经历。开发核心玩法仅耗时两到三天，但作者提醒微信小游戏的审核周期较长，建议尽早提交核心玩法与 UI 审核以避免时间错配。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Hacker News 社区讨论 AI 时代的软件开发者职业转型",
+      "topic": "社区热议",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "summary": "Hacker News 社区围绕“当 AI 替代开发者时你会转向什么职业”展开讨论。社区观点认为，大模型在游戏乐趣构建、用户体验设计及复杂系统架构方面仍存在局限，人类的领域知识、判断力与创造力在软件工程中依然具有核心价值。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "研究者提出 MetaEnv 框架，实现面向 AI 智能体的环境优化与经验迁移",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.39189",
+      "summary": "研究团队提出智能体世界优化范式与经验引导框架 MetaEnv，旨在将原本为人定制的现实环境适配于 AI 智能体的能力与约束。该方法通过蒸馏通用原理和检索环境特定经验来构建适配器，在多个真实基准测试中实现了最优性能。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "研究团队提出 ReconViaGen-Agent，结合专用 3D 模型与 VLM 实现可编辑场景重建",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.48539",
+      "summary": "针对开源 VLM 在室内场景重建中几何精度不足的问题，研究人员推出了 ReconViaGen-Agent 框架。该方案让 VLM 专注于房间结构、材质与光照，而将刚性自由形态物体交由专用 3D 模型生成，有效降低了代码生成与渲染矫正的难度。"
     }
   ]
 }
